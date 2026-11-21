@@ -23,7 +23,7 @@ Studio LampKeep（蒼灯機関）の公式ポータルサイトです。GitHub P
    - **特徴**: AI登場人物判別＆VOICEVOX 9キャラ完全内包、青空文庫18,000作品検索（136名作初期収録）、古典の現代語超訳＆7ヶ国語AI翻訳朗読、PDF・Word・TXT・Markdown流し込み＆AI OCR、画面OFF連続再生＆カーモード、4大テーマ・縦書き・環境音BGMミキサー。
    - **Google Play**: [https://play.google.com/store/apps/details?id=com.lampkeep.novel.aireader](https://play.google.com/store/apps/details?id=com.lampkeep.novel.aireader)
    - **個別特設ページ**: [https://studiolampkeep.github.io/LampKeeper2026.github.io/novel-ai-reader/](https://studiolampkeep.github.io/LampKeeper2026.github.io/novel-ai-reader/)
-   - **公式PV / 使い方解説 (YouTube)**: [公式PV](https://www.youtube.com/watch?v=s_8apjh84RY) / [使い方解説ガイド](https://www.youtube.com/watch?v=RDAYXnzfNzM)
+   - **公式PV / 使い方解説 (YouTube)**: [公式PV](https://www.youtube.com/watch?v=zmSuljL07sI) / [使い方解説ガイド](https://www.youtube.com/watch?v=WAGbbI9jg_A)
    - **ポリシー**: [privacy.html](privacy.html)
 
 ---

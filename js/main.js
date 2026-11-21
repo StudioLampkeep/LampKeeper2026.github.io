@@ -183,8 +183,8 @@ const APP_DATA = {
     links: [
       { text: 'Google Play ストアで入手', url: 'https://play.google.com/store/apps/details?id=com.lampkeep.novel.aireader', isExternal: true },
       { text: '青空文庫＆文書AI朗読 特設公式サイト', url: 'novel-ai-reader/index.html', isExternal: false },
-      { text: '公式PVを視聴 (YouTube)', url: 'https://www.youtube.com/watch?v=s_8apjh84RY', isExternal: true, isSecondary: true },
-      { text: '使い方解説ガイド動画 (YouTube)', url: 'https://www.youtube.com/watch?v=RDAYXnzfNzM', isExternal: true, isSecondary: true },
+      { text: '公式PVを視聴 (YouTube)', url: 'https://www.youtube.com/watch?v=zmSuljL07sI', isExternal: true, isSecondary: true },
+      { text: '使い方解説ガイド動画 (YouTube)', url: 'https://www.youtube.com/watch?v=WAGbbI9jg_A', isExternal: true, isSecondary: true },
       { text: '公式取扱説明書 (PDF 10P)', url: 'novel-ai-reader/小説AI朗読_全機能取扱説明書_完全マニュアル.pdf', isExternal: false, isSecondary: true },
       { text: 'プライバシーポリシー', url: 'novel-ai-reader/privacy.html', isExternal: false, isSecondary: true }
     ]
