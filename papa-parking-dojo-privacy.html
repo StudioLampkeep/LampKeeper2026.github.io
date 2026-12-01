@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>プライバシーポリシー (Privacy Policy) - パパの駐車道場 (Papa's Parking Dojo) | Studio LampKeep</title>
+    <meta name="description" content="Studio LampKeep（蒼灯機関）が開発・配信するAndroid向け駐車練習シミュレーター『パパの駐車道場（Papa's Parking Dojo）』の公式プライバシーポリシー（日本語 / English）。Google AdMob および Google Play Billing 対応版。">
+    <link rel="canonical" href="https://studiolampkeep.github.io/LampKeeper2026.github.io/papa-parking-dojo-privacy.html">
+    <link rel="icon" type="image/png" href="assets/img/papa-parking-dojo/icon.png">
+    <link rel="apple-touch-icon" href="assets/img/papa-parking-dojo/icon.png">
+    <meta name="theme-color" content="#060c10">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-abyss: #060c10;
+            --card-bg: rgba(13, 22, 28, 0.92);
+            --card-border: rgba(67, 160, 71, 0.36);
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --wakaba-green: #43a047;
+            --wakaba-bright: #66bb6a;
+            --sunny-yellow: #ffca28;
+            --lamp-cyan: #26c6da;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-abyss);
+            background-image:
+                radial-gradient(circle at 20% 0%, rgba(67, 160, 71, 0.16) 0%, transparent 55%),
+                radial-gradient(circle at 85% 28%, rgba(255, 202, 40, 0.10) 0%, transparent 48%),
+                radial-gradient(circle at 18% 82%, rgba(38, 198, 218, 0.10) 0%, transparent 50%);
+            color: var(--text-main);
+            font-family: 'Inter', 'Noto Sans JP', -apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif;
+            line-height: 1.82;
+            padding: 40px 20px 64px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 880px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 20px;
+            padding: 48px 44px;
+            box-shadow: 0 24px 56px rgba(0, 0, 0, 0.80), 0 0 34px rgba(67, 160, 71, 0.12);
+            backdrop-filter: blur(14px);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--wakaba-green), var(--sunny-yellow), var(--lamp-cyan));
+        }
+
+        .top-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 24px;
+        }
+
+        .nav-back {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--sunny-yellow);
+            text-decoration: none;
+            font-size: 0.92rem;
+            font-weight: 600;
+            transition: transform 0.2s ease, color 0.2s ease;
+        }
+
+        .nav-back:hover {
+            color: #ffffff;
+            transform: translateX(-4px);
+        }
+
+        .lang-tabs {
+            display: inline-flex;
+            gap: 8px;
+        }
+
+        .lang-tab {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(102, 187, 106, 0.36);
+            color: var(--text-muted);
+            padding: 6px 14px;
+            border-radius: 999px;
+            font-size: 0.82rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .lang-tab.active, .lang-tab:hover {
+            background: rgba(67, 160, 71, 0.25);
+            border-color: var(--wakaba-bright);
+            color: #ffffff;
+        }
+
+        .header {
+            border-bottom: 1px solid rgba(255, 202, 40, 0.20);
+            padding-bottom: 24px;
+            margin-bottom: 32px;
+        }
+
+        h1 {
+            font-size: 1.92rem;
+            color: #ffffff;
+            letter-spacing: 0.03em;
+            margin-bottom: 12px;
+            text-shadow: 0 0 22px rgba(67, 160, 71, 0.35);
+        }
+
+        .subtitle-en {
+            display: block;
+            margin-top: 4px;
+            font-size: 1.06rem;
+            font-weight: 500;
+            color: var(--text-muted);
+        }
+
+        .meta-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            align-items: center;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 999px;
+            font-size: 0.81rem;
+            font-weight: 600;
+        }
+
+        .badge-green {
+            background: rgba(67, 160, 71, 0.16);
+            color: #a5d6a7;
+            border: 1px solid rgba(102, 187, 106, 0.42);
+        }
+
+        .badge-gold {
+            background: rgba(255, 202, 40, 0.12);
+            color: var(--sunny-yellow);
+            border: 1px solid rgba(255, 202, 40, 0.38);
+        }
+
+        .badge-cyan {
+            background: rgba(38, 198, 218, 0.12);
+            color: #80deea;
+            border: 1px solid rgba(38, 198, 218, 0.36);
+        }
+
+        h2 {
+            font-size: 1.18rem;
+            color: var(--sunny-yellow);
+            margin-top: 32px;
+            margin-bottom: 12px;
+            border-left: 4px solid var(--wakaba-bright);
+            padding-left: 12px;
+        }
+
+        p {
+            color: var(--text-main);
+            margin-bottom: 14px;
+            font-size: 0.96rem;
+        }
+
+        ul {
+            margin-left: 22px;
+            margin-bottom: 18px;
+            color: #cbd5e1;
+            font-size: 0.94rem;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        strong {
+            color: #ffffff;
+        }
+
+        code {
+            background: rgba(255, 255, 255, 0.08);
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 0.88em;
+            color: #ffe082;
+        }
+
+        a {
+            color: #80deea;
+            text-decoration: underline;
+            text-underline-offset: 4px;
+        }
+
+        a:hover {
+            color: #ffffff;
+        }
+
+        .summary-box {
+            background: rgba(67, 160, 71, 0.10);
+            border: 1px solid rgba(102, 187, 106, 0.32);
+            border-radius: 14px;
+            padding: 18px 20px;
+            margin: 18px 0 24px;
+        }
+
+        .summary-box p:last-child {
+            margin-bottom: 0;
+        }
+
+        .safety-box {
+            background: rgba(255, 202, 40, 0.08);
+            border: 1px solid rgba(255, 202, 40, 0.30);
+            border-radius: 14px;
+            padding: 16px 20px;
+            margin: 18px 0;
+        }
+
+        .safety-box p:last-child {
+            margin-bottom: 0;
+        }
+
+        .en-section {
+            margin-top: 48px;
+            padding-top: 40px;
+            border-top: 1px dashed rgba(255, 202, 40, 0.24);
+        }
+
+        .footer {
+            margin-top: 48px;
+            text-align: center;
+            border-top: 1px solid rgba(255, 255, 255, 0.10);
+            padding-top: 24px;
+            color: var(--text-muted);
+            font-size: 0.88rem;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 18px;
+            flex-wrap: wrap;
+        }
+
+        @media (max-width: 640px) {
+            body {
+                padding: 20px 12px 44px;
+            }
+            .container {
+                padding: 28px 20px;
+            }
+            h1 {
+                font-size: 1.45rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="top-bar">
+        <a href="papa-parking-dojo/index.html" class="nav-back">&larr; パパの駐車道場 特設ページへ戻る / Back to App Page</a>
+        <div class="lang-tabs" role="tablist" aria-label="Language filter">
+            <button type="button" class="lang-tab active" onclick="filterLang('both', this)">JP + EN</button>
+            <button type="button" class="lang-tab" onclick="filterLang('ja', this)">日本語のみ</button>
+            <button type="button" class="lang-tab" onclick="filterLang('en', this)">English Only</button>
+        </div>
+    </div>
+
+    <div class="header">
+        <h1>
+            プライバシーポリシー
+            <span class="subtitle-en">Privacy Policy &mdash; パパの駐車道場 (Papa's Parking Dojo)</span>
+        </h1>
+        <div class="meta-row">
+            <span class="badge badge-green">最終更新日 / Last Updated: 2026年12月2日 (Dec 2, 2026)</span>
+            <span class="badge badge-gold">Package: com.lampkeep.parkingdojo</span>
+            <span class="badge badge-cyan">v1.1.0 (AdMob &amp; Play Billing 対応)</span>
+        </div>
+    </div>
+
+    <!-- Japanese Section -->
+    <div id="secJa">
+        <p>本プライバシーポリシーは、<strong>Studio LampKeep（蒼灯機関）</strong>（以下「当方」）が開発・配信する Android 向け駐車練習シミュレーター<strong>『パパの駐車道場』</strong>（英語名: Papa's Parking Dojo、パッケージ名: <code>com.lampkeep.parkingdojo</code>、以下「本アプリ」）における利用者情報の取り扱い方針を定めるものです。</p>
+
+        <div class="summary-box">
+            <p><strong>要約:</strong> 本アプリは<strong>アカウント登録不要・オフラインでも練習可能</strong>な駐車練習シミュレーターです。クリア記録や設定はすべてお使いの端末内にのみ保存され、当方が利用者の個人情報を収集・販売することは一切ありません。無料版では Google AdMob による広告を表示し、買い切り型アイテム「免許皆伝プレミアムパス」をご購入いただくとすべての広告が永久に非表示となります。</p>
+        </div>
+
+        <h2>1. 個人情報の非収集方針</h2>
+        <p>本アプリは、<strong>利用者の氏名、メールアドレス、電話番号、住所、連絡先データ、GPS位置情報、カメラ映像、マイク音声、端末内の写真・ファイル等、個人を特定できるいかなる情報も当方が収集・保存・送信・販売いたしません。</strong> アカウント登録やログイン手続きは一切不要で、通信環境のないオフライン状態でも駐車練習本編をプレイできます。</p>
+
+        <h2>2. アプリが要求する権限と利用目的</h2>
+        <p>本アプリは、広告配信・課金状態の確認・外部リンク起動に必要な最小限の標準権限のみを使用します：</p>
+        <ul>
+            <li><strong>インターネット接続（<code>INTERNET</code> / <code>ACCESS_NETWORK_STATE</code>）</strong>: 無料版における Google AdMob の広告表示、ネットワーク状態の判定、および Google Play 課金状態の照会・復元にのみ使用します。駐車シミュレーター本体はオフラインでも動作します。</li>
+            <li><strong>広告 ID の利用（<code>com.google.android.gms.permission.AD_ID</code>）</strong>: 無料版で Google Mobile Ads SDK が適切な広告配信・不正防止・計測を行うために使用します（Android 端末の設定からいつでもリセット・制限できます）。</li>
+            <li><strong>Google Play 課金サービス（<code>com.android.vending.BILLING</code>）</strong>: 1回限り買い切り型アイテム「免許皆伝プレミアムパス（<code>parking_dojo_premium_pass</code>）」の購入および機種変更時の購入復元処理にのみ使用します。</li>
+        </ul>
+
+        <h2>3. 端末内ローカルデータの保存と削除</h2>
+        <p>ステージクリア状況（獲得した星・最高スコア・ランク）、選択中の愛車スキン・車種サイズ、プレミアムパス購入状態のキャッシュは、すべてお使いの Android 端末内のアプリ専用領域（<code>SharedPreferences</code>: <code>papa_parking_dojo_prefs</code>）にのみローカル保存されます。</p>
+        <ul>
+            <li>当方が管理する外部サーバーへの自動送信や収集は一切行いません。</li>
+            <li>アプリ内の「アプリ情報・サポート」画面にある<strong>「ローカル記録リセット」</strong>ボタンからいつでも初期化できるほか、アプリをアンインストールすることで端末内の全ローカルデータが削除されます（※購入済みのプレミアムパスは Google Play の「購入を復元」でいつでも再適用できます）。</li>
+            <li>お使いの Android 端末で Google 標準の自動バックアップ機能が有効な場合、OS の機能として暗号化されたバックアップ対象となることがありますが、当方がその内容へアクセスすることはありません。</li>
+        </ul>
+
+        <h2>4. アプリ内課金（Google Play Billing）について</h2>
+        <p>本アプリの1回限り買い切り型課金アイテム<strong>「免許皆伝プレミアムパス」（SKU: <code>parking_dojo_premium_pass</code>）</strong>の決済処理は、すべて Google LLC が提供する <strong>Google Play Billing</strong> の安全な決済基盤上で処理されます。当方が利用者のクレジットカード番号、銀行口座、請求先住所等の決済情報を取得・閲覧・保持することは一切ありません。</p>
+
+        <h2>5. 広告配信（Google AdMob）について</h2>
+        <p>本アプリの無料版では、開発・運営継続のため Google LLC が提供する <strong>Google AdMob（Google Mobile Ads SDK）</strong> を利用して広告を表示します（※運転・駐車操作中には広告を表示せず、タイトル画面下部バナーおよび画面遷移時の間隔制御付きインタースティシャルのみに限定しています。また「免許皆伝プレミアムパス」購入済みの場合はすべての広告表示および広告リクエストが永久に停止されます）。</p>
+        <p>Google Mobile Ads SDK は、適切な広告配信、不正防止、およびパフォーマンス計測を目的として、広告識別子（Google Advertising ID）、IP アドレス、端末情報、広告表示イベント等の仮名データを自動取得・処理する場合があります。利用者は Android 端末の設定（Google &gt; 広告）から広告識別子のリセットやパーソナライズ広告の制限を行えます。詳細は以下の Google 公式ポリシーをご参照ください：</p>
+        <ul>
+            <li><a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google 広告ポリシーと利用規約</a></li>
+            <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google プライバシーポリシー</a></li>
+        </ul>
+
+        <h2>6. 第三者へのデータ提供</h2>
+        <p>当方は、法令に基づく開示要請がある場合を除き、利用者の情報を第三者へ提供・販売することはありません（前項の Google AdMob SDK および Google Play Billing による処理は Google LLC のプライバシーポリシーに従って管理されます）。</p>
+
+        <h2>7. お子様のプライバシー保護（COPPA 対応）</h2>
+        <p>本アプリは自動車運転・駐車練習をテーマとして 13 歳以上の利用者を想定して設計されており、13 歳未満のお子様から故意に個人情報を収集することは一切ありません。</p>
+
+        <h2>8. 安全運転に関する免責事項</h2>
+        <div class="safety-box">
+            <p>本アプリは、駐車の車両挙動やハンドル操作のイメージを楽しく学ぶための練習シミュレーターです。実際の運転時は道路交通法を遵守し、必ず目視・ミラー・周囲の安全確認を行ってください。<strong>運転中のスマートフォン操作は絶対におやめください。</strong></p>
+        </div>
+
+        <h2>9. プライバシーポリシーの改定・お問い合わせ先</h2>
+        <p>法令の改正や今後の機能アップデートに伴い、本ポリシーを改定することがあります。重要な変更がある場合は本ページにて速やかに最新版を公表いたします。本アプリに関するご質問・ご要望は以下までご連絡ください。</p>
+        <p>開発・運営: <strong>Studio LampKeep（蒼灯機関）</strong><br>
+        サポート窓口: <a href="mailto:hosokawamamoru.mh@gmail.com">hosokawamamoru.mh@gmail.com</a><br>
+        アプリ特設ページ: <a href="https://studiolampkeep.github.io/LampKeeper2026.github.io/papa-parking-dojo/" target="_blank" rel="noopener noreferrer">https://studiolampkeep.github.io/LampKeeper2026.github.io/papa-parking-dojo/</a><br>
+        スタジオ公式ポータル: <a href="https://studiolampkeep.github.io/LampKeeper2026.github.io/" target="_blank" rel="noopener noreferrer">https://studiolampkeep.github.io/LampKeeper2026.github.io/</a><br>
+        公式 YouTube: <a href="https://www.youtube.com/@StudioLampkeep" target="_blank" rel="noopener noreferrer">https://www.youtube.com/@StudioLampkeep</a></p>
+    </div>
+
+    <!-- English Section -->
+    <div id="secEn" class="en-section">
+        <h1 style="font-size: 1.52rem;">Privacy Policy (English)</h1>
+        <p style="margin-top: 10px;">This Privacy Policy explains how user information is handled in the Android parking practice simulator <strong>"Papa's Parking Dojo"</strong> (Japanese title: パパの駐車道場, Package ID: <code>com.lampkeep.parkingdojo</code>, the "App"), developed and published by <strong>Studio LampKeep</strong>.</p>
+
+        <div class="summary-box">
+            <p><strong>Summary:</strong> This App requires <strong>no account registration</strong> and core driving practice works offline. All stage progress and settings are stored strictly locally on your device. The free edition displays non-intrusive ads via Google AdMob (never during active driving), and an optional one-time purchase ("Master License Premium Pass") permanently disables all ads. Studio LampKeep never collects or sells personal data.</p>
+        </div>
+
+        <h2>1. Zero Collection of Personal Information</h2>
+        <p>Studio LampKeep does <strong>NOT collect, store, transmit, or sell</strong> any personally identifiable information—including real names, email addresses, phone numbers, physical addresses, contact lists, GPS location, camera or microphone input, or personal files. No sign-in is required, and parking practice works offline.</p>
+
+        <h2>2. Permissions Requested</h2>
+        <p>The App requests only standard Android permissions required for ad delivery and optional one-time purchase verification:</p>
+        <ul>
+            <li><strong><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code></strong>: Used solely for displaying ads via Google AdMob in the free edition, checking connectivity, and verifying/restoring Google Play purchases. Core parking gameplay works offline.</li>
+            <li><strong><code>com.google.android.gms.permission.AD_ID</code></strong>: Used by Google Mobile Ads SDK in the free edition for ad delivery, fraud prevention, and measurement (you may reset or limit ad personalization anytime in Android Settings).</li>
+            <li><strong><code>com.android.vending.BILLING</code></strong>: Used strictly to purchase or restore the optional one-time "Master License Premium Pass" (<code>parking_dojo_premium_pass</code>) via Google Play.</li>
+        </ul>
+
+        <h2>3. Local Save Data &amp; User-Controlled Deletion</h2>
+        <p>Your stage progress (stars, best ranks, high scores), selected car skin, vehicle size preference, and cached purchase state are stored exclusively inside the App's private local storage on your Android device (<code>SharedPreferences</code>: <code>papa_parking_dojo_prefs</code>).</p>
+        <ul>
+            <li>No gameplay save data is uploaded to developer-operated servers.</li>
+            <li>You can erase all local progress at any time via the <strong>"Reset Local Progress"</strong> option in the App's "About &amp; Support" dialog, or by uninstalling the App. (Purchased Premium Passes can always be restored via "Restore Purchases" in Google Play.)</li>
+            <li>If standard Android Auto Backup is enabled on your device, Android OS may back up preferences in encrypted form under your Google account; Studio LampKeep never accesses that backup.</li>
+        </ul>
+
+        <h2>4. In-App Purchases (Google Play Billing)</h2>
+        <p>All financial transactions for the optional one-time <strong>"Master License Premium Pass" (SKU: <code>parking_dojo_premium_pass</code>)</strong> are processed directly by <strong>Google Play Billing</strong>. Studio LampKeep never receives, views, or stores your credit card details, billing address, or payment credentials.</p>
+
+        <h2>5. Third-Party Advertising (Google AdMob)</h2>
+        <p>To support free-to-play development, the free edition uses <strong>Google AdMob (Google Mobile Ads SDK)</strong> to show a banner on the title screen and frequency-capped interstitials on natural screen transitions—never during active driving. Purchasing the one-time Premium Pass permanently disables all ads and ad requests.</p>
+        <p>Google Mobile Ads SDK may automatically process pseudonymous device identifiers (such as the Google Advertising ID), IP address, device specs, and ad interaction diagnostics for ad delivery, fraud prevention, and measurement. You can reset or limit ad personalization anytime in your Android device settings (Google &gt; Ads). Please review Google's official policies:</p>
+        <ul>
+            <li><a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google Advertising Policies &amp; Terms</a></li>
+            <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+        </ul>
+
+        <h2>6. Data Sharing</h2>
+        <p>Studio LampKeep does not share or sell user data to third parties except where required by law. Any data processed by Google Mobile Ads SDK or Google Play Billing is governed by Google LLC's Privacy Policy.</p>
+
+        <h2>7. Children's Privacy (COPPA)</h2>
+        <p>This App is designed around automotive parking practice for audiences aged 13 and older, and we never knowingly collect personal information from children under 13.</p>
+
+        <h2>8. Safe Driving Disclaimer</h2>
+        <div class="safety-box">
+            <p>This App is a simulation tool for learning parking geometry and steering intuition in a fun environment. Always obey traffic laws and verify mirrors, blind spots, and surroundings in real-world driving. <strong>Never operate a smartphone while driving.</strong></p>
+        </div>
+
+        <h2>9. Policy Updates &amp; Contact</h2>
+        <p>We may update this Privacy Policy as features or legal requirements evolve. The latest version will always be published on this page. For inquiries or support, please contact:</p>
+        <p>Developer: <strong>Studio LampKeep</strong><br>
+        Support Email: <a href="mailto:hosokawamamoru.mh@gmail.com">hosokawamamoru.mh@gmail.com</a><br>
+        Official App Page: <a href="https://studiolampkeep.github.io/LampKeeper2026.github.io/papa-parking-dojo/" target="_blank" rel="noopener noreferrer">https://studiolampkeep.github.io/LampKeeper2026.github.io/papa-parking-dojo/</a><br>
+        Studio Portal: <a href="https://studiolampkeep.github.io/LampKeeper2026.github.io/" target="_blank" rel="noopener noreferrer">https://studiolampkeep.github.io/LampKeeper2026.github.io/</a><br>
+        Official YouTube: <a href="https://www.youtube.com/@StudioLampkeep" target="_blank" rel="noopener noreferrer">https://www.youtube.com/@StudioLampkeep</a></p>
+    </div>
+
+    <div class="footer">
+        <div class="footer-links">
+            <a href="papa-parking-dojo/index.html">パパの駐車道場 特設ページ</a>
+            <a href="index.html">Studio LampKeep ポータル</a>
+            <a href="https://www.youtube.com/@StudioLampkeep" target="_blank" rel="noopener noreferrer">公式 YouTube (@StudioLampkeep) &#8599;</a>
+            <a href="https://play.google.com/store/apps/details?id=com.lampkeep.parkingdojo" target="_blank" rel="noopener noreferrer">Google Play ストア &#8599;</a>
+        </div>
+        <div>&copy; 2026 Studio LampKeep (蒼灯機関). All Rights Reserved.</div>
+    </div>
+</div>
+
+<script>
+    function filterLang(mode, btn) {
+        document.querySelectorAll('.lang-tab').forEach(b => b.classList.remove('active'));
+        if (btn) btn.classList.add('active');
+        const ja = document.getElementById('secJa');
+        const en = document.getElementById('secEn');
+        if (mode === 'ja') {
+            ja.style.display = 'block';
+            en.style.display = 'none';
+        } else if (mode === 'en') {
+            ja.style.display = 'none';
+            en.style.display = 'block';
+            en.style.marginTop = '0';
+            en.style.paddingTop = '0';
+            en.style.borderTop = 'none';
+        } else {
+            ja.style.display = 'block';
+            en.style.display = 'block';
+            en.style.marginTop = '48px';
+            en.style.paddingTop = '40px';
+            en.style.borderTop = '1px dashed rgba(255, 202, 40, 0.24)';
+        }
+    }
+</script>
+
+</body>
+</html>

@@ -843,12 +843,14 @@ button {
 }
 
 .work-card.theme-pink .work-visual,
-.work-card.theme-purple .work-visual {
+.work-card.theme-purple .work-visual,
+.work-card.theme-wakaba .work-visual {
   background: radial-gradient(circle at 50% 45%, rgba(16, 26, 48, 0.96) 0%, #040710 85%);
 }
 
 .work-card.theme-pink .work-visual-main,
-.work-card.theme-purple .work-visual-main {
+.work-card.theme-purple .work-visual-main,
+.work-card.theme-wakaba .work-visual-main {
   object-fit: contain;
   padding: 68px 18px 92px;
 }
@@ -911,6 +913,23 @@ button {
 .work-card.theme-crimson:hover {
   border-color: rgba(251, 113, 133, 0.55);
   box-shadow: 0 24px 55px -12px rgba(0, 0, 0, 0.85), 0 0 38px rgba(225, 29, 72, 0.2);
+}
+
+.work-category.wakaba {
+  color: #66bb6a;
+}
+
+.work-card.theme-wakaba {
+  border-color: rgba(67, 160, 71, 0.32);
+}
+
+.work-card.theme-wakaba:hover {
+  border-color: rgba(102, 187, 106, 0.62);
+  box-shadow: 0 24px 55px -12px rgba(0, 0, 0, 0.85), 0 0 38px rgba(67, 160, 71, 0.22);
+}
+
+.work-card.theme-wakaba .work-features li svg {
+  color: #66bb6a;
 }
 
 .works-group-label {

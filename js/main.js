@@ -188,6 +188,49 @@ const APP_DATA = {
       { text: '公式取扱説明書 (PDF 10P)', url: 'novel-ai-reader/小説AI朗読_全機能取扱説明書_完全マニュアル.pdf', isExternal: false, isSecondary: true },
       { text: 'プライバシーポリシー', url: 'novel-ai-reader/privacy.html', isExternal: false, isSecondary: true }
     ]
+  },
+  papaparking: {
+    title: 'パパの駐車道場｜バック・縦列駐車シミュレーター',
+    subtitle: "Papa's Parking Dojo (v1.1.0)",
+    category: '駐車練習シミュレーター × 7表情パパコーチ',
+    tag: 'Android 8.0+ / クローズドテスト配信中 (v1.1.0)',
+    platform: 'Android 8.0+',
+    price: '基本無料 / 免許皆伝プレミアムパス ¥480（1回限り買い切り）',
+    packageId: 'com.lampkeep.parkingdojo',
+    distribution: 'Google Play クローズドテスト配信中',
+    specs: [
+      { label: 'プラットフォーム', value: 'Android 8.0+ (API 26+)' },
+      { label: '最新バージョン', value: 'v1.1.0' },
+      { label: '収録ステージ', value: '全8ステージ（無料5コース＋EX3コース：立体P・コインP・雨の夜）' },
+      { label: '車種サイズ / 愛車', value: '3車種サイズ（軽・普通・大型ミニバンEX）＆ 全5種の愛車スキン（ゴールド免許号含む）' },
+      { label: '学習機能', value: 'リアルタイムタイヤ軌道予測・外輪差ガイド・自動お手本デモ・1手戻す・全10種の「パパの虎の巻」' },
+      { label: '料金体系', value: '基本無料（運転中広告なし） / 買い切りプレミアムパス ¥480（全広告非表示＆EX全解放）' },
+      { label: 'パッケージID', value: 'com.lampkeep.parkingdojo' }
+    ],
+    description: `「バック駐車ってハンドルをどっちに切るの？」「縦列駐車や立体駐車場が怖い…」を笑顔で克服する2D駐車練習シミュレーター。
+リアルタイムのタイヤ軌道予測と外輪差ガイド、軽・普通・大型ミニバン（EX）の3車種サイズ切替、自動お手本デモ、1手戻す機能、7表情パパコーチの実況ツッコミ＆全10種の「パパの虎の巻」図鑑を収録。アカウント登録不要・オフライン練習OKです。`,
+    features: [
+      '全8ステージ収録（無料5＋EX3）：方向変換（左・右）・縦列駐車・コンビニ・実家の狭い車庫から、立体駐車場・コインP・雨の夜まで',
+      'リアルタイム軌道予測＆外輪差ガイド：後輪の軌跡とフロントの膨らみを目で見て直感的に理解',
+      '3車種サイズ＆全5種の愛車スキン：軽自動車・普通車・大型ミニバン（EX）、限定「ゴールド免許号」まで収録',
+      '全10種の「パパの虎の巻」＆自動お手本デモ：駐車の4大鉄則・黄金45度・切り返し4大公式をいつでも復習可能',
+      '基本無料＆1回限り買い切りプレミアムパス（¥480）：運転中の広告表示なし。買い切りで全広告非表示＆EX全解放'
+    ],
+    gallery: [
+      { src: 'assets/img/papa-parking-dojo/feature_graphic.png', caption: '公式キービジュアル：パパの駐車道場（全8ステージ・3車種サイズ）' },
+      { src: 'assets/img/papa-parking-dojo/screen_01_title.png', caption: '① タイトル＆全8ステージ・3車種サイズ選択' },
+      { src: 'assets/img/papa-parking-dojo/screen_02_back_parking.png', caption: '② バック駐車：リアルタイムタイヤ軌道予測＆目印ピン' },
+      { src: 'assets/img/papa-parking-dojo/screen_03_parallel_parking.png', caption: '③ 縦列駐車：黄金45度＆ドアミラー目印ガイド' },
+      { src: 'assets/img/papa-parking-dojo/screen_04_papa_coach.png', caption: '④ 雨の夜EX＆7表情パパコーチの愛情ツッコミ' },
+      { src: 'assets/img/papa-parking-dojo/screen_05_techniques.png', caption: '⑤ 全10種の「パパの虎の巻（駐車テク図鑑）」' },
+      { src: 'assets/img/papa-parking-dojo/screen_06_result_skins.png', caption: '⑥ 免許証風リザルト＆限定「ゴールド免許号」含む全5種愛車' }
+    ],
+    links: [
+      { text: 'Google Play ストアで入手', url: 'https://play.google.com/store/apps/details?id=com.lampkeep.parkingdojo', isExternal: true },
+      { text: 'パパの駐車道場 特設ページ', url: 'papa-parking-dojo/index.html', isExternal: false },
+      { text: '公式YouTube (@StudioLampkeep)', url: 'https://www.youtube.com/@StudioLampkeep', isExternal: true, isSecondary: true },
+      { text: 'プライバシーポリシー', url: 'papa-parking-dojo-privacy.html', isExternal: false, isSecondary: true }
+    ]
   }
 };
 
