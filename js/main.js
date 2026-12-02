@@ -127,34 +127,34 @@ const APP_DATA = {
   },
 
   papaparking: {
-    title: 'パパの駐車道場｜バック・縦列駐車シミュレーター',
-    subtitle: "Papa's Parking Dojo (Android クローズドテスト v1.1.0)",
-    category: '駐車練習シミュレーター × 7表情パパコーチ',
+    title: 'パパの駐車道場｜運転席3Dバック・縦列駐車',
+    subtitle: "Papa's Parking Dojo 3D (Android クローズドテスト v2.0.0)",
+    category: '横画面3D運転席シミュレーター × ライブ左右サイドミラー',
     specs: [
-      { label: 'ステータス', value: '🧪 Android クローズドテスト配信中 (v1.1.0)' },
-      { label: '対応環境', value: 'Android 8.0+ / オフライン練習OK' },
-      { label: '収録ステージ', value: '全8ステージ（無料5コース＋EX3コース：立体P・コインP・雨の夜）' },
-      { label: '車種サイズ / 愛車', value: '3車種サイズ（軽・普通・大型ミニバンEX）＆ 全5種愛車スキン（ゴールド免許号含む）' },
-      { label: '学習機能', value: 'リアルタイムタイヤ軌道予測・外輪差ガイド・自動お手本デモ・1手戻す・全10種「パパの虎の巻」' },
-      { label: '料金体系', value: '基本無料（運転中広告なし） / 買い切りプレミアムパス ¥480' }
+      { label: 'ステータス', value: '🧪 Android クローズドテスト配信中 (v2.0.0)' },
+      { label: '対応環境・操作', value: 'Android 8.0+ / ジャイロ傾け操舵・タッチ・USB/Bluetoothゲームパッド対応' },
+      { label: 'コックピット', value: '右ハンドル3D運転席（娘＋助手席パパ）・ライブ左右ミラー・切替式バックモニター（OFFで+30%）' },
+      { label: '収録ステージ', value: '全12ステージ（無料8［回転寿司・天空屋上含む］＋EX4［立体柱・雨夜・月面0.35G・巨大恐竜］）' },
+      { label: 'スピード・車種', value: 'アクセルのみ4段階一定速（初級×1.0〜鬼×2.8）・3車種サイズ・全5種愛車・全11枚「虎の巻」' },
+      { label: '料金体系', value: '基本無料（運転中広告なし・オフラインOK） / 買い切りプレミアムパス ¥480' }
     ],
-    description: `「バック駐車ってハンドルをどっちに切るの？」「縦列駐車や立体駐車場が怖い…」を笑顔で克服する2D駐車練習シミュレーター。
-リアルタイムのタイヤ軌道予測と外輪差ガイド、軽・普通・大型ミニバン（EX）の3車種サイズ切替、自動お手本デモ、1手戻す機能、7表情パパコーチの実況ツッコミ＆全10種の「パパの虎の巻」図鑑を収録。アカウント登録不要・オフライン練習OKです。`,
+    description: `横画面一人称3D運転席視点へ完全進化！右ハンドル運転席の娘の背中越しに、フロントガラス・左右ライブサイドミラー・ON/OFF切替式バックモニター（OFFで+30%リスクボーナス）を見ながら挑むコミカル3D駐車シミュレーターです。
+Androidジャイロ傾け操作＆USB/Bluetoothゲームパッドに対応し、ブレーキなしの4段階一定速と紙一重コンボ、画面を邪魔しない「声と字幕だけ」の後部座席ギャラリーを搭載。回転寿司・天空屋上・月面0.35G・巨大恐竜まで全12ステージを収録しています。`,
     features: [
-      '全8ステージ収録（無料5＋EX3）：方向変換（左・右）・縦列駐車・コンビニ・狭い車庫から立体P・コインP・雨の夜まで',
-      'リアルタイム軌道予測＆外輪差ガイド：後輪の軌跡とフロントの膨らみを目で見て直感的に理解',
-      '3車種サイズ＆全5種の愛車スキン：軽自動車・普通車・大型ミニバン（EX）、限定「ゴールド免許号」収録',
-      '全10種の「パパの虎の巻」＆自動お手本デモ：駐車の4大鉄則・黄金45度・切り返し公式を図鑑で復習',
-      '基本無料＆1回限り買い切りプレミアムパス（¥480）：運転中の広告表示なし'
+      '横画面一人称3D運転席＆ライブ左右サイドミラー：右下に運転席の娘、左下に助手席パパ。バックモニターOFFでリスクボーナス×1.30',
+      'Androidジャイロ＆USB/Bluetoothゲームパッド対応：スマホ傾け操舵（ワンタップ水平補正付き）＆タッチ操作フォールバック',
+      'アクセルのみ（ブレーキなし！）＆4段階一定速：初級×1.0〜鬼×2.8の惰性停止＋紙一重コンボ＆ヒットストップ演出',
+      '全12ステージ収録（無料8＋EX4）：教習所・コンビニ・狭い車庫・45°斜め・回転寿司・天空屋上＋EX立体柱・雨夜・月面0.35G・巨大恐竜',
+      'オプション後部座席ギャラリー（声と字幕のみ）＆全11枚「パパの虎の巻」・3車種サイズ・全5種愛車（限定ゴールド免許号）収録'
     ],
     gallery: [
-      { src: 'assets/img/optimized/papa-parking-dojo/feature_graphic.webp', thumb: 'assets/img/optimized/papa-parking-dojo/feature_graphic_thumb.webp', caption: '公式キービジュアル：パパの駐車道場（全8ステージ・3車種サイズ）' },
-      { src: 'assets/img/optimized/papa-parking-dojo/screen_01_title.webp', thumb: 'assets/img/optimized/papa-parking-dojo/screen_01_title_thumb.webp', caption: '① タイトル＆全8ステージ・3車種サイズ選択' },
-      { src: 'assets/img/optimized/papa-parking-dojo/screen_02_back_parking.webp', thumb: 'assets/img/optimized/papa-parking-dojo/screen_02_back_parking_thumb.webp', caption: '② バック駐車：リアルタイムタイヤ軌道予測＆目印ピン' },
-      { src: 'assets/img/optimized/papa-parking-dojo/screen_03_parallel_parking.webp', thumb: 'assets/img/optimized/papa-parking-dojo/screen_03_parallel_parking_thumb.webp', caption: '③ 縦列駐車：黄金45度＆ドアミラー目印ガイド' },
-      { src: 'assets/img/optimized/papa-parking-dojo/screen_04_papa_coach.webp', thumb: 'assets/img/optimized/papa-parking-dojo/screen_04_papa_coach_thumb.webp', caption: '④ 雨の夜EX＆7表情パパコーチの愛情ツッコミ' },
-      { src: 'assets/img/optimized/papa-parking-dojo/screen_05_techniques.webp', thumb: 'assets/img/optimized/papa-parking-dojo/screen_05_techniques_thumb.webp', caption: '⑤ 全10種の「パパの虎の巻（駐車テク図鑑）」' },
-      { src: 'assets/img/optimized/papa-parking-dojo/screen_06_result_skins.webp', thumb: 'assets/img/optimized/papa-parking-dojo/screen_06_result_skins_thumb.webp', caption: '⑥ 免許証風リザルト＆限定「ゴールド免許号」含む全5種愛車' }
+      { src: 'assets/img/optimized/papa-parking-dojo/feature_graphic.webp', thumb: 'assets/img/optimized/papa-parking-dojo/feature_graphic_thumb.webp', caption: '公式キービジュアル：パパの駐車道場 v2.0.0（横画面3D運転席・全12ステージ）' },
+      { src: 'assets/img/optimized/papa-parking-dojo/screen_01_title.webp', thumb: 'assets/img/optimized/papa-parking-dojo/screen_01_title_thumb.webp', caption: '① 全12ステージ（無料8＋EX4）＆4段階スピード・3車種サイズ選択' },
+      { src: 'assets/img/optimized/papa-parking-dojo/screen_02_back_parking.webp', thumb: 'assets/img/optimized/papa-parking-dojo/screen_02_back_parking_thumb.webp', caption: '② 右ハンドル運転席3D視点＆左右ライブサイドミラー・バックモニター' },
+      { src: 'assets/img/optimized/papa-parking-dojo/screen_03_parallel_parking.webp', thumb: 'assets/img/optimized/papa-parking-dojo/screen_03_parallel_parking_thumb.webp', caption: '③ バックモニターOFF（+30%ボーナス）＆ノーブレーキ惰性・紙一重コンボ' },
+      { src: 'assets/img/optimized/papa-parking-dojo/screen_04_papa_coach.webp', thumb: 'assets/img/optimized/papa-parking-dojo/screen_04_papa_coach_thumb.webp', caption: '④ 回転寿司レーン駐車＆声と字幕だけの後部座席ギャラリー' },
+      { src: 'assets/img/optimized/papa-parking-dojo/screen_05_techniques.webp', thumb: 'assets/img/optimized/papa-parking-dojo/screen_05_techniques_thumb.webp', caption: '⑤ 月面クレーター0.35G EX＆全11枚「パパの虎の巻」図鑑' },
+      { src: 'assets/img/optimized/papa-parking-dojo/screen_06_result_skins.webp', thumb: 'assets/img/optimized/papa-parking-dojo/screen_06_result_skins_thumb.webp', caption: '⑥ リスク＆リワードSランク認定証＆限定「ゴールド免許号」含む全5種愛車' }
     ],
     links: [
       { text: 'パパの駐車道場 特設ページ', url: 'papa-parking-dojo/index.html', isExternal: false },
