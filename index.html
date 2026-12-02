@@ -4,10 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Studio LampKeep (蒼灯機関) - 公式Webサイト | インディーゲーム＆アプリ開発</title>
-  
-  <meta name="description" content="Studio LampKeep (蒼灯機関) の公式ポータルサイト。『Prince of Chaos (混沌迷宮と呪いの公子)』『LampDrop：混沌迷宮の蒼き灯火』『源氏物語＆青空文庫AI朗読｜現代超訳・PDFも聴ける』をはじめとする独自の世界観と手触りにこだわったゲーム・アプリを開発・公開しています。">
-  <meta name="keywords" content="Studio LampKeep, 蒼灯機関, Prince of Chaos, LampDrop, ランプドロップ, 源氏物語＆青空文庫AI朗読, 源氏物語, 青空文庫＆文書AI朗読, インディーゲーム, Androidゲーム, レトロゲーム">
-  
+
+  <meta name="description" content="Studio LampKeep (蒼灯機関) の公式ポータルサイト。公開中の『LampDrop：混沌迷宮の蒼き灯火』『源氏物語＆青空文庫AI朗読』に加え、開発中・先行テスト中の『Prince of Chaos: Hack & Slash』『パパの駐車道場』『Prince of Chaos』をご紹介しています。">
+  <meta name="keywords" content="Studio LampKeep, 蒼灯機関, LampDrop, 源氏物語＆青空文庫AI朗読, Prince of Chaos Hack and Slash, パパの駐車道場, Prince of Chaos, インディーゲーム, Androidアプリ">
+
   <!-- OGP & Canonical -->
   <link rel="canonical" href="https://studiolampkeep.github.io/LampKeeper2026.github.io/">
   <meta property="og:title" content="Studio LampKeep (蒼灯機関) - 公式Webサイト">
@@ -37,19 +37,21 @@
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="apple-touch-icon" href="assets/img/brand/logo.png">
 
-  <!-- Google Fonts: Cinzel (Gothic Monumental) + Shippori Mincho (Literary Gothic) + Space Grotesk + Inter -->
+  <!-- Streamlined Non-Blocking Google Fonts (1 Weight Display/Mincho, Essential UI Sans) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Inter:wght@400;500;600;700&family=Shippori+Mincho:wght@500;600;700;800&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Inter:wght@400;600;700&family=Shippori+Mincho:wght@700&family=Space+Grotesk:wght@700&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Inter:wght@400;600;700&family=Shippori+Mincho:wght@700&family=Space+Grotesk:wght@700&display=swap"></noscript>
 
+  <link rel="preload" as="image" href="assets/img/optimized/blockdrop/feature_graphic.webp" type="image/webp">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-  <!-- Ambient Particle Canvas Engine -->
+  <!-- Fixed Lightweight Ambient Backdrop & Viewport-Locked Particle Canvas -->
+  <div class="ambient-backdrop" aria-hidden="true"></div>
   <div class="lantern-particle-wrapper" aria-hidden="true">
     <canvas id="lantern-canvas"></canvas>
-    <div class="lantern-vignette"></div>
   </div>
 
   <!-- Site Header -->
@@ -57,22 +59,23 @@
     <div class="container nav-container">
       <a href="#" class="brand-logo">
         <div class="brand-icon-wrapper">
-          <img src="assets/img/brand/logo.png" alt="Studio LampKeep Logo">
+          <img src="assets/img/optimized/brand/logo.webp" alt="Studio LampKeep Logo" width="40" height="40" decoding="async">
         </div>
         <div class="brand-name">Studio LampKeep <span>(蒼灯機関)</span></div>
       </a>
 
-      <nav>
+      <nav aria-label="Primary Navigation">
         <ul class="nav-links">
-          <li><a href="#works" class="nav-link">作品一覧 (Works)</a></li>
-          <li><a href="#videos" class="nav-link">公式動画 (YouTube)</a></li>
-          <li><a href="#about" class="nav-link">スタジオ紹介 (About)</a></li>
-          <li><a href="#policies" class="nav-link">プライバシー・規約</a></li>
+          <li><a href="#works" class="nav-link">作品一覧</a></li>
+          <li><a href="#wip-projects" class="nav-link">開発中・テスト中</a></li>
+          <li><a href="#videos" class="nav-link">公式動画</a></li>
+          <li><a href="#about" class="nav-link">スタジオ紹介</a></li>
+          <li><a href="#policies" class="nav-link">プライバシー</a></li>
           <li><a href="#contact" class="nav-btn">お問い合わせ</a></li>
         </ul>
       </nav>
 
-      <button class="mobile-menu-toggle" aria-label="Toggle Navigation Menu">
+      <button class="mobile-menu-toggle" aria-label="ナビゲーションメニューを開閉" aria-expanded="false">
         <span></span>
         <span></span>
         <span></span>
@@ -80,776 +83,885 @@
     </div>
   </header>
 
-  <!-- Hero Section with Split Floating Showcase Deck -->
-  <section class="hero-section">
-    <div class="container">
-      <div class="hero-grid">
-        
-        <!-- Left: Copy & Actions -->
-        <div class="hero-content">
-          <div class="hero-badge">
-            <span>✦</span> STUDIO LAMPKEEP OFFICIAL PORTAL
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-grid">
+
+          <!-- Left: Copy & Actions -->
+          <div class="hero-content">
+            <div class="hero-badge">
+              <span>✦</span> STUDIO LAMPKEEP OFFICIAL PORTAL
+            </div>
+            <h1 class="hero-title">
+              灯火が照らす、独自の迷宮と<br>
+              <span class="gradient-text">熱狂の世界へ</span>
+            </h1>
+            <p class="hero-lead">
+              本格アーケードパズル×迷宮RPG、名作『源氏物語』に声と絵巻を宿すAI朗読アプリ、
+              そして開発中・先行テスト中の3DハクスラRPGや駐車練習シミュレーターまで。
+              手触りの心地よさと独自の世界観にこだわる、Studio LampKeep の公式ポータルです。
+            </p>
+
+            <div class="hero-actions">
+              <a href="#works" class="btn-primary">
+                <span>🎮</span> 作品を見る
+              </a>
+              <a href="#wip-projects" class="btn-secondary">
+                <span>🚧</span> 開発中・新作を見る
+              </a>
+              <a href="https://www.youtube.com/@StudioLampkeep" target="_blank" rel="noopener noreferrer" class="btn-secondary btn-youtube-hero">
+                <span>▶</span> 公式YouTube ↗
+              </a>
+            </div>
+
+            <div class="hero-stats-bar">
+              <div class="stat-item">
+                <div class="stat-number accent-live">2</div>
+                <div class="stat-label">Released Apps</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-number accent-wip">3</div>
+                <div class="stat-label">In Dev / Testing</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-number">10+</div>
+                <div class="stat-label">Languages</div>
+              </div>
+            </div>
           </div>
-          <h1 class="hero-title">
-            灯火が照らす、独自の迷宮と<br>
-            <span class="gradient-text">熱狂の世界へ</span>
-          </h1>
-          <p class="hero-lead">
-            本格アーケードの魂を受け継ぐゴシック落下パズル、112場面の会話劇と地下迷宮を往くダークファンタジーRPG、そしてAI技術で名作文学に命を吹き込む朗読プレイヤー。<br>
-            手触りの良さと唯一無二の世界観に妥協しない、Studio LampKeep の世界へようこそ。
+
+          <!-- Right: Floating Showcase Deck (Top 3 Featured Highlights) -->
+          <div class="hero-deck-wrapper" aria-label="注目タイトルのプレビュー">
+            <div class="deck-glow-ambient" aria-hidden="true"></div>
+
+            <!-- Card 1: Prince of Chaos: Hack & Slash (NEW Closed Testing) -->
+            <a href="#work-pochackslash" class="deck-card card-hackslash" data-open-modal="pochackslash">
+              <img src="assets/img/optimized/poc-hackslash/feature_graphic.webp" alt="Prince of Chaos: Hack &amp; Slash" class="deck-thumb" width="480" height="270" decoding="async" fetchpriority="high">
+              <div class="deck-meta">
+                <span class="deck-tag" style="color:#fb7185; border-color:rgba(244,63,94,0.5);">3D Hack &amp; Slash</span>
+                <span class="deck-platform" style="color:#7dd3fc;">🧪 先行テスト中</span>
+              </div>
+              <div class="deck-title">Prince of Chaos: Hack &amp; Slash</div>
+            </a>
+
+            <!-- Card 2: LampDrop -->
+            <a href="#work-lampdrop" class="deck-card card-lampdrop" data-open-modal="blockdrop">
+              <img src="assets/img/optimized/blockdrop/feature_graphic.webp" alt="LampDrop" class="deck-thumb" width="480" height="270" decoding="async" fetchpriority="high">
+              <div class="deck-meta">
+                <span class="deck-tag" style="color:var(--lampdrop-rose); border-color:rgba(251,113,133,0.5);">Arcade × RPG</span>
+                <span class="deck-platform" style="color:#6ee7b7;">● 公開中</span>
+              </div>
+              <div class="deck-title">LampDrop：混沌迷宮の蒼き灯火</div>
+            </a>
+
+            <!-- Card 3: Genji & AI Novel Reader -->
+            <a href="#work-novelreader" class="deck-card card-reader" data-open-modal="novelreader">
+              <img src="assets/img/optimized/novelreader/feature_graphic.webp" alt="源氏物語＆青空文庫AI朗読" class="deck-thumb" width="480" height="270" decoding="async" fetchpriority="high">
+              <div class="deck-meta">
+                <span class="deck-tag" style="color:var(--reader-violet); border-color:rgba(168,85,247,0.5);">AI Audiobook</span>
+                <span class="deck-platform" style="color:#6ee7b7;">● 公開中</span>
+              </div>
+              <div class="deck-title">源氏物語＆青空文庫AI朗読</div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Jump Lineup Strip (All 5 Titles at a Glance) -->
+        <div class="hero-lineup-strip" aria-label="全5タイトル クイックアクセス">
+          <span class="lineup-strip-label">ALL 5 TITLES</span>
+          <div class="lineup-chips">
+            <a href="#work-lampdrop" class="lineup-chip">
+              <img src="assets/img/optimized/blockdrop/icon.webp" alt="" width="24" height="24" decoding="async">
+              <span class="chip-dot live" title="公開中"></span>
+              <span>LampDrop</span>
+            </a>
+            <a href="#work-novelreader" class="lineup-chip">
+              <img src="assets/img/optimized/novelreader/icon.webp" alt="" width="24" height="24" decoding="async">
+              <span class="chip-dot live" title="公開中"></span>
+              <span>源氏物語＆青空文庫AI朗読</span>
+            </a>
+            <a href="#work-pochackslash" class="lineup-chip">
+              <img src="assets/img/optimized/poc-hackslash/icon.webp" alt="" width="24" height="24" decoding="async">
+              <span class="chip-dot test" title="先行テスト・開発中"></span>
+              <span>PoC: Hack &amp; Slash</span>
+            </a>
+            <a href="#work-papaparking" class="lineup-chip">
+              <img src="assets/img/optimized/papa-parking-dojo/icon.webp" alt="" width="24" height="24" decoding="async">
+              <span class="chip-dot test" title="先行テスト・開発中"></span>
+              <span>パパの駐車道場</span>
+            </a>
+            <a href="#work-poc" class="lineup-chip">
+              <img src="assets/img/optimized/poc/icon.webp" alt="" width="24" height="24" decoding="async">
+              <span class="chip-dot wip" title="製作中"></span>
+              <span>Prince of Chaos</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="alchemical-divider" aria-hidden="true">
+      <span class="divider-line"></span>
+      <span class="divider-gem">✦</span>
+      <span class="divider-line"></span>
+    </div>
+
+    <!-- Works Showcase Section -->
+    <section id="works" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Featured Works</span>
+          <h2 class="section-title">公開中 ＆ 開発中タイトル</h2>
+          <p class="section-desc">
+            指先に馴染む手触りと、心に残る世界観。Google Play で公開中のタイトルから、クローズドテスト配信中・鋭意製作中の新作まで一挙にご紹介します。
           </p>
-
-          <div class="hero-actions">
-            <a href="#works" class="btn-primary">
-              <span>🎮</span> 公開作品を見る
-            </a>
-            <a href="#videos" class="btn-secondary">
-              <span>🎬</span> 公式PV・動画
-            </a>
-            <a href="https://www.youtube.com/@StudioLampkeep" target="_blank" rel="noopener noreferrer" class="btn-secondary" style="border-color: rgba(248, 113, 113, 0.45); color: #fecaca;">
-              <span>▶</span> 公式YouTube ↗
-            </a>
-          </div>
-
-          <div class="hero-stats-bar">
-            <div class="stat-item">
-              <div class="stat-number">2</div>
-              <div class="stat-label">Released Apps</div>
-            </div>
-            <div class="stat-item">
-              <div class="stat-number">2</div>
-              <div class="stat-label">In Development</div>
-            </div>
-            <div class="stat-item">
-              <div class="stat-number">10 Langs</div>
-              <div class="stat-label">Global Support</div>
-            </div>
-          </div>
         </div>
 
-        <!-- Right: Floating Interactive Showcase Deck -->
-        <div class="hero-deck-wrapper" aria-hidden="true">
-          <div class="deck-glow-ambient"></div>
-
-          <!-- Mini Card 1: PoC -->
-          <a href="#works" class="deck-card card-poc" data-open-modal="poc">
-            <img src="assets/img/poc/hero.jpg" alt="Prince of Chaos" class="deck-thumb">
-            <div class="deck-meta">
-              <span class="deck-tag" style="color:var(--poc-gold); border-color:var(--poc-gold);">3D Dungeon RPG</span>
-              <span class="deck-platform" style="color:#fde68a;">🚧 製作中</span>
-            </div>
-            <div class="deck-title">Prince of Chaos</div>
-          </a>
-
-          <!-- Mini Card 2: LampDrop -->
-          <a href="#works" class="deck-card card-lampdrop" data-open-modal="blockdrop">
-            <img src="assets/img/blockdrop/feature_graphic.png" alt="LampDrop" class="deck-thumb">
-            <div class="deck-meta">
-              <span class="deck-tag" style="color:var(--lampdrop-rose); border-color:var(--lampdrop-rose);">Arcade × RPG</span>
-              <span class="deck-platform">Google Play 公開中</span>
-            </div>
-            <div class="deck-title">LampDrop：混沌迷宮の蒼き灯火</div>
-          </a>
-
-          <!-- Mini Card 3: Reader -->
-          <a href="#works" class="deck-card card-reader" data-open-modal="novelreader">
-            <img src="assets/img/novelreader/feature_graphic.png" alt="源氏物語＆青空文庫AI朗読" class="deck-thumb">
-            <div class="deck-meta">
-              <span class="deck-tag" style="color:var(--reader-violet); border-color:var(--reader-violet);">源氏54帖 × AI朗読</span>
-              <span class="deck-platform">Google Play 公開中</span>
-            </div>
-            <div class="deck-title">源氏物語＆青空文庫AI朗読</div>
-          </a>
+        <!-- Filter Bar with Accurate Counts -->
+        <div class="filter-bar" role="tablist" aria-label="作品カテゴリー絞り込み">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">
+            すべて <span class="filter-count">5</span>
+          </button>
+          <button class="filter-btn" data-filter="released" role="tab" aria-selected="false">
+            ● 公開中 <span class="filter-count">2</span>
+          </button>
+          <button class="filter-btn" data-filter="wip" role="tab" aria-selected="false">
+            🚧 開発中・テスト中 <span class="filter-count">3</span>
+          </button>
+          <button class="filter-btn" data-filter="game" role="tab" aria-selected="false">
+            ゲーム <span class="filter-count">4</span>
+          </button>
+          <button class="filter-btn" data-filter="app" role="tab" aria-selected="false">
+            ツール・AI <span class="filter-count">2</span>
+          </button>
         </div>
 
+        <div class="works-list">
+
+          <!-- Group 1: Released -->
+          <div class="works-group-label live" data-group="released">
+            <span>✦ 公開中タイトル — LIVE ON GOOGLE PLAY</span>
+          </div>
+
+          <!-- Project 1: LampDrop (Released) -->
+          <article id="work-lampdrop" class="work-card theme-pink reveal" data-category="game released">
+            <div class="work-visual">
+              <div class="work-visual-top">
+                <div class="work-visual-badges">
+                  <span class="badge-tag status-live">● Google Play 公開中</span>
+                  <span class="badge-tag platform-android">Android</span>
+                  <span class="badge-tag">9言語・公式MV収録</span>
+                </div>
+                <button class="work-zoom-btn" data-open-modal="blockdrop" aria-label="LampDrop の詳細・ギャラリーを開く">
+                  ⤢ 拡大
+                </button>
+              </div>
+              <div class="work-stage" data-open-modal="blockdrop">
+                <img src="assets/img/optimized/blockdrop/feature_graphic.webp" alt="LampDrop：混沌迷宮の蒼き灯火" class="work-visual-main" loading="lazy" decoding="async">
+              </div>
+              <div class="work-visual-thumbs" aria-label="LampDrop スクリーンショット切替">
+                <img src="assets/img/optimized/blockdrop/feature_graphic_thumb.webp" alt="キービジュアル" data-src="assets/img/optimized/blockdrop/feature_graphic.webp" class="active" loading="lazy" decoding="async" width="68" height="44">
+                <img src="assets/img/optimized/blockdrop/promo_01_battle_thumb.webp" alt="迷宮バトル" data-src="assets/img/optimized/blockdrop/promo_01_battle.webp" loading="lazy" decoding="async" width="68" height="44">
+                <img src="assets/img/optimized/blockdrop/promo_02_slash_thumb.webp" alt="必殺ブレイク" data-src="assets/img/optimized/blockdrop/promo_02_slash.webp" loading="lazy" decoding="async" width="68" height="44">
+                <img src="assets/img/optimized/blockdrop/promo_03_bestiary_thumb.webp" alt="魔物図鑑" data-src="assets/img/optimized/blockdrop/promo_03_bestiary.webp" loading="lazy" decoding="async" width="68" height="44">
+                <img src="assets/img/optimized/blockdrop/promo_04_mv_thumb.webp" alt="公式ボーカルMV" data-src="assets/img/optimized/blockdrop/promo_04_mv.webp" loading="lazy" decoding="async" width="68" height="44">
+                <img src="assets/img/optimized/blockdrop/promo_05_hybrid_thumb.webp" alt="多彩なモード＆EX深淵" data-src="assets/img/optimized/blockdrop/promo_05_hybrid.webp" loading="lazy" decoding="async" width="68" height="44">
+              </div>
+            </div>
+
+            <div class="work-info">
+              <div>
+                <div class="work-category pink">✦ 本格アーケードパズル × ダークファンタジー迷宮RPG</div>
+                <div class="work-title-group">
+                  <img src="assets/img/optimized/blockdrop/icon.webp" alt="LampDrop Icon" class="work-app-icon" loading="lazy" decoding="async" width="48" height="48">
+                  <h3 class="work-title">LampDrop</h3>
+                </div>
+                <p class="work-subtitle">― 混沌迷宮の蒼き灯火 (LampDrop: Chaos Labyrinth) ―</p>
+                <p class="work-description">
+                  一列消せば、敵を両断。キレのある本格アーケードパズルの爽快感に、重厚なゴシック迷宮RPGカードバトルが完全融合。
+                  透き通るガラス盤面で同色ランプを繋ぐ<strong>『ランタン共鳴』</strong>、装甲を貫く<strong>『秘剣・回転入れ』</strong>、必殺詠唱を砕く<strong>『テレグラフ破り』</strong>で全6階層と15大ボス、さらにクリア後の<strong>EX深淵</strong>を制覇せよ！
+                </p>
+
+                <ul class="work-features">
+                  <li>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span><strong>全46枚フルアートカード ＆ 15大ボス死闘</strong>：前衛モブ波状戦、固有登場演出ボス、精霊クロ救援＆歌姫ウタ聖歌</span>
+                  </li>
+                  <li>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span><strong>直感操作 ＆ 自動難易度『魔導炉』</strong>：左右回転、NEXT ⇄ 2NDタップ入替、全6章体験型道場からEX深淵（LV60–99）まで</span>
+                  </li>
+                  <li>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span><strong>日英6本ボーカルMV・シアター ＆ 9言語対応</strong>：基本無料／買い切りプレミアムパス（¥600）で全要素を解放</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="work-footer">
+                <a href="https://play.google.com/store/apps/details?id=com.lampkeep.blockdrop1988" target="_blank" rel="noopener noreferrer" class="btn-card-action btn-card-primary">
+                  Google Play で入手 ↗
+                </a>
+                <a href="lampdrop/index.html" class="btn-card-action btn-card-secondary">
+                  特設公式サイト ↗
+                </a>
+                <a href="https://www.youtube.com/watch?v=hOTzv1ojSjA" target="_blank" rel="noopener noreferrer" class="btn-card-action btn-card-youtube">
+                  🎬 公式PV ↗
+                </a>
+                <button class="btn-card-action btn-card-secondary" data-open-modal="blockdrop">
+                  詳細・ギャラリー
+                </button>
+                <a href="lampdrop-privacy.html" class="btn-card-ghost">
+                  プライバシーポリシー
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Novel AI Reader (Released) -->
+          <article id="work-novelreader" class="work-card reverse theme-purple reveal" data-category="app released">
+            <div class="work-visual">
+              <div class="work-visual-top">
+                <div class="work-visual-badges">
+                  <span class="badge-tag status-live">● Google Play 公開中 (v1.9.3)</span>
+                  <span class="badge-tag platform-android">Android</span>
+                  <span class="badge-tag">源氏物語 全54帖＆4:1絵巻</span>
+                </div>
+                <button class="work-zoom-btn" data-open-modal="novelreader" aria-label="源氏物語＆青空文庫AI朗読の詳細・ギャラリーを開く">
+                  ⤢ 拡大
+                </button>
+              </div>
+              <div class="work-stage" data-open-modal="novelreader">
+                <img src="assets/img/optimized/novelreader/feature_graphic.webp" alt="源氏物語＆青空文庫AI朗読" class="work-visual-main" loading="lazy" decoding="async">
+              </div>
+              <div class="work-visual-thumbs" aria-label="源氏物語＆青空文庫AI朗読 スクリーンショット切替">
+                <img src="assets/img/optimized/novelreader/feature_graphic_thumb.webp" alt="源氏物語 全54帖" data-src="assets/img/optimized/novelreader/feature_graphic.webp" class="active" loading="lazy" decoding="async" width="68" height="44">
+                <img src="assets/img/optimized/novelreader/promo_genji_01_thumb.webp" alt="全54帖＆AI朗読調整" data-src="assets/img/optimized/novelreader/promo_genji_01.webp" loading="lazy" decoding="async" width="68" height="44">
+                <img src="assets/img/optimized/novelreader/promo_genji_02_thumb.webp" alt="4:1平安絵巻＆カーモード" data-src="assets/img/optimized/novelreader/promo_genji_02.webp" loading="lazy" decoding="async" width="68" height="44">
+                <img src="assets/img/optimized/novelreader/promo_genji_03_thumb.webp" alt="現代語超訳＆10言語" data-src="assets/img/optimized/novelreader/promo_genji_03.webp" loading="lazy" decoding="async" width="68" height="44">
+                <img src="assets/img/optimized/novelreader/promo_01_thumb.webp" alt="複数声優オート配役" data-src="assets/img/optimized/novelreader/promo_01.webp" loading="lazy" decoding="async" width="68" height="44">
+                <img src="assets/img/optimized/novelreader/promo_03_thumb.webp" alt="VOICEVOX 9キャラ" data-src="assets/img/optimized/novelreader/promo_03.webp" loading="lazy" decoding="async" width="68" height="44">
+                <img src="assets/img/optimized/novelreader/promo_06_thumb.webp" alt="PDF・Word取り込み" data-src="assets/img/optimized/novelreader/promo_06.webp" loading="lazy" decoding="async" width="68" height="44">
+                <img src="assets/img/optimized/novelreader/promo_07_thumb.webp" alt="4大テーマ・縦書き・BGM" data-src="assets/img/optimized/novelreader/promo_07.webp" loading="lazy" decoding="async" width="68" height="44">
+              </div>
+            </div>
+
+            <div class="work-info">
+              <div>
+                <div class="work-category purple">✦ 『源氏物語』全54帖特別収録 × 4:1動く平安絵巻 × AI朗読ディレクター</div>
+                <div class="work-title-group">
+                  <img src="assets/img/optimized/novelreader/icon.webp" alt="Genji &amp; AI Novel PDF Reader Icon" class="work-app-icon" loading="lazy" decoding="async" width="48" height="48">
+                  <h3 class="work-title">源氏物語＆青空文庫AI朗読</h3>
+                </div>
+                <p class="work-subtitle">― 現代超訳・PDFも聴ける (Genji &amp; AI Novel PDF Reader) ―</p>
+                <p class="work-description">
+                  紫式部『源氏物語』全54帖を完全オフライン特別収録！現代語超訳・古典原文・世界10言語と、場面に連動して流れる8種の4:1平安絵巻スクロールに対応。
+                  青空文庫18,000作品やお手持ちの16+言語PDF・Word文書を、VOICEVOX 9キャラ複数声優＆v1.9.3 AI朗読ディレクターでドラマCDのように聴ける次世代オーディオブックアプリです。
+                </p>
+
+                <ul class="work-features">
+                  <li>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span><strong>『源氏物語』全54帖オフライン ＆ 8種の4:1平安絵巻</strong>：現代超訳・古典原文・10言語切替・1分音声ガイド＆平安用語辞典</span>
+                  </li>
+                  <li>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span><strong>v1.9.3 AI朗読ディレクター ＆ VOICEVOX 9キャラ配役</strong>：古典デフォルト超訳、ライブ調整ステータス、ワンタップ再調整</span>
+                  </li>
+                  <li>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span><strong>画面OFF連続再生・カーモード・16+言語PDF端末ローカル朗読</strong>：アカウント不要・私的文書は端末内完結</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="work-footer">
+                <a href="https://play.google.com/store/apps/details?id=com.lampkeep.novel.aireader" target="_blank" rel="noopener noreferrer" class="btn-card-action btn-card-primary">
+                  Google Play で入手 ↗
+                </a>
+                <a href="novel-ai-reader/index.html" class="btn-card-action btn-card-secondary">
+                  特設公式サイト ↗
+                </a>
+                <a href="https://www.youtube.com/shorts/bz6TLxuQYRQ" target="_blank" rel="noopener noreferrer" class="btn-card-action btn-card-youtube">
+                  🎬 源氏ショート ↗
+                </a>
+                <button class="btn-card-action btn-card-secondary" data-open-modal="novelreader">
+                  詳細・ギャラリー
+                </button>
+                <a href="novel-ai-reader/privacy.html" class="btn-card-ghost">
+                  プライバシーポリシー
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Group 2: In Development & Closed Testing -->
+          <div id="wip-projects" class="works-group-label wip" data-group="wip">
+            <span>🚧 開発中・先行テスト中プロジェクト — IN DEVELOPMENT &amp; CLOSED TESTING</span>
+          </div>
+
+          <!-- Project 3: Prince of Chaos: Hack & Slash (NEW Closed Testing) -->
+          <article id="work-pochackslash" class="work-card theme-crimson reveal" data-category="game wip">
+            <div class="work-visual">
+              <div class="work-visual-top">
+                <div class="work-visual-badges">
+                  <span class="badge-tag status-testing">🧪 先行テスト配信中 (v1.0.0)</span>
+                  <span class="badge-tag platform-android">Android 8.0+</span>
+                  <span class="badge-tag">3Dリアルタイム・ハクスラ</span>
+                </div>
+                <button class="work-zoom-btn" data-open-modal="pochackslash" aria-label="Prince of Chaos: Hack &amp; Slashの詳細・ギャラリーを開く">
+                  ⤢ 拡大
+                </button>
+              </div>
+              <div class="work-stage" data-open-modal="pochackslash">
+                <img src="assets/img/optimized/poc-hackslash/feature_graphic.webp" alt="Prince of Chaos: Hack &amp; Slash" class="work-visual-main" loading="lazy" decoding="async">
+              </div>
+              <div class="work-visual-thumbs" aria-label="Prince of Chaos: Hack &amp; Slash スクリーンショット切替">
+                <img src="assets/img/optimized/poc-hackslash/feature_graphic_thumb.webp" alt="キービジュアル" data-src="assets/img/optimized/poc-hackslash/feature_graphic.webp" class="active" loading="lazy" decoding="async" width="68" height="44">
+                <img src="assets/img/optimized/poc-hackslash/screen_01_combat_thumb.webp" alt="紅蓮の奈落リフト戦闘" data-src="assets/img/optimized/poc-hackslash/screen_01_combat.webp" loading="lazy" decoding="async" width="68" height="44">
+                <img src="assets/img/optimized/poc-hackslash/screen_02_loot_thumb.webp" alt="装備厳選＆一括分解" data-src="assets/img/optimized/poc-hackslash/screen_02_loot.webp" loading="lazy" decoding="async" width="68" height="44">
+                <img src="assets/img/optimized/poc-hackslash/screen_03_skillboard_thumb.webp" alt="星詠みスキルボード" data-src="assets/img/optimized/poc-hackslash/screen_03_skillboard.webp" loading="lazy" decoding="async" width="68" height="44">
+                <img src="assets/img/optimized/poc-hackslash/screen_04_town_thumb.webp" alt="環状城塞王都ナギ" data-src="assets/img/optimized/poc-hackslash/screen_04_town.webp" loading="lazy" decoding="async" width="68" height="44">
+                <img src="assets/img/optimized/poc-hackslash/screen_05_worldmap_thumb.webp" alt="サンクチュアリ大陸図" data-src="assets/img/optimized/poc-hackslash/screen_05_worldmap.webp" loading="lazy" decoding="async" width="68" height="44">
+                <img src="assets/img/optimized/poc-hackslash/screen_06_title_thumb.webp" alt="タイトル＆立体音響" data-src="assets/img/optimized/poc-hackslash/screen_06_title.webp" loading="lazy" decoding="async" width="68" height="44">
+              </div>
+            </div>
+
+            <div class="work-info">
+              <div>
+                <div class="work-category crimson">
+                  ✦ 見下ろし型3Dリアルタイム・ハクスラRPG
+                  <span class="wip-pill-inline testing">NEW · クローズドテスト配信中</span>
+                </div>
+                <div class="work-title-group">
+                  <img src="assets/img/optimized/poc-hackslash/icon.webp" alt="Prince of Chaos: Hack &amp; Slash Icon" class="work-app-icon" loading="lazy" decoding="async" width="48" height="48">
+                  <h3 class="work-title">Prince of Chaos: Hack &amp; Slash</h3>
+                </div>
+                <p class="work-subtitle">― 紅蓮の王都ナギと深淵リフト（開発中 / Android クローズドテスト v1.0.0） ―</p>
+                <p class="work-description">
+                  深淵を斬り裂く、本格見下ろし型<strong>3Dダークファンタジー・ハック＆スラッシュRPG</strong>。
+                  環状城塞<strong>「王都ナギ」</strong>を拠点に、難易度 <strong>Tier I–V</strong> の<strong>「紅蓮の奈落リフト」</strong>へ出撃し、爽快なスキル連撃・ランダム特性の装備厳選・自由な星座ビルドを極めます。全62音源の立体音響を搭載し、Android クローズドテスト配信中です。
+                </p>
+
+                <ul class="work-features">
+                  <li>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span><strong>紅蓮の奈落リフト戦闘 ＆ 深淵ボス「マルゴス」</strong>：血槍・旋風・審判スキル連撃と緊急回避・鮮血の秘薬でTier I–Vを制覇</span>
+                  </li>
+                  <li>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span><strong>装備厳選 ＆ 4星系の星詠みスキルボード</strong>：ランダム特性比較・ワンタップ一括分解、いつでも振り直せる星座ビルド</span>
+                  </li>
+                  <li>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span><strong>全62音源の立体音響 ＆ オフライン・ゲームパッド対応</strong>：4曲シームレスBGM・3層環境音・55種物理モデリングSE収録</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="work-footer">
+                <a href="prince-of-chaos-hackslash/index.html" class="btn-card-action btn-card-primary">
+                  特設公式サイト ↗
+                </a>
+                <a href="https://play.google.com/store/apps/details?id=com.lampkeep.princeofchaos.hackslash" target="_blank" rel="noopener noreferrer" class="btn-card-action btn-card-secondary">
+                  Google Play (テスト) ↗
+                </a>
+                <button class="btn-card-action btn-card-secondary" data-open-modal="pochackslash">
+                  詳細・ギャラリー
+                </button>
+                <a href="prince-of-chaos-hackslash-privacy.html" class="btn-card-ghost">
+                  プライバシーポリシー
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: Papa's Parking Dojo (NEW Closed Testing) -->
+          <article id="work-papaparking" class="work-card reverse theme-wakaba reveal" data-category="game app wip">
+            <div class="work-visual">
+              <div class="work-visual-top">
+                <div class="work-visual-badges">
+                  <span class="badge-tag status-testing">🧪 先行テスト配信中 (v1.1.0)</span>
+                  <span class="badge-tag platform-android">Android 8.0+</span>
+                  <span class="badge-tag">全8ステージ・3車種サイズ</span>
+                </div>
+                <button class="work-zoom-btn" data-open-modal="papaparking" aria-label="パパの駐車道場の詳細・ギャラリーを開く">
+                  ⤢ 拡大
+                </button>
+              </div>
+              <div class="work-stage" data-open-modal="papaparking">
+                <img src="assets/img/optimized/papa-parking-dojo/feature_graphic.webp" alt="パパの駐車道場" class="work-visual-main" loading="lazy" decoding="async">
+              </div>
+              <div class="work-visual-thumbs" aria-label="パパの駐車道場 スクリーンショット切替">
+                <img src="assets/img/optimized/papa-parking-dojo/feature_graphic_thumb.webp" alt="キービジュアル" data-src="assets/img/optimized/papa-parking-dojo/feature_graphic.webp" class="active" loading="lazy" decoding="async" width="68" height="44">
+                <img src="assets/img/optimized/papa-parking-dojo/screen_01_title_thumb.webp" alt="全8ステージ＆3車種" data-src="assets/img/optimized/papa-parking-dojo/screen_01_title.webp" loading="lazy" decoding="async" width="68" height="44">
+                <img src="assets/img/optimized/papa-parking-dojo/screen_02_back_parking_thumb.webp" alt="バック駐車＆軌道予測" data-src="assets/img/optimized/papa-parking-dojo/screen_02_back_parking.webp" loading="lazy" decoding="async" width="68" height="44">
+                <img src="assets/img/optimized/papa-parking-dojo/screen_03_parallel_parking_thumb.webp" alt="縦列駐車45度ガイド" data-src="assets/img/optimized/papa-parking-dojo/screen_03_parallel_parking.webp" loading="lazy" decoding="async" width="68" height="44">
+                <img src="assets/img/optimized/papa-parking-dojo/screen_04_papa_coach_thumb.webp" alt="雨の夜EX＆パパコーチ" data-src="assets/img/optimized/papa-parking-dojo/screen_04_papa_coach.webp" loading="lazy" decoding="async" width="68" height="44">
+                <img src="assets/img/optimized/papa-parking-dojo/screen_05_techniques_thumb.webp" alt="パパの虎の巻" data-src="assets/img/optimized/papa-parking-dojo/screen_05_techniques.webp" loading="lazy" decoding="async" width="68" height="44">
+                <img src="assets/img/optimized/papa-parking-dojo/screen_06_result_skins_thumb.webp" alt="免許証リザルト＆愛車" data-src="assets/img/optimized/papa-parking-dojo/screen_06_result_skins.webp" loading="lazy" decoding="async" width="68" height="44">
+              </div>
+            </div>
+
+            <div class="work-info">
+              <div>
+                <div class="work-category wakaba">
+                  ✦ 駐車練習シミュレーター × 7表情パパコーチ
+                  <span class="wip-pill-inline testing">NEW · クローズドテスト配信中</span>
+                </div>
+                <div class="work-title-group">
+                  <img src="assets/img/optimized/papa-parking-dojo/icon.webp" alt="パパの駐車道場 Icon" class="work-app-icon" loading="lazy" decoding="async" width="48" height="48">
+                  <h3 class="work-title">パパの駐車道場</h3>
+                </div>
+                <p class="work-subtitle">― バック・縦列駐車シミュレーター (Papa's Parking Dojo) ―</p>
+                <p class="work-description">
+                  「バック駐車ってハンドルをどっちに切るの？」「縦列駐車や立体駐車場が怖い…」を笑顔で克服！
+                  リアルタイムの<strong>タイヤ軌道予測＆外輪差ガイド</strong>、<strong>3車種サイズ切替</strong>（軽・普通・大型ミニバン）、自動お手本デモ、<strong>7表情パパコーチ</strong>＆全10種の<strong>「パパの虎の巻」</strong>で、駐車のコツが楽しく身につく2D練習アプリです。
+                </p>
+
+                <ul class="work-features">
+                  <li>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span><strong>全8ステージ収録（無料5＋EX3）</strong>：方向変換・縦列・コンビニ・狭い車庫から、立体P・コインP・雨の夜まで</span>
+                  </li>
+                  <li>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span><strong>リアルタイム軌道予測 ＆ 3車種・全5種愛車スキン</strong>：軽・普通・大型ミニバン（EX）と限定「ゴールド免許号」</span>
+                  </li>
+                  <li>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span><strong>全10種の「パパの虎の巻」＆ 1手戻す機能</strong>：オフライン練習OK、運転中広告なし・買い切りパス（¥480）対応</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="work-footer">
+                <a href="papa-parking-dojo/index.html" class="btn-card-action btn-card-primary">
+                  特設ページを見る ↗
+                </a>
+                <a href="https://play.google.com/store/apps/details?id=com.lampkeep.parkingdojo" target="_blank" rel="noopener noreferrer" class="btn-card-action btn-card-secondary">
+                  Google Play (テスト) ↗
+                </a>
+                <button class="btn-card-action btn-card-secondary" data-open-modal="papaparking">
+                  詳細・ギャラリー
+                </button>
+                <a href="papa-parking-dojo-privacy.html" class="btn-card-ghost">
+                  プライバシーポリシー
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5: Prince of Chaos (In Development) -->
+          <article id="work-poc" class="work-card theme-gold reveal" data-category="game wip">
+            <div class="work-visual">
+              <div class="work-visual-top">
+                <div class="work-visual-badges">
+                  <span class="badge-tag status-wip">🚧 鋭意製作中</span>
+                  <span class="badge-tag platform-android">Android 予定</span>
+                  <span class="badge-tag">全32曲オリジナルBGM</span>
+                </div>
+                <button class="work-zoom-btn" data-open-modal="poc" aria-label="Prince of Chaosの詳細・ギャラリーを開く">
+                  ⤢ 拡大
+                </button>
+              </div>
+              <div class="work-stage" data-open-modal="poc">
+                <img src="assets/img/optimized/poc/hero.webp" alt="Prince of Chaos ― 混沌迷宮と呪いの公子 ―" class="work-visual-main" loading="lazy" decoding="async">
+              </div>
+              <div class="work-visual-thumbs" aria-label="Prince of Chaos スクリーンショット切替">
+                <img src="assets/img/optimized/poc/hero_thumb.webp" alt="キービジュアル" data-src="assets/img/optimized/poc/hero.webp" class="active" loading="lazy" decoding="async" width="68" height="44">
+                <img src="assets/img/optimized/poc/01_title_thumb.webp" alt="タイトル" data-src="assets/img/optimized/poc/01_title.webp" loading="lazy" decoding="async" width="68" height="44">
+                <img src="assets/img/optimized/poc/story_prologue_thumb.webp" alt="紙芝居会話劇" data-src="assets/img/optimized/poc/story_prologue.webp" loading="lazy" decoding="async" width="68" height="44">
+                <img src="assets/img/optimized/poc/05_maze_thumb.webp" alt="地下迷宮探索" data-src="assets/img/optimized/poc/05_maze.webp" loading="lazy" decoding="async" width="68" height="44">
+                <img src="assets/img/optimized/poc/boss_thumb.webp" alt="精鋭魔獣" data-src="assets/img/optimized/poc/boss.webp" loading="lazy" decoding="async" width="68" height="44">
+                <img src="assets/img/optimized/poc/07_battle_thumb.webp" alt="コマンドバトル" data-src="assets/img/optimized/poc/07_battle.webp" loading="lazy" decoding="async" width="68" height="44">
+              </div>
+            </div>
+
+            <div class="work-info">
+              <div>
+                <div class="work-category gold">
+                  ✦ 3DダンジョンRPG × 紙芝居ノベル
+                  <span class="wip-pill-inline">🚧 開発中</span>
+                </div>
+                <div class="work-title-group">
+                  <img src="assets/img/optimized/poc/icon.webp" alt="Prince of Chaos Icon" class="work-app-icon" loading="lazy" decoding="async" width="48" height="48">
+                  <h3 class="work-title">Prince of Chaos</h3>
+                </div>
+                <p class="work-subtitle">― 混沌迷宮と呪いの公子 ―（現在製作中）</p>
+                <p class="work-description">
+                  紙芝居と地下迷宮。呪いの公子と呼ばれるリュカと黒猫クロが、楔を集めて逆さ塔へ向かう。
+                  台詞は吹き出しでテンポよく展開する全112場面のシナリオ。地下10階＋深淵回廊の探索、連携技バトル、付加効果・ユニーク装備、そして6つの結末。迷宮・物語・絵・音のすべてを独自に紡ぐダークファンタジーRPGとして鋭意製作中です。
+                </p>
+
+                <ul class="work-features">
+                  <li>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span><strong>112場面の会話劇と6つの結末</strong>：選択と絆によって紡がれるマルチエンディング</span>
+                  </li>
+                  <li>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span><strong>技と気力・連携技バトル</strong>：最大6人隊列による戦術コマンドバトル＆深淵回廊の精鋭魔獣</span>
+                  </li>
+                  <li>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span><strong>全32曲のオリジナルBGM</strong>：追加ダウンロード不要でオフライン完結予定</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="work-footer">
+                <span class="btn-card-wip">🚧 現在製作中（公開準備中）</span>
+                <button class="btn-card-action btn-card-secondary" data-open-modal="poc">
+                  詳細・ギャラリー
+                </button>
+                <a href="https://studiolampkeep.github.io/prince-of-chaos/" target="_blank" rel="noopener noreferrer" class="btn-card-action btn-card-secondary">
+                  紹介ページ ↗
+                </a>
+                <a href="https://studiolampkeep.github.io/prince-of-chaos-privacy/" target="_blank" rel="noopener noreferrer" class="btn-card-ghost">
+                  プライバシーポリシー
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
       </div>
+    </section>
+
+    <div class="alchemical-divider" aria-hidden="true">
+      <span class="divider-line"></span>
+      <span class="divider-gem">✦</span>
+      <span class="divider-line"></span>
     </div>
-  </section>
 
-  <!-- Alchemical Divider -->
-  <div class="alchemical-divider">
-    <span class="divider-line"></span>
-    <span class="divider-gem">✦</span>
-    <span class="divider-line"></span>
-  </div>
-
-  <!-- Works Showcase Section -->
-  <section id="works" class="section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Featured Works</span>
-        <h2 class="section-title">制作・公開タイトル</h2>
-        <p class="section-desc">
-          スマートフォンからブラウザ、PCまで。それぞれのプラットフォームで最高の手触りと没入感をお届けするために開発されたStudio LampKeepのタイトルラインナップです。
-        </p>
-      </div>
-
-      <!-- Filter Bar -->
-      <div class="filter-bar">
-        <button class="filter-btn active" data-filter="all">すべて表示</button>
-        <button class="filter-btn" data-filter="released">公開中 (Released)</button>
-        <button class="filter-btn" data-filter="wip">🚧 製作中 (In Dev)</button>
-        <button class="filter-btn" data-filter="game">ゲーム (Games)</button>
-        <button class="filter-btn" data-filter="app">ツール・AI (Apps)</button>
-      </div>
-
-      <div class="works-list">
-
-        <div class="works-group-label live" data-group="released">
-          <span>✦ 公開中タイトル — LIVE ON GOOGLE PLAY</span>
+    <!-- Official YouTube Video Theater (Lite Facade - Ultra Fast Load) -->
+    <section id="videos" class="section section-deferred">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Official YouTube Channel</span>
+          <h2 class="section-title">公式PV ＆ 動画シアター</h2>
+          <p class="section-desc">
+            Studio LampKeep 公式YouTubeチャンネル（<code>@StudioLampkeep</code>）にて、各作品の公式トレーラー・プレイ映像・使い方ガイドを公開中です。サムネイルをクリックするとその場で再生できます。
+          </p>
         </div>
 
-        <!-- Project 1: LampDrop (Released) -->
-        <article class="work-card theme-pink" data-category="game released">
-          <div class="work-visual">
-            <img src="assets/img/blockdrop/feature_graphic.png" alt="LampDrop" class="work-visual-main">
-            <div class="work-visual-overlay"></div>
-            <div class="work-visual-badges">
-              <span class="badge-tag status-live">● Google Play 公開中 (v1.0.72)</span>
-              <span class="badge-tag platform-android">Android 7.0+</span>
-              <span class="badge-tag">全46枚フルアートカード</span>
-              <span class="badge-tag">EX深淵 LV60–99</span>
-              <span class="badge-tag">日英6本MV・9言語対応</span>
-            </div>
-            <div class="work-visual-thumbs">
-              <img src="assets/img/blockdrop/feature_graphic.png" alt="LampDrop Feature Graphic" data-src="assets/img/blockdrop/feature_graphic.png" class="active">
-              <img src="assets/img/blockdrop/promo_01_battle.png" alt="LampDrop Battle" data-src="assets/img/blockdrop/promo_01_battle.png">
-              <img src="assets/img/blockdrop/promo_02_slash.png" alt="LampDrop Ultimate Break" data-src="assets/img/blockdrop/promo_02_slash.png">
-              <img src="assets/img/blockdrop/promo_03_bestiary.png" alt="LampDrop Bestiary" data-src="assets/img/blockdrop/promo_03_bestiary.png">
-              <img src="assets/img/blockdrop/promo_04_mv.png" alt="LampDrop Official MVs" data-src="assets/img/blockdrop/promo_04_mv.png">
-              <img src="assets/img/blockdrop/promo_05_hybrid.png" alt="LampDrop Modes & EX Abyss" data-src="assets/img/blockdrop/promo_05_hybrid.png">
-            </div>
-          </div>
-
-          <div class="work-info">
-            <div>
-              <div class="work-category pink">✦ 本格アーケードパズル × ダークファンタジー迷宮RPG</div>
-              <div class="work-title-group">
-                <img src="assets/img/blockdrop/icon.png" alt="LampDrop Icon" class="work-app-icon">
-                <h3 class="work-title">LampDrop</h3>
-              </div>
-              <p class="work-subtitle">― 混沌迷宮の蒼き灯火 (LampDrop: Chaos Labyrinth) ―</p>
-              <p class="work-description">
-                一列消せば、敵を両断。ブロックを積むたび、心拍数が跳ね上がる！
-                60fps本格アーケードパズルの操作感に、重厚なゴシック迷宮RPGカードバトルが完全融合。
-                <strong>90%透過ガラスの12×20戦場</strong>で同色ランプを繋ぐ<strong>『ランタン共鳴』</strong>、装甲貫通の<strong>『秘剣・回転入れ』</strong>、敵の必殺を打ち砕く<strong>『テレグラフ破り』</strong>を駆使し、全6階層・20種モブ波状戦と15大ボス、さらにエンドゲーム<strong>EX深淵（LV60–99）</strong>を制覇せよ！
-              </p>
-
-              <ul class="work-features">
-                <li>
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  <span><strong>最新 v1.0.72：全46枚フルアートカード ＆ 15種ボス固有登場演出</strong>：20種前衛モブ波状戦・2倍HPボス死闘・精霊クロ日英ボイス救援・ウタ聖歌手動発動を搭載</span>
-                </li>
-                <li>
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  <span><strong>快適両方向スピン ＆ NEXT ⇄ 2NDタップ入替</strong>：上下2段の独立左右回転、誤爆防止ハードドロップ、壁床キック＆回転入れに完全対応</span>
-                </li>
-                <li>
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  <span><strong>自動難易度『魔導炉（0.0–9.0）』＆ クリア後『EX深淵（LV60–99）』</strong>：全6章体験型道場から5大深淵法則の覚醒ボスラッシュまで完全収録</span>
-                </li>
-                <li>
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  <span><strong>日英6本ボーカルMV・12シーンシアター ＆ 9言語対応</strong>：LV0–30無料プレイ＋1回買い切りプレミアムパス（¥600／LV30到達30回でLV31+無料解放にも対応）</span>
-                </li>
-              </ul>
-            </div>
-
-            <div class="work-footer">
-              <a href="https://play.google.com/store/apps/details?id=com.lampkeep.blockdrop1988" target="_blank" rel="noopener" class="btn-card-action btn-card-primary">
-                Google Play で入手 ↗
-              </a>
-              <a href="lampdrop/index.html" class="btn-card-action btn-card-secondary">
-                特設公式サイト ↗
-              </a>
-              <a href="https://www.youtube.com/watch?v=hOTzv1ojSjA" target="_blank" rel="noopener noreferrer" class="btn-card-action" style="background: rgba(239, 68, 68, 0.16); border: 1px solid rgba(248, 113, 113, 0.5); color: #fecaca; font-weight: 700;">
-                🎬 公式PV (YouTube) ↗
-              </a>
-              <button class="btn-card-action btn-card-secondary" data-open-modal="blockdrop">
-                詳細仕様・ギャラリー
+        <div class="videos-grid">
+          <article class="video-showcase-card reveal">
+            <div class="video-frame-wrap">
+              <button class="yt-facade" type="button" data-yt-id="hOTzv1ojSjA" data-yt-title="【公式PV】LampDrop：混沌迷宮の蒼き灯火｜実機プレイ＆MV公式トレーラー" aria-label="動画を再生：【公式PV】LampDrop：混沌迷宮の蒼き灯火">
+                <img src="https://i.ytimg.com/vi/hOTzv1ojSjA/hqdefault.jpg" alt="LampDrop 公式PV サムネイル" loading="lazy" decoding="async" width="480" height="360">
+                <div class="yt-facade-overlay">
+                  <span class="yt-play-btn" aria-hidden="true">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><polygon points="8 5 19 12 8 19 8 5"></polygon></svg>
+                  </span>
+                  <span class="yt-play-hint">クリックして再生</span>
+                </div>
               </button>
-              <a href="lampdrop-privacy.html" class="btn-card-action btn-card-ghost">
-                プライバシーポリシー
-              </a>
             </div>
-          </div>
-        </article>
-
-        <!-- Project 2: Novel AI Reader (Released) -->
-        <article class="work-card reverse theme-purple" data-category="app released">
-          <div class="work-visual">
-            <img src="assets/img/novelreader/feature_graphic.png" alt="源氏物語＆青空文庫AI朗読" class="work-visual-main">
-            <div class="work-visual-overlay"></div>
-            <div class="work-visual-badges">
-              <span class="badge-tag status-live">● Google Play 公開中 (v1.9.3)</span>
-              <span class="badge-tag platform-android">Android 8.0+</span>
-              <span class="badge-tag">源氏物語 全54帖＆4:1絵巻</span>
-              <span class="badge-tag">現代語超訳・10言語対応</span>
-              <span class="badge-tag">VOICEVOX 9キャラ内包</span>
+            <div class="video-showcase-body">
+              <span class="video-badge">LAMPDROP · OFFICIAL PV</span>
+              <h3>【公式PV】LampDrop：混沌迷宮の蒼き灯火</h3>
+              <p>本格アーケードパズル×ダークファンタジー迷宮RPGのプレイ映像・必殺ブレイク・公式ボーカルMVを凝縮した最新トレーラー。</p>
             </div>
-            <div class="work-visual-thumbs">
-              <img src="assets/img/novelreader/feature_graphic.png" alt="源氏物語 全54帖特別収録" data-src="assets/img/novelreader/feature_graphic.png" class="active">
-              <img src="assets/img/novelreader/promo_genji_01.webp" alt="源氏物語 全54帖＆AI朗読調整" data-src="assets/img/novelreader/promo_genji_01.webp">
-              <img src="assets/img/novelreader/promo_genji_02.webp" alt="4:1動く平安絵巻＆カーモード" data-src="assets/img/novelreader/promo_genji_02.webp">
-              <img src="assets/img/novelreader/promo_genji_03.webp" alt="現代語超訳＆世界10言語" data-src="assets/img/novelreader/promo_genji_03.webp">
-              <img src="assets/img/novelreader/promo_01.png" alt="複数声優オート配役" data-src="assets/img/novelreader/promo_01.png">
-              <img src="assets/img/novelreader/promo_03.png" alt="VOICEVOX 9キャラ内包＆声調整" data-src="assets/img/novelreader/promo_03.png">
-              <img src="assets/img/novelreader/promo_06.png" alt="16+言語PDF/Word/TXT流し込み" data-src="assets/img/novelreader/promo_06.png">
-              <img src="assets/img/novelreader/promo_07.png" alt="4大テーマ・縦書き・環境音BGM" data-src="assets/img/novelreader/promo_07.png">
-            </div>
-          </div>
+          </article>
 
-          <div class="work-info">
-            <div>
-              <div class="work-category purple">✦ 『源氏物語』全54帖特別収録 × 4:1動く平安絵巻 × AI朗読ディレクター</div>
-              <div class="work-title-group">
-                <img src="assets/img/novelreader/icon.png" alt="Genji & AI Novel PDF Reader Icon" class="work-app-icon">
-                <h3 class="work-title">源氏物語＆青空文庫AI朗読</h3>
-              </div>
-              <p class="work-subtitle">― 現代超訳・PDFも聴ける (Genji &amp; AI Novel PDF Reader) ―</p>
-              <p class="work-description">
-                紫式部『源氏物語』全54帖を完全オフライン特別収録！独自の現代語超訳・古典原文（ふりがな／ローマ字）・世界10言語と、場面に連動して流れる8種の4:1平安絵巻スクロールに対応。
-                さらに青空文庫18,000作品やお手持ちの16+言語PDF・Word・TXT文書を、アプリ内蔵VOICEVOX 9キャラクターとv1.9.3 AI朗読ディレクターでドラマCDのように聴ける次世代オーディオブックアプリです。
-              </p>
-
-              <ul class="work-features">
-                <li>
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  <span><strong>最新 v1.9.3：『源氏物語』全54帖オフライン ＆ 8種の4:1平安絵巻スクロール</strong>：独自現代超訳・古典原文・10言語切替・1分音声ガイド＆平安用語辞典を収録</span>
-                </li>
-                <li>
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  <span><strong>AI朗読ディレクター ＆ 古典デフォルト超訳</strong>：ライブ調整ステータス表示、推論モデル切替時の即時再調整、ワンタップ再調整ボタン、VOICEVOX 9キャラ複数声優配役</span>
-                </li>
-                <li>
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  <span><strong>画面OFFバックグラウンド再生 ＆ 絵巻連動「カーモード」</strong>：ポケット内連続再生・Bluetooth・車載ステアリング操作に完全対応</span>
-                </li>
-                <li>
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  <span><strong>16+言語PDF/Word/TXT端末ローカル朗読・4大テーマ・縦書き・環境音BGM</strong>：アカウント登録不要・私的文書は端末内処理で安心</span>
-                </li>
-              </ul>
-            </div>
-
-            <div class="work-footer">
-              <a href="https://play.google.com/store/apps/details?id=com.lampkeep.novel.aireader" target="_blank" rel="noopener noreferrer" class="btn-card-action btn-card-primary">
-                Google Play で入手 ↗
-              </a>
-              <a href="novel-ai-reader/index.html" class="btn-card-action btn-card-secondary">
-                特設公式サイト ↗
-              </a>
-              <a href="https://www.youtube.com/shorts/bz6TLxuQYRQ" target="_blank" rel="noopener noreferrer" class="btn-card-action" style="background: rgba(239, 68, 68, 0.16); border: 1px solid rgba(248, 113, 113, 0.5); color: #fecaca; font-weight: 700;">
-                🎬 源氏物語ショート ↗
-              </a>
-              <a href="https://www.youtube.com/watch?v=zmSuljL07sI" target="_blank" rel="noopener noreferrer" class="btn-card-action btn-card-secondary">
-                ▶ 公式PV ↗
-              </a>
-              <a href="novel-ai-reader/小説AI朗読_全機能取扱説明書_完全マニュアル.pdf" download class="btn-card-action" style="background: rgba(245, 158, 11, 0.15); border: 1px solid rgba(245, 158, 11, 0.5); color: #fbbf24; font-weight: 700;">
-                📄 取扱説明書 (PDF) ↗
-              </a>
-              <button class="btn-card-action btn-card-secondary" data-open-modal="novelreader">
-                詳細仕様・ギャラリー
+          <article class="video-showcase-card reveal">
+            <div class="video-frame-wrap">
+              <button class="yt-facade" type="button" data-yt-id="bz6TLxuQYRQ" data-yt-title="【源氏物語 全54帖スペシャル】源氏物語＆青空文庫AI朗読｜現代超訳×4:1平安絵巻×世界10言語" aria-label="動画を再生：【源氏物語 全54帖】源氏物語＆青空文庫AI朗読">
+                <img src="https://i.ytimg.com/vi/bz6TLxuQYRQ/hqdefault.jpg" alt="源氏物語 全54帖 ショート動画 サムネイル" loading="lazy" decoding="async" width="480" height="360">
+                <div class="yt-facade-overlay">
+                  <span class="yt-play-btn" aria-hidden="true">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><polygon points="8 5 19 12 8 19 8 5"></polygon></svg>
+                  </span>
+                  <span class="yt-play-hint">クリックして再生</span>
+                </div>
               </button>
-              <a href="novel-ai-reader/privacy.html" class="btn-card-action btn-card-ghost">
-                プライバシーポリシー
-              </a>
             </div>
-          </div>
-        </article>
-
-        <!-- Project 3: Papa's Parking Dojo (Android Closed Testing v1.1.0) -->
-        <article class="work-card theme-wakaba" data-category="game app released">
-          <div class="work-visual">
-            <img src="assets/img/papa-parking-dojo/feature_graphic.png" alt="パパの駐車道場" class="work-visual-main">
-            <div class="work-visual-overlay"></div>
-            <div class="work-visual-badges">
-              <span class="badge-tag status-live">● Android クローズドテスト配信中 (v1.1.0)</span>
-              <span class="badge-tag platform-android">Android 8.0+</span>
-              <span class="badge-tag">全8ステージ・3車種サイズ</span>
+            <div class="video-showcase-body">
+              <span class="video-badge">NEW · 源氏物語 SHORTS</span>
+              <h3>【源氏物語 全54帖】源氏物語＆青空文庫AI朗読</h3>
+              <p>『源氏物語』全54帖オフライン特別収録、場面に連動する8種の4:1平安絵巻スクロール、世界10言語＆AI朗読ディレクターを凝縮。</p>
             </div>
-            <div class="work-visual-thumbs">
-              <img src="assets/img/papa-parking-dojo/feature_graphic.png" alt="パパの駐車道場 キービジュアル" data-src="assets/img/papa-parking-dojo/feature_graphic.png" class="active">
-              <img src="assets/img/papa-parking-dojo/screen_01_title.png" alt="全8ステージ＆3車種サイズ" data-src="assets/img/papa-parking-dojo/screen_01_title.png">
-              <img src="assets/img/papa-parking-dojo/screen_02_back_parking.png" alt="バック駐車＆軌道予測" data-src="assets/img/papa-parking-dojo/screen_02_back_parking.png">
-              <img src="assets/img/papa-parking-dojo/screen_03_parallel_parking.png" alt="縦列駐車45度ガイド" data-src="assets/img/papa-parking-dojo/screen_03_parallel_parking.png">
-              <img src="assets/img/papa-parking-dojo/screen_04_papa_coach.png" alt="雨の夜EX＆パパコーチ" data-src="assets/img/papa-parking-dojo/screen_04_papa_coach.png">
-              <img src="assets/img/papa-parking-dojo/screen_05_techniques.png" alt="パパの虎の巻（全10種）" data-src="assets/img/papa-parking-dojo/screen_05_techniques.png">
-              <img src="assets/img/papa-parking-dojo/screen_06_result_skins.png" alt="免許証リザルト＆愛車スキン" data-src="assets/img/papa-parking-dojo/screen_06_result_skins.png">
-            </div>
-          </div>
+          </article>
 
-          <div class="work-info">
-            <div>
-              <div class="work-category wakaba">✦ 駐車練習シミュレーター × 7表情パパコーチ</div>
-              <div class="work-title-group">
-                <img src="assets/img/papa-parking-dojo/icon.png" alt="パパの駐車道場 Icon" class="work-app-icon">
-                <h3 class="work-title">パパの駐車道場</h3>
-              </div>
-              <p class="work-subtitle">― バック・縦列駐車シミュレーター (Papa's Parking Dojo) ―</p>
-              <p class="work-description">
-                「バック駐車ってハンドルをどっちに切るの？」「縦列駐車や立体駐車場が怖い…」を笑顔で克服！
-                リアルタイムの<strong>タイヤ軌道予測＆外輪差ガイド</strong>、<strong>3車種サイズ切替</strong>（軽・普通・大型ミニバン）、自動お手本デモ、<strong>7表情パパコーチ</strong>の愛情ツッコミ＆全10種の<strong>「パパの虎の巻」</strong>で、駐車のコツが楽しく身につく2D練習アプリです。
-              </p>
-
-              <ul class="work-features">
-                <li>
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  <span><strong>全8ステージ収録（無料5＋EX3）</strong>：方向変換・縦列駐車・コンビニ・実家の狭い車庫から、立体駐車場・コインP・雨の夜まで</span>
-                </li>
-                <li>
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  <span><strong>リアルタイム軌道予測 ＆ 3車種サイズ・全5種愛車</strong>：軽自動車・普通車・大型ミニバン（EX）と限定「ゴールド免許号」を収録</span>
-                </li>
-                <li>
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  <span><strong>全10種の「パパの虎の巻」＆ 1手戻す機能</strong>：4大鉄則・黄金45度・切り返し公式を図鑑で復習し、失敗しても即座にやり直しOK</span>
-                </li>
-                <li>
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  <span><strong>基本無料・オフライン練習OK ＆ 買い切りパス（¥480）</strong>：運転中の広告表示なし。買い切りパスで全広告非表示＆EX全解放</span>
-                </li>
-              </ul>
-            </div>
-
-            <div class="work-footer">
-              <a href="https://play.google.com/store/apps/details?id=com.lampkeep.parkingdojo" target="_blank" rel="noopener noreferrer" class="btn-card-action btn-card-primary">
-                Google Play で入手 ↗
-              </a>
-              <a href="papa-parking-dojo/index.html" class="btn-card-action btn-card-secondary">
-                特設ページを見る ↗
-              </a>
-              <button class="btn-card-action btn-card-secondary" data-open-modal="papaparking">
-                詳細仕様・ギャラリー
+          <article class="video-showcase-card reveal">
+            <div class="video-frame-wrap">
+              <button class="yt-facade" type="button" data-yt-id="zmSuljL07sI" data-yt-title="【公式PV】源氏物語＆青空文庫AI朗読｜複数声優オート配役・現代語超訳・PDF朗読プレイヤー" aria-label="動画を再生：【公式PV】源氏物語＆青空文庫AI朗読">
+                <img src="https://i.ytimg.com/vi/zmSuljL07sI/hqdefault.jpg" alt="源氏物語＆青空文庫AI朗読 公式PV サムネイル" loading="lazy" decoding="async" width="480" height="360">
+                <div class="yt-facade-overlay">
+                  <span class="yt-play-btn" aria-hidden="true">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><polygon points="8 5 19 12 8 19 8 5"></polygon></svg>
+                  </span>
+                  <span class="yt-play-hint">クリックして再生</span>
+                </div>
               </button>
-              <a href="papa-parking-dojo-privacy.html" class="btn-card-action btn-card-ghost">
-                プライバシーポリシー
-              </a>
             </div>
-          </div>
-        </article>
+            <div class="video-showcase-body">
+              <span class="video-badge">AI READER · OFFICIAL PV</span>
+              <h3>【公式PV】源氏物語＆青空文庫AI朗読</h3>
+              <p>VOICEVOX 9キャラ収録の複数声優オート配役、現代語超訳、多言語翻訳、16+言語PDF朗読の魅力をわかりやすく紹介。</p>
+            </div>
+          </article>
 
-        <div class="works-group-label" data-group="wip" style="margin-top: 28px;">
-          <span>🚧 製作中プロジェクト — IN DEVELOPMENT</span>
+          <article class="video-showcase-card reveal">
+            <div class="video-frame-wrap">
+              <button class="yt-facade" type="button" data-yt-id="WAGbbI9jg_A" data-yt-title="【使い方解説】源氏物語＆青空文庫AI朗読｜初期設定・複数声優配役・PDF朗読・カーモード完全ガイド" aria-label="動画を再生：【使い方解説】源氏物語＆青空文庫AI朗読 完全ガイド">
+                <img src="https://i.ytimg.com/vi/WAGbbI9jg_A/hqdefault.jpg" alt="使い方解説ガイド動画 サムネイル" loading="lazy" decoding="async" width="480" height="360">
+                <div class="yt-facade-overlay">
+                  <span class="yt-play-btn" aria-hidden="true">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><polygon points="8 5 19 12 8 19 8 5"></polygon></svg>
+                  </span>
+                  <span class="yt-play-hint">クリックして再生</span>
+                </div>
+              </button>
+            </div>
+            <div class="video-showcase-body">
+              <span class="video-badge">AI READER · HOW-TO GUIDE</span>
+              <h3>【使い方解説】源氏物語＆青空文庫AI朗読 完全ガイド</h3>
+              <p>初期設定・作品検索・複数声優の声調整・PDF取り込み・車載カーモードまで実践的に解説する公式ガイド動画。</p>
+            </div>
+          </article>
         </div>
 
-        <!-- Project 3: Prince of Chaos (In Development) -->
-        <article class="work-card theme-gold" data-category="game wip">
-          <div class="work-visual">
-            <img src="assets/img/poc/hero.jpg" alt="Prince of Chaos ― 混沌迷宮と呪いの公子 ―" class="work-visual-main">
-            <div class="work-visual-overlay"></div>
-            <div class="work-visual-badges">
-              <span class="badge-tag status-wip">🚧 製作中 (In Development)</span>
-              <span class="badge-tag platform-android">Android 8.0+ 予定</span>
-              <span class="badge-tag">全32曲完全内蔵</span>
-            </div>
-            <div class="work-visual-thumbs">
-              <img src="assets/img/poc/hero.jpg" alt="Hero Art" data-src="assets/img/poc/hero.jpg" class="active">
-              <img src="assets/img/poc/01_title.jpg" alt="Title" data-src="assets/img/poc/01_title.jpg">
-              <img src="assets/img/poc/story_prologue.jpg" alt="Story" data-src="assets/img/poc/story_prologue.jpg">
-              <img src="assets/img/poc/05_maze.jpg" alt="Dungeon" data-src="assets/img/poc/05_maze.jpg">
-              <img src="assets/img/poc/boss.jpg" alt="Boss" data-src="assets/img/poc/boss.jpg">
-              <img src="assets/img/poc/07_battle.jpg" alt="Battle" data-src="assets/img/poc/07_battle.jpg">
-            </div>
-          </div>
-
-          <div class="work-info">
-            <div>
-              <div class="work-category gold">✦ 3DダンジョンRPG × ノベル <span class="wip-pill-inline" style="margin-left:8px;">🚧 製作中</span></div>
-              <div class="work-title-group">
-                <img src="assets/img/poc/icon.png" alt="Prince of Chaos Icon" class="work-app-icon">
-                <h3 class="work-title">Prince of Chaos</h3>
-              </div>
-              <p class="work-subtitle">― 混沌迷宮と呪いの公子 ―（現在製作中）</p>
-              <p class="work-description">
-                紙芝居と地下迷宮。呪いの公子と呼ばれるリュカと黒猫クロが、楔を集めて逆さ塔へ向かう。
-                台詞は吹き出しでテンポよく展開する全112場面のシナリオ。地下10階＋深淵回廊の探索、連携技バトル、付加効果・ユニーク装備、そして6つの結末。迷宮・文章・絵・音のすべてを独自構築するダークファンタジーRPGとして鋭意製作中です。
-              </p>
-
-              <ul class="work-features">
-                <li>
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  <span><strong>112場面の会話劇と6つの結末</strong>：選択と絆によって紡がれるマルチエンディング</span>
-                </li>
-                <li>
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  <span><strong>技と気力・連携技</strong>：最大6人隊列による戦術コマンドバトル＆精鋭魔獣</span>
-                </li>
-                <li>
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  <span><strong>32曲のオリジナルBGM</strong>：外部データ・ROM不要で完全オフライン完結予定</span>
-                </li>
-              </ul>
-            </div>
-
-            <div class="work-footer">
-              <span class="btn-card-wip">🚧 現在製作中（公開準備中）</span>
-              <button class="btn-card-action btn-card-secondary" data-open-modal="poc">
-                詳細仕様・ギャラリー
-              </button>
-              <a href="https://studiolampkeep.github.io/prince-of-chaos/" target="_blank" rel="noopener" class="btn-card-secondary">
-                紹介ページ ↗
-              </a>
-              <a href="https://studiolampkeep.github.io/prince-of-chaos-privacy/" target="_blank" rel="noopener" class="btn-card-ghost">
-                プライバシーポリシー
-              </a>
-            </div>
-          </div>
-        </article>
-
-        <!-- Project 4: Prince of Chaos: Abyssal Hack & Slash (In Development) -->
-        <article class="work-card reverse theme-crimson" data-category="game wip">
-          <div class="work-visual">
-            <img src="assets/img/poc-hackslash/gameplay_hud.jpg" alt="Prince of Chaos: Abyssal Hack & Slash" class="work-visual-main">
-            <div class="work-visual-overlay"></div>
-            <div class="work-visual-badges">
-              <span class="badge-tag status-wip">🚧 製作中 (In Development)</span>
-              <span class="badge-tag">3Dリアルタイム・ハクスラ</span>
-              <span class="badge-tag">Unity URP Forward+</span>
-            </div>
-            <div class="work-visual-thumbs">
-              <img src="assets/img/poc-hackslash/gameplay_hud.jpg" alt="王都ナギ転送陣広場 HUD" data-src="assets/img/poc-hackslash/gameplay_hud.jpg" class="active">
-              <img src="assets/img/poc-hackslash/world_map.jpg" alt="サンクチュアリ大陸図" data-src="assets/img/poc-hackslash/world_map.jpg">
-              <img src="assets/img/poc-hackslash/wide_vista.jpg" alt="王都ナギ広域視点" data-src="assets/img/poc-hackslash/wide_vista.jpg">
-              <img src="assets/img/poc-hackslash/hero_slash.jpg" alt="大剣斬撃モーション" data-src="assets/img/poc-hackslash/hero_slash.jpg">
-              <img src="assets/img/poc-hackslash/architecture.jpg" alt="ゴシック石造建築ディテール" data-src="assets/img/poc-hackslash/architecture.jpg">
-            </div>
-          </div>
-
-          <div class="work-info">
-            <div>
-              <div class="work-category crimson">✦ 3Dリアルタイム・ハクスラRPG <span class="wip-pill-inline" style="margin-left:8px;">🚧 製作中</span></div>
-              <div class="work-title-group">
-                <img src="assets/img/poc/icon.png" alt="Prince of Chaos Hack & Slash Icon" class="work-app-icon">
-                <h3 class="work-title">Prince of Chaos: Abyssal Hack &amp; Slash</h3>
-              </div>
-              <p class="work-subtitle">― 蒼灯城・混沌迷宮と呪いの公子（ハクスラ版・現在製作中） ―</p>
-              <p class="work-description">
-                『蒼灯城 / 混沌迷宮と呪いの公子』の世界観・人物・物語・美術・音楽を完全継承しつつ、ゲームシステムを重厚な<strong>アイソメトリック3Dリアルタイム・ハック＆スラッシュRPG</strong>としてゼロから構築中の新作プロジェクト。
-                環状城塞王都ナギを拠点に、「紅蓮の奈落リフト」をはじめとする七つのアビスへ出撃し、爽快なスキルコンボ・トレジャーハント・ビルド構築を極めます。
-              </p>
-
-              <ul class="work-features">
-                <li>
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  <span><strong>環状城塞王都ナギ ＆ 七つのアビス</strong>：古の転送陣・白大理石円形大広場から各幕の楔・ナイトメアリフト（Tier I〜V）へ出撃</span>
-                </li>
-                <li>
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  <span><strong>リアルタイム3D戦闘 ＆ 4灯火スタンス切替</strong>：基本・コア・防御・機動・マスタリー・奥義スキルと「蒼・黄・白・虚」の灯火切替で戦局を制圧</span>
-                </li>
-                <li>
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  <span><strong>深淵ビルド構築 ＆ ハクスラ周回</strong>：スキルツリー、星詠みパラゴンボード、力の古文書＆秘術師ゼノスの化身刻印、ワールドティア設計を鋭意開発中</span>
-                </li>
-              </ul>
-            </div>
-
-            <div class="work-footer">
-              <span class="btn-card-wip">🚧 現在製作中（開発ビルド検証中）</span>
-              <button class="btn-card-action btn-card-secondary" data-open-modal="pochackslash">
-                詳細仕様・開発ギャラリー
-              </button>
-            </div>
-          </div>
-        </article>
-
+        <div class="videos-cta-row">
+          <a href="https://www.youtube.com/@StudioLampkeep" target="_blank" rel="noopener noreferrer" class="btn-youtube-accent">
+            <span>▶</span> Studio LampKeep 公式YouTubeチャンネル (@StudioLampkeep) ↗
+          </a>
+          <a href="https://www.youtube.com/playlist?list=PLKiFcEdlrty4" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+            <span>🎮</span> LampDrop 再生リスト ↗
+          </a>
+          <a href="https://www.youtube.com/playlist?list=PLGSeJckb_wLs" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+            <span>📖</span> AI朗読 再生リスト ↗
+          </a>
+        </div>
       </div>
+    </section>
+
+    <div class="alchemical-divider" aria-hidden="true">
+      <span class="divider-line"></span>
+      <span class="divider-gem">✦</span>
+      <span class="divider-line"></span>
     </div>
-  </section>
 
-  <!-- Alchemical Divider -->
-  <div class="alchemical-divider">
-    <span class="divider-line"></span>
-    <span class="divider-gem">✦</span>
-    <span class="divider-line"></span>
-  </div>
+    <!-- About Section -->
+    <section id="about" class="section section-deferred">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <span class="section-tag">About Us</span>
+            <h2 class="section-title">Studio LampKeep (蒼灯機関)</h2>
+            <p>
+              Studio LampKeep（スタジオ・ランプキープ / 蒼灯機関）は、インディーゲームおよびスマートアプリケーションの企画・制作・運営を行う個人スタジオです。
+            </p>
+            <p>
+              「手触りの心地よさ」「独自の物語と世界観」、そして「心に残る新しい体験」を三本柱として、妥協のない作品づくりを追求しています。
+            </p>
+            <p>
+              往年の名作が持つ純粋な熱気やリズムへの深いリスペクトを忘れず、今の時代に寄り添う新しい感動をお届けします。
+            </p>
+          </div>
 
-  <!-- Official YouTube Video Theater -->
-  <section id="videos" class="section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Official YouTube Channel</span>
-        <h2 class="section-title">公式PV ＆ 動画シアター</h2>
-        <p class="section-desc">
-          Studio Lampkeep 公式YouTubeチャンネル（<code>@StudioLampkeep</code>）にて、各作品の公式トレーラー・実機プレイ映像・使い方完全ガイドを公開中です。
-        </p>
+          <div class="about-features">
+            <div class="about-feature-box reveal">
+              <div class="about-feature-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polygon points="10 8 16 12 10 16 10 8"></polygon></svg>
+              </div>
+              <div class="about-feature-info">
+                <h4>手触りとリズムの徹底追求</h4>
+                <p>滑らかな動き、思い通りに反応する操作感、指先に伝わる心地よい手応えなど、遊んでいて気持ちのよい体験を何よりも重視しています。</p>
+              </div>
+            </div>
+
+            <div class="about-feature-box reveal">
+              <div class="about-feature-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg>
+              </div>
+              <div class="about-feature-info">
+                <h4>独自の世界観と作品づくり</h4>
+                <p>物語、イラスト、そして作品を彩る数々のオリジナル楽曲に至るまで、一つひとつ丁寧に独自制作。長く安心して楽しんでいただける作品を届けます。</p>
+              </div>
+            </div>
+
+            <div class="about-feature-box reveal">
+              <div class="about-feature-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+              </div>
+              <div class="about-feature-info">
+                <h4>プライバシー第一の安心設計</h4>
+                <p>不必要な個人情報の収集・外部送信は行いません。オフラインでも安心して楽しめる設計と、透明性の高い運営を徹底しています。</p>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
+    </section>
 
-      <div class="videos-grid" style="grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));">
-        <article class="video-showcase-card">
-          <div class="video-frame-wrap">
-            <iframe src="https://www.youtube.com/embed/hOTzv1ojSjA" title="【公式PV】LampDrop：混沌迷宮の蒼き灯火｜実機プレイ＆MV公式トレーラー" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-          </div>
-          <div class="video-showcase-body">
-            <span class="video-badge">LAMPDROP · OFFICIAL PV</span>
-            <h3>【公式PV】LampDrop：混沌迷宮の蒼き灯火</h3>
-            <p>本格アーケードパズル×ダークファンタジー迷宮RPGの実機プレイ・必殺ブレイク・公式ボーカルMVを凝縮した最新トレーラー。</p>
-          </div>
-        </article>
+    <!-- Policies & Trust Section (All 5 Apps Complete) -->
+    <section id="policies" class="section section-deferred">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Trust &amp; Compliance</span>
+          <h2 class="section-title">プライバシーポリシー・規約ハブ</h2>
+          <p class="section-desc">
+            ユーザーのプライバシー保護を最優先とし、全作品の規約・プライバシーポリシーを明確に公開しています。
+          </p>
+        </div>
 
-        <article class="video-showcase-card">
-          <div class="video-frame-wrap">
-            <iframe src="https://www.youtube.com/embed/bz6TLxuQYRQ" title="【源氏物語 全54帖スペシャル】源氏物語＆青空文庫AI朗読｜現代超訳×4:1平安絵巻×世界10言語" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <div class="policy-cards">
+          <!-- Policy 1: LampDrop -->
+          <div class="policy-card reveal">
+            <div class="policy-card-top">
+              <span class="policy-badge live">● 公開中 / Android</span>
+              <h3>LampDrop</h3>
+              <p>
+                『LampDrop：混沌迷宮の蒼き灯火』のプライバシーポリシーです。個人情報の非収集や広告配信に関する方針を明記しています。
+              </p>
+            </div>
+            <div class="policy-links-row">
+              <a href="lampdrop-privacy.html" class="policy-link-btn">プライバシーポリシー ↗</a>
+              <a href="lampdrop/index.html" class="policy-link-pill accent">特設サイト ↗</a>
+            </div>
           </div>
-          <div class="video-showcase-body">
-            <span class="video-badge">NEW · 源氏物語 SHORTS</span>
-            <h3>【源氏物語 全54帖】源氏物語＆青空文庫AI朗読</h3>
-            <p>『源氏物語』全54帖オフライン特別収録、場面に連動する8種の4:1平安絵巻スクロール、世界10言語＆AI朗読ディレクターを凝縮した最新ショート動画。</p>
-          </div>
-        </article>
 
-        <article class="video-showcase-card">
-          <div class="video-frame-wrap">
-            <iframe src="https://www.youtube.com/embed/zmSuljL07sI" title="【公式PV】源氏物語＆青空文庫AI朗読｜複数声優オート配役・現代語超訳・PDF朗読プレイヤー" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          <!-- Policy 2: Novel AI Reader -->
+          <div class="policy-card reveal">
+            <div class="policy-card-top">
+              <span class="policy-badge live">● 公開中 / Android</span>
+              <h3>源氏物語＆青空文庫AI朗読</h3>
+              <p>
+                『源氏物語＆青空文庫AI朗読｜現代超訳・PDFも聴ける』のプライバシーポリシー・利用規約です。端末ローカル処理の方針を明記しています。
+              </p>
+            </div>
+            <div class="policy-links-row">
+              <a href="novel-ai-reader/privacy.html" class="policy-link-btn">プライバシーポリシー ↗</a>
+              <a href="novel-ai-reader/terms.html" class="policy-link-pill">利用規約 ↗</a>
+              <a href="novel-ai-reader/index.html" class="policy-link-pill accent">特設サイト ↗</a>
+            </div>
           </div>
-          <div class="video-showcase-body">
-            <span class="video-badge">AI READER · OFFICIAL PV</span>
-            <h3>【公式PV】源氏物語＆青空文庫AI朗読</h3>
-            <p>VOICEVOX 9キャラ内包の複数声優オート配役、現代語超訳、多言語翻訳、16+言語PDF朗読の魅力をわかりやすく紹介。</p>
-          </div>
-        </article>
 
-        <article class="video-showcase-card">
-          <div class="video-frame-wrap">
-            <iframe src="https://www.youtube.com/embed/WAGbbI9jg_A" title="【使い方解説】源氏物語＆青空文庫AI朗読｜初期設定・複数声優配役・PDF朗読・カーモード完全ガイド" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          <!-- Policy 3: Prince of Chaos: Hack & Slash -->
+          <div class="policy-card reveal">
+            <div class="policy-card-top">
+              <span class="policy-badge testing">🧪 先行テスト / Android</span>
+              <h3>Prince of Chaos: Hack &amp; Slash</h3>
+              <p>
+                『Prince of Chaos: Hack &amp; Slash』(パッケージ名: <code>com.lampkeep.princeofchaos.hackslash</code>) のプライバシーポリシーです。オフライン完結・アカウント不要・広告配信方針を明記しています。
+              </p>
+            </div>
+            <div class="policy-links-row">
+              <a href="prince-of-chaos-hackslash-privacy.html" class="policy-link-btn">プライバシーポリシー ↗</a>
+              <a href="prince-of-chaos-hackslash/index.html" class="policy-link-pill accent">特設サイト ↗</a>
+            </div>
           </div>
-          <div class="video-showcase-body">
-            <span class="video-badge">AI READER · HOW-TO GUIDE</span>
-            <h3>【使い方解説】源氏物語＆青空文庫AI朗読 完全ガイド</h3>
-            <p>初期設定・作品検索・複数声優の声調整・PDF取り込み・車載カーモードまで実践的に解説する公式ガイド動画。</p>
+
+          <!-- Policy 4: Papa's Parking Dojo -->
+          <div class="policy-card reveal">
+            <div class="policy-card-top">
+              <span class="policy-badge testing">🧪 先行テスト / Android</span>
+              <h3>パパの駐車道場</h3>
+              <p>
+                『パパの駐車道場｜バック・縦列駐車シミュレーター』(パッケージ名: <code>com.lampkeep.parkingdojo</code>) のプライバシーポリシーです。端末内ローカル保存・広告・買い切り課金・安全運転免責事項を明記しています。
+              </p>
+            </div>
+            <div class="policy-links-row">
+              <a href="papa-parking-dojo-privacy.html" class="policy-link-btn">プライバシーポリシー ↗</a>
+              <a href="papa-parking-dojo/index.html" class="policy-link-pill accent">特設ページ ↗</a>
+            </div>
           </div>
-        </article>
+
+          <!-- Policy 5: Prince of Chaos -->
+          <div class="policy-card reveal">
+            <div class="policy-card-top">
+              <span class="policy-badge wip">🚧 製作中 / Android</span>
+              <h3>Prince of Chaos</h3>
+              <p>
+                『Prince of Chaos ― 混沌迷宮と呪いの公子 ―』における個人情報保護方針や、広告配信・アプリ内購入の取り扱いについて明記しています。
+              </p>
+            </div>
+            <div class="policy-links-row">
+              <a href="https://studiolampkeep.github.io/prince-of-chaos-privacy/" target="_blank" rel="noopener noreferrer" class="policy-link-btn">プライバシーポリシー ↗</a>
+            </div>
+          </div>
+        </div>
       </div>
+    </section>
 
-      <div class="videos-cta-row">
-        <a href="https://www.youtube.com/@StudioLampkeep" target="_blank" rel="noopener noreferrer" class="btn-youtube-accent">
-          <span>▶</span> Studio Lampkeep 公式YouTubeチャンネル (@StudioLampkeep) ↗
-        </a>
-        <a href="https://www.youtube.com/playlist?list=PLKiFcEdlrty4" target="_blank" rel="noopener noreferrer" class="btn-secondary">
-          <span>🎮</span> LampDrop 再生リスト ↗
-        </a>
-        <a href="https://www.youtube.com/playlist?list=PLGSeJckb_wLs" target="_blank" rel="noopener noreferrer" class="btn-secondary">
-          <span>📖</span> 源氏物語＆青空文庫AI朗読 再生リスト ↗
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Alchemical Divider -->
-  <div class="alchemical-divider">
-    <span class="divider-line"></span>
-    <span class="divider-gem">✦</span>
-    <span class="divider-line"></span>
-  </div>
-
-  <!-- About Section -->
-  <section id="about" class="section">
-    <div class="container">
-      <div class="about-grid">
-        <div class="about-text">
-          <span class="section-tag">About Us</span>
-          <h2 class="section-title">Studio LampKeep (蒼灯機関)</h2>
+    <!-- Contact Section -->
+    <section id="contact" class="section section-deferred">
+      <div class="container">
+        <div class="contact-box reveal">
+          <div class="contact-icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+          </div>
+          <h3>お問い合わせ・サポート</h3>
           <p>
-            Studio LampKeep（スタジオ・ランプキープ / 蒼灯機関）は、インディーゲームおよびスマートアプリケーションの企画・開発・運営を行う個人開発スタジオです。
+            作品に関するご感想・不具合報告・クローズドテストのご相談・タイアップなど、下記サポート窓口までお気軽にお問い合わせください。
           </p>
-          <p>
-            「手触りの心地よさ」「独自の物語と世界観」、そして「最先端テクノロジーによるユーザー体験の拡張」を三本柱として、妥協のないモノづくりを追求しています。
-          </p>
-          <p>
-            クラシックゲームが持つ純粋な熱気やグルーヴへの深いリスペクトを忘れず、現代のモバイル・Web環境に最適化された新しい感動を届けます。
-          </p>
-        </div>
 
-        <div class="about-features">
-          <div class="about-feature-box">
-            <div class="about-feature-icon">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polygon points="10 8 16 12 10 16 10 8"></polygon></svg>
-            </div>
-            <div class="about-feature-info">
-              <h4>手触りとリズムの徹底追求</h4>
-              <p>60fpsのスムーズな描画、遅延のないレスポンス、触覚フィードバック（ハプティクス）など、指先から伝わる心地よさを何よりも重視しています。</p>
-            </div>
-          </div>
-
-          <div class="about-feature-box">
-            <div class="about-feature-icon">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg>
-            </div>
-            <div class="about-feature-info">
-              <h4>完全自作のアセットと世界観</h4>
-              <p>シナリオ、グラフィック、そしてゲーム内で流れる数十曲のBGMに至るまで、可能な限り独自に構築。外部データや権利侵害のないクリーンで永続的な作品作りを行います。</p>
-            </div>
-          </div>
-
-          <div class="about-feature-box">
-            <div class="about-feature-icon">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
-            </div>
-            <div class="about-feature-info">
-              <h4>プライバシー第一の安心設計</h4>
-              <p>不必要な個人情報の収集・外部送信は行いません。完全オフライン動作やGoogle Playポリシーに厳格に準拠した透明性の高い開発を徹底しています。</p>
-            </div>
+          <div class="contact-mail-pill">
+            <span>✉️ hosokawamamoru.mh@gmail.com</span>
+            <button class="copy-btn" type="button" data-copy-target="hosokawamamoru.mh@gmail.com" aria-live="polite">アドレスをコピー</button>
           </div>
         </div>
       </div>
-    </div>
-  </section>
-
-  <!-- Policies & Trust Section -->
-  <section id="policies" class="section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Trust & Compliance</span>
-        <h2 class="section-title">プライバシーポリシー・規約ハブ</h2>
-        <p class="section-desc">
-          Google Play デベロッパープログラムポリシーおよび関連法令に準拠し、ユーザーのプライバシー保護を最優先としています。各アプリの規約・ポリシーは以下からご確認いただけます。
-        </p>
-      </div>
-
-      <div class="policy-cards">
-        <!-- Policy Card 1 -->
-        <div class="policy-card">
-          <div class="policy-card-top">
-            <span class="policy-badge">🚧 製作中 / Android</span>
-            <h3>Prince of Chaos</h3>
-            <p>
-              『Prince of Chaos ― 混沌迷宮と呪いの公子 ―』における個人情報保護方針、Google AdMob広告配信、Play Billing課金の取り扱いについて明記しています。
-            </p>
-          </div>
-          <a href="https://studiolampkeep.github.io/prince-of-chaos-privacy/" target="_blank" rel="noopener" class="policy-link-btn">
-            プライバシーポリシーを開く ↗
-          </a>
-        </div>
-
-        <!-- Policy Card 2 -->
-        <div class="policy-card">
-          <div class="policy-card-top">
-            <span class="policy-badge">Google Play / Android</span>
-            <h3>LampDrop</h3>
-            <p>
-              『LampDrop（ランプドロップ：混沌迷宮の蒼き灯火）』（パッケージ名: <code>com.lampkeep.blockdrop1988</code>）のプライバシーポリシーです。個人情報の非収集、端末内ローカル処理、AdMob広告SDKの利用指針を規定しています。
-            </p>
-          </div>
-          <a href="lampdrop-privacy.html" class="policy-link-btn">
-            プライバシーポリシーを開く ↗
-          </a>
-        </div>
-
-        <!-- Policy Card 3 -->
-        <div class="policy-card">
-          <div class="policy-card-top">
-            <span class="policy-badge">Android / Windows</span>
-            <h3>源氏物語＆青空文庫AI朗読</h3>
-            <p>
-              『源氏物語＆青空文庫AI朗読｜現代超訳・PDFも聴ける (Genji &amp; AI Novel PDF Reader)』（パッケージ名: <code>com.lampkeep.novel.aireader</code>）のプライバシーポリシー・利用規約です。個人情報の非収集、端末内ローカル処理、Google Playデータセーフティ要件の遵守を規定しています。
-            </p>
-          </div>
-          <div style="display:flex; flex-wrap:wrap; gap:12px;">
-            <a href="novel-ai-reader/privacy.html" class="policy-link-btn">
-              プライバシーポリシー ↗
-            </a>
-            <a href="novel-ai-reader/terms.html" class="policy-link-btn" style="background:rgba(255,255,255,0.06); border-color:rgba(255,255,255,0.15); color:#cbd5e1;">
-              利用規約 ↗
-            </a>
-            <a href="novel-ai-reader/index.html" class="policy-link-btn" style="background:rgba(16,185,129,0.12); border-color:rgba(16,185,129,0.35); color:#6ee7b7;">
-              特設サイト ↗
-            </a>
-          </div>
-        </div>
-
-        <!-- Policy Card 4: Papa's Parking Dojo -->
-        <div class="policy-card">
-          <div class="policy-card-top">
-            <span class="policy-badge">Google Play / Android</span>
-            <h3>パパの駐車道場</h3>
-            <p>
-              『パパの駐車道場｜バック・縦列駐車シミュレーター』(パッケージ名: <code>com.lampkeep.parkingdojo</code>) のプライバシーポリシーです。個人情報の非収集、端末内ローカル保存、Google AdMob 広告配信および Google Play Billing 買い切り課金の取り扱い、安全運転に関する免責事項を明記しています。
-            </p>
-          </div>
-          <div style="display:flex; flex-wrap:wrap; gap:12px;">
-            <a href="papa-parking-dojo-privacy.html" class="policy-link-btn">
-              プライバシーポリシー ↗
-            </a>
-            <a href="papa-parking-dojo/index.html" class="policy-link-btn" style="background:rgba(16,185,129,0.12); border-color:rgba(16,185,129,0.35); color:#6ee7b7;">
-              特設ページ ↗
-            </a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Contact Section -->
-  <section id="contact" class="section">
-    <div class="container">
-      <div class="contact-box">
-        <div class="contact-icon">
-          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
-        </div>
-        <h3>お問い合わせ・サポート</h3>
-        <p>
-          作品に関するご感想・不具合報告・タイアップのご相談など、下記サポート窓口までお気軽にお問い合わせください。
-        </p>
-
-        <div class="contact-mail-pill">
-          <span>✉️ hosokawamamoru.mh@gmail.com</span>
-          <button class="copy-btn" data-copy-target="hosokawamamoru.mh@gmail.com">アドレスをコピー</button>
-        </div>
-      </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
   <!-- Site Footer -->
   <footer class="site-footer">
     <div class="container">
       <div class="footer-content">
         <div class="footer-brand">
-          <div class="brand-logo" style="margin-bottom:8px;">
-            <div class="brand-icon-wrapper" style="width:36px; height:36px;">
-              <img src="assets/img/brand/logo.png" alt="Logo">
+          <div class="brand-logo" style="margin-bottom:6px;">
+            <div class="brand-icon-wrapper" style="width:34px; height:34px;">
+              <img src="assets/img/optimized/brand/logo.webp" alt="Logo" width="34" height="34" loading="lazy" decoding="async">
             </div>
-            <div class="brand-name" style="font-size:1.15rem;">Studio LampKeep</div>
+            <div class="brand-name" style="font-size:1.1rem;">Studio LampKeep</div>
           </div>
-          <p>Indie Game & Smart Application Development Studio</p>
+          <p>Indie Game &amp; Smart Application Studio</p>
         </div>
 
         <ul class="footer-links">
           <li><a href="#works">Works</a></li>
+          <li><a href="#wip-projects">In Dev</a></li>
           <li><a href="#videos">YouTube</a></li>
           <li><a href="#about">About</a></li>
           <li><a href="#policies">Policies</a></li>
           <li><a href="https://www.youtube.com/@StudioLampkeep" target="_blank" rel="noopener noreferrer">公式YouTube ↗</a></li>
-          <li><a href="https://github.com/StudioLampkeep" target="_blank" rel="noopener">GitHub ↗</a></li>
         </ul>
       </div>
 
       <div class="footer-bottom">
         <p>© 2026 Studio LampKeep (蒼灯機関). All rights reserved.</p>
-        <p style="margin-top:6px; font-size:0.78rem; color:#64748b;">
-          ※各掲載作品は独立して制作されたオリジナルソフトウェアです。各社商標はそれぞれの権利者に帰属します。
+        <p style="margin-top:6px; font-size:0.76rem; color:#64748b;">
+          ※各掲載作品は独立して制作されたオリジナル作品です。各社商標はそれぞれの権利者に帰属します。
         </p>
       </div>
     </div>
   </footer>
 
-  <!-- Modal Details Dialog (Enhanced Lightbox) -->
-  <div id="details-modal" class="modal-backdrop">
+  <!-- Modal Details Dialog -->
+  <div id="details-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-hidden="true">
     <div class="modal-container">
-      <button class="modal-close-btn" aria-label="Close dialog">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+      <button class="modal-close-btn" type="button" aria-label="詳細ダイアログを閉じる">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
       </button>
-      <div id="modal-content-area" class="modal-body">
-        <!-- Content injected dynamically via main.js -->
-      </div>
+      <div id="modal-content-area" class="modal-body"></div>
     </div>
   </div>
 
-  <!-- Mobile Bottom Navigation Bar (片手操作フレンドリー) -->
+  <!-- Mobile Bottom Navigation Bar -->
   <nav class="mobile-bottom-bar" aria-label="Mobile Navigation">
     <a href="#works" class="mobile-bottom-item active">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polygon points="10 8 16 12 10 16 10 8"></polygon></svg>
       <span>Works</span>
+    </a>
+    <a href="#videos" class="mobile-bottom-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="3"></rect><polygon points="10 9 15 12 10 15 10 9"></polygon></svg>
+      <span>Videos</span>
     </a>
     <a href="#about" class="mobile-bottom-item">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg>
@@ -865,6 +977,6 @@
     </a>
   </nav>
 
-  <script src="js/main.js"></script>
+  <script src="js/main.js" defer></script>
 </body>
 </html>

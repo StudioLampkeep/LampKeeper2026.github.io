@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>プライバシーポリシー (Privacy Policy) - Prince of Chaos: Hack &amp; Slash | Studio LampKeep</title>
+    <meta name="description" content="Studio LampKeep（蒼灯機関）が開発・配信するダークファンタジー3DハクスラRPG『Prince of Chaos: Hack & Slash』の公式プライバシーポリシー（日本語 / English）。">
+    <link rel="canonical" href="https://studiolampkeep.github.io/LampKeeper2026.github.io/prince-of-chaos-hackslash-privacy.html">
+    <link rel="icon" type="image/png" href="assets/img/poc-hackslash/icon.png">
+    <link rel="apple-touch-icon" href="assets/img/poc-hackslash/icon.png">
+    <meta name="theme-color" content="#07060a">
+    <!-- Optional Google Fonts with clean system fallbacks -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-obsidian: #07060a;
+            --card-bg: rgba(16, 12, 20, 0.92);
+            --card-border: rgba(225, 29, 72, 0.34);
+            --text-main: #f1f5f9;
+            --text-muted: #a1a1aa;
+            --accent-crimson: #f43f5e;
+            --accent-crimson-deep: #be123c;
+            --accent-gold: #fbbf24;
+            --accent-brass: #d4af37;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-obsidian);
+            background-image:
+                radial-gradient(circle at 50% 0%, rgba(225, 29, 72, 0.14) 0%, transparent 58%),
+                radial-gradient(circle at 85% 32%, rgba(212, 175, 55, 0.08) 0%, transparent 50%),
+                radial-gradient(circle at 12% 78%, rgba(159, 18, 57, 0.1) 0%, transparent 52%);
+            color: var(--text-main);
+            font-family: 'Inter', 'Noto Sans JP', -apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif;
+            line-height: 1.82;
+            padding: 40px 20px 64px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 880px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 20px;
+            padding: 48px 44px;
+            box-shadow: 0 24px 56px rgba(0, 0, 0, 0.82), 0 0 34px rgba(225, 29, 72, 0.12);
+            backdrop-filter: blur(14px);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--accent-crimson-deep), var(--accent-gold), var(--accent-crimson));
+        }
+
+        .top-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 24px;
+        }
+
+        .nav-back {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--accent-gold);
+            text-decoration: none;
+            font-size: 0.92rem;
+            font-weight: 600;
+            transition: transform 0.2s ease, color 0.2s ease;
+        }
+
+        .nav-back:hover {
+            color: #ffffff;
+            transform: translateX(-4px);
+        }
+
+        .lang-tabs {
+            display: inline-flex;
+            gap: 8px;
+        }
+
+        .lang-tab {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(244, 63, 94, 0.36);
+            color: var(--text-muted);
+            padding: 6px 14px;
+            border-radius: 999px;
+            font-size: 0.82rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .lang-tab.active, .lang-tab:hover {
+            background: rgba(225, 29, 72, 0.22);
+            border-color: var(--accent-crimson);
+            color: #ffffff;
+        }
+
+        .header {
+            border-bottom: 1px solid rgba(212, 175, 55, 0.22);
+            padding-bottom: 24px;
+            margin-bottom: 32px;
+        }
+
+        h1 {
+            font-family: 'Cinzel', 'Noto Sans JP', Georgia, serif;
+            font-size: 1.95rem;
+            color: #ffffff;
+            letter-spacing: 0.04em;
+            margin-bottom: 12px;
+            text-shadow: 0 0 22px rgba(225, 29, 72, 0.38);
+        }
+
+        .meta-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            align-items: center;
+        }
+
+        .updated-badge {
+            display: inline-block;
+            background: rgba(225, 29, 72, 0.16);
+            color: #fda4af;
+            border: 1px solid rgba(244, 63, 94, 0.42);
+            padding: 4px 12px;
+            border-radius: 999px;
+            font-size: 0.82rem;
+            font-weight: 600;
+        }
+
+        .pkg-badge {
+            display: inline-block;
+            background: rgba(251, 191, 36, 0.12);
+            color: var(--accent-gold);
+            border: 1px solid rgba(251, 191, 36, 0.38);
+            padding: 4px 12px;
+            border-radius: 999px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        h2 {
+            font-size: 1.2rem;
+            color: var(--accent-gold);
+            margin-top: 32px;
+            margin-bottom: 12px;
+            border-left: 4px solid var(--accent-crimson);
+            padding-left: 12px;
+        }
+
+        p {
+            color: var(--text-main);
+            margin-bottom: 14px;
+            font-size: 0.96rem;
+        }
+
+        ul {
+            margin-left: 22px;
+            margin-bottom: 18px;
+            color: #d4d4d8;
+            font-size: 0.94rem;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        strong {
+            color: #ffffff;
+        }
+
+        code {
+            background: rgba(255, 255, 255, 0.08);
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 0.88em;
+            color: #fde68a;
+        }
+
+        a {
+            color: #fda4af;
+            text-decoration: underline;
+            text-underline-offset: 4px;
+        }
+
+        a:hover {
+            color: #ffffff;
+        }
+
+        .summary-box {
+            background: rgba(225, 29, 72, 0.08);
+            border: 1px solid rgba(244, 63, 94, 0.28);
+            border-radius: 14px;
+            padding: 18px 20px;
+            margin: 18px 0 24px;
+        }
+
+        .summary-box p:last-child {
+            margin-bottom: 0;
+        }
+
+        .en-section {
+            margin-top: 48px;
+            padding-top: 40px;
+            border-top: 1px dashed rgba(212, 175, 55, 0.24);
+        }
+
+        .footer {
+            margin-top: 48px;
+            text-align: center;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 24px;
+            color: var(--text-muted);
+            font-size: 0.88rem;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 18px;
+            flex-wrap: wrap;
+        }
+
+        @media (max-width: 640px) {
+            body {
+                padding: 20px 12px 44px;
+            }
+            .container {
+                padding: 28px 20px;
+            }
+            h1 {
+                font-size: 1.48rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="top-bar">
+        <a href="prince-of-chaos-hackslash/index.html" class="nav-back">← Prince of Chaos: Hack &amp; Slash 公式サイトへ戻る / Back to Release Page</a>
+        <div class="lang-tabs" role="tablist" aria-label="Language filter">
+            <button type="button" class="lang-tab active" onclick="filterLang('both', this)">JP + EN</button>
+            <button type="button" class="lang-tab" onclick="filterLang('ja', this)">日本語のみ</button>
+            <button type="button" class="lang-tab" onclick="filterLang('en', this)">English Only</button>
+        </div>
+    </div>
+
+    <div class="header">
+        <h1>プライバシーポリシー<br><span style="font-size: 1.1rem; font-family: 'Inter', sans-serif; font-weight: 500; color: var(--text-muted);">Privacy Policy — Prince of Chaos: Hack &amp; Slash</span></h1>
+        <div class="meta-row">
+            <span class="updated-badge">最終更新日 / Last Updated: 2026年11月24日 (Nov 24, 2026)</span>
+            <span class="pkg-badge">Package: com.lampkeep.princeofchaos.hackslash</span>
+        </div>
+    </div>
+
+    <!-- Japanese Section -->
+    <div id="secJa">
+        <p>本プライバシーポリシーは、<strong>Studio LampKeep（蒼灯機関）</strong>（以下「当方」）が開発・配信するAndroid向けゲームアプリケーション<strong>『Prince of Chaos: Hack &amp; Slash』</strong>（パッケージ名: <code>com.lampkeep.princeofchaos.hackslash</code>、以下「本アプリ」）における利用者情報の取り扱い方針を定めるものです。</p>
+
+        <div class="summary-box">
+            <p><strong>要約:</strong> 本アプリは<strong>アカウント登録不要・オフライン完結型のシングルプレイゲーム</strong>です。ゲーム進行データ（装備・スキルボード・設定）はお使いの端末内にのみ保存され、当方が利用者の個人情報を収集・販売することは一切ありません。</p>
+        </div>
+
+        <h2>1. 個人情報の非収集方針</h2>
+        <p>本アプリは、<strong>利用者の氏名、メールアドレス、電話番号、住所、連絡先データ、GPS位置情報、カメラ映像、マイク音声、端末内の写真・ファイル等、個人を特定できるいかなる情報も収集・保存・送信・販売いたしません。</strong> アカウント作成やログイン機能はなく、通信環境のないオフライン状態でもゲーム本編をお楽しみいただけます。</p>
+
+        <h2>2. 端末内ローカルセーブデータについて</h2>
+        <p>本アプリのキャラクター進行状況、所持装備、星詠みスキルボードの配分、音量や操作設定などのセーブデータは、すべて<strong>利用者の端末内アプリ専用領域</strong>にのみ保存されます。当方が運営する外部サーバーへの自動送信や収集は一切行いません。アプリをアンインストールすることで、端末内のセーブデータはすべて削除されます。</p>
+
+        <h2>3. アプリが要求する権限と利用目的</h2>
+        <p>本アプリは、ゲーム体験および広告表示に必要な最小限の標準権限のみを使用します：</p>
+        <ul>
+            <li><strong>インターネット接続（<code>INTERNET</code> / <code>ACCESS_NETWORK_STATE</code>）</strong>: Google AdMob による広告配信およびネットワーク接続状態の確認にのみ使用します。ゲームプレイ自体はオフラインでも動作します。</li>
+            <li><strong>バイブレーション制御（<code>VIBRATE</code>）</strong>: 戦闘時の打撃感・クリティカルヒット演出などの触覚フィードバック（ハプティクス）にのみ使用します。</li>
+        </ul>
+
+        <h2>4. 広告配信（Google AdMob）について</h2>
+        <p>本アプリは無料での開発・運営継続のため、Google LLC が提供する <strong>Google AdMob（Google Mobile Ads SDK）</strong> を利用して広告を表示する場合があります。</p>
+        <p>Google Mobile Ads SDK は、適切な広告配信、不正防止、およびパフォーマンス計測のために、広告識別子（Google Advertising ID）、IP アドレス、端末情報、広告表示イベント等の仮名データを自動的に取得・処理する場合があります。利用者は Android 端末の設定（Google &gt; 広告）から広告識別子のリセットやパーソナライズ広告の制限を行えます。詳細は以下の Google 公式ポリシーをご参照ください：</p>
+        <ul>
+            <li><a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google 広告ポリシーと利用規約</a></li>
+            <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google プライバシーポリシー</a></li>
+        </ul>
+
+        <h2>5. 第三者へのデータ提供</h2>
+        <p>当方は、法令に基づく開示要請がある場合を除き、利用者の情報を第三者へ提供することはありません（前項の Google AdMob SDK による処理は Google LLC のプライバシーポリシーに従って管理されます）。</p>
+
+        <h2>6. お子様のプライバシー保護（COPPA 対応）</h2>
+        <p>本アプリは 13 歳未満のお子様を対象として設計されたものではなく、13 歳未満のお子様から故意に個人情報を収集することは一切ありません。</p>
+
+        <h2>7. プライバシーポリシーの改定・お問い合わせ先</h2>
+        <p>法令の改正やアプリの機能変更に伴い、本ポリシーを改定することがあります。重要な変更がある場合は本ページにて速やかに最新版を公表いたします。本アプリおよびプライバシーに関するお問い合わせは、以下の開発者サポート窓口までご連絡ください。</p>
+        <p>開発・運営: <strong>Studio LampKeep（蒼灯機関）</strong><br>
+        サポート窓口: <a href="mailto:hosokawamamoru.mh@gmail.com">hosokawamamoru.mh@gmail.com</a><br>
+        公式特設サイト: <a href="https://studiolampkeep.github.io/LampKeeper2026.github.io/prince-of-chaos-hackslash/" target="_blank" rel="noopener noreferrer">https://studiolampkeep.github.io/LampKeeper2026.github.io/prince-of-chaos-hackslash/</a><br>
+        スタジオ公式ポータル: <a href="https://studiolampkeep.github.io/LampKeeper2026.github.io/" target="_blank" rel="noopener noreferrer">https://studiolampkeep.github.io/LampKeeper2026.github.io/</a></p>
+    </div>
+
+    <!-- English Section -->
+    <div id="secEn" class="en-section">
+        <h1 style="font-size: 1.55rem;">Privacy Policy (English)</h1>
+        <p style="margin-top: 10px;">This Privacy Policy explains how user information is handled in the Android game application <strong>"Prince of Chaos: Hack &amp; Slash"</strong> (Package ID: <code>com.lampkeep.princeofchaos.hackslash</code>, the "App"), developed and published by <strong>Studio LampKeep</strong>.</p>
+
+        <div class="summary-box">
+            <p><strong>Summary:</strong> This App is an <strong>offline-capable single-player game requiring no account registration</strong>. All game progress (equipment, Constellation Skill Board, and settings) is stored strictly locally on your device. Studio LampKeep does not collect, track, or sell personal data.</p>
+        </div>
+
+        <h2>1. Zero Collection of Personal Information</h2>
+        <p>Studio LampKeep does <strong>NOT collect, store, transmit, or sell</strong> any personally identifiable information (including real names, email addresses, phone numbers, physical addresses, contact lists, GPS location, camera or microphone input, or personal files). No sign-in or account creation is required, and core gameplay works offline.</p>
+
+        <h2>2. Local Save Data Only</h2>
+        <p>All gameplay progression—such as character stats, loot inventory, Constellation Skill Board allocations, and audio/control preferences—is stored exclusively inside the App's private local storage on your Android device. None of this save data is uploaded to developer servers. Uninstalling the App removes all local save data from the device.</p>
+
+        <h2>3. Permissions Requested</h2>
+        <p>The App requests only standard Android permissions necessary for gameplay and advertising:</p>
+        <ul>
+            <li><strong><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code></strong>: Used solely for displaying advertisements via Google AdMob and checking network availability. Core single-player gameplay works offline.</li>
+            <li><strong><code>VIBRATE</code></strong>: Used strictly for optional tactile haptic feedback during combat strikes and critical hits.</li>
+        </ul>
+
+        <h2>4. Third-Party Advertising (Google AdMob)</h2>
+        <p>To support free-to-play development, the App uses <strong>Google AdMob (Google Mobile Ads SDK)</strong> to display advertisements. Google may automatically collect pseudonymous identifiers (such as the Google Advertising ID), IP address, device specifications, and ad interaction diagnostics for ad delivery, fraud prevention, and measurement. You can reset or limit ad personalization anytime in your Android device settings (Google &gt; Ads). Please review Google's policies:</p>
+        <ul>
+            <li><a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google Advertising Policies &amp; Terms</a></li>
+            <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+        </ul>
+
+        <h2>5. Data Sharing</h2>
+        <p>Studio LampKeep does not share or sell user data to third parties except where required by law. Any data processed by Google Mobile Ads SDK is governed by Google LLC's Privacy Policy.</p>
+
+        <h2>6. Children's Privacy (COPPA)</h2>
+        <p>The App is not directed toward children under 13 years of age, and we never knowingly collect personal information from children under 13.</p>
+
+        <h2>7. Policy Updates &amp; Contact</h2>
+        <p>We may update this Privacy Policy as features or legal requirements evolve. The latest version will always be published on this page. For questions or support requests, please contact us:</p>
+        <p>Developer: <strong>Studio LampKeep</strong><br>
+        Support Email: <a href="mailto:hosokawamamoru.mh@gmail.com">hosokawamamoru.mh@gmail.com</a><br>
+        Official Release Page: <a href="https://studiolampkeep.github.io/LampKeeper2026.github.io/prince-of-chaos-hackslash/" target="_blank" rel="noopener noreferrer">https://studiolampkeep.github.io/LampKeeper2026.github.io/prince-of-chaos-hackslash/</a><br>
+        Studio Portal: <a href="https://studiolampkeep.github.io/LampKeeper2026.github.io/" target="_blank" rel="noopener noreferrer">https://studiolampkeep.github.io/LampKeeper2026.github.io/</a></p>
+    </div>
+
+    <div class="footer">
+        <div class="footer-links">
+            <a href="prince-of-chaos-hackslash/index.html">Prince of Chaos: Hack &amp; Slash 公式サイト</a>
+            <a href="index.html">Studio LampKeep ポータル</a>
+            <a href="https://play.google.com/store/apps/details?id=com.lampkeep.princeofchaos.hackslash" target="_blank" rel="noopener noreferrer">Google Play ストア ↗</a>
+        </div>
+        <div>&copy; 2026 Studio LampKeep (蒼灯機関). All Rights Reserved.</div>
+    </div>
+</div>
+
+<script>
+    function filterLang(mode, btn) {
+        document.querySelectorAll('.lang-tab').forEach(b => b.classList.remove('active'));
+        if (btn) btn.classList.add('active');
+        const ja = document.getElementById('secJa');
+        const en = document.getElementById('secEn');
+        if (mode === 'ja') {
+            ja.style.display = 'block';
+            en.style.display = 'none';
+        } else if (mode === 'en') {
+            ja.style.display = 'none';
+            en.style.display = 'block';
+            en.style.marginTop = '0';
+            en.style.paddingTop = '0';
+            en.style.borderTop = 'none';
+        } else {
+            ja.style.display = 'block';
+            en.style.display = 'block';
+            en.style.marginTop = '48px';
+            en.style.paddingTop = '40px';
+            en.style.borderTop = '1px dashed rgba(212, 175, 55, 0.24)';
+        }
+    }
+</script>
+
+</body>
+</html>
