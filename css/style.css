@@ -187,11 +187,13 @@ button:focus-visible {
 .brand-logo {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 10px;
   font-family: var(--font-serif-gothic);
   font-weight: 700;
-  font-size: 1.18rem;
-  letter-spacing: 0.06em;
+  font-size: 1.12rem;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+  flex-shrink: 0;
   transition: opacity 0.2s ease;
 }
 
@@ -233,16 +235,18 @@ button:focus-visible {
 
 .nav-links {
   display: flex;
-  gap: 26px;
+  gap: 22px;
   align-items: center;
   list-style: none;
+  flex-shrink: 0;
 }
 
 .nav-link {
-  font-size: 0.9rem;
+  font-size: 0.88rem;
   color: var(--text-silver);
   font-weight: 500;
   letter-spacing: 0.02em;
+  white-space: nowrap;
   transition: color 0.2s ease;
   position: relative;
   padding: 6px 0;
@@ -270,13 +274,15 @@ button:focus-visible {
 }
 
 .nav-btn {
-  padding: 8px 20px;
+  padding: 8px 18px;
   border-radius: var(--radius-full);
   background: rgba(34, 230, 255, 0.12);
   border: 1px solid rgba(34, 230, 255, 0.72);
   color: var(--text-pure);
-  font-size: 0.88rem;
+  font-size: 0.86rem;
   font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
   transition: background-color 0.22s ease, color 0.22s ease, transform 0.22s ease;
   display: inline-flex;
   align-items: center;
@@ -472,7 +478,7 @@ button:focus-visible {
    ========================================================================== */
 .hero-deck-wrapper {
   position: relative;
-  height: 456px;
+  height: 468px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -490,11 +496,11 @@ button:focus-visible {
 
 .deck-card {
   position: absolute;
-  width: 268px;
+  width: 248px;
   background: var(--bg-surface-elevated);
   border: 1px solid rgba(255, 255, 255, 0.14);
   border-radius: var(--radius-md);
-  padding: 12px;
+  padding: 11px;
   box-shadow: 0 20px 42px -12px rgba(0, 0, 0, 0.85);
   transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.25s ease, box-shadow 0.25s ease;
   cursor: pointer;
@@ -510,18 +516,18 @@ button:focus-visible {
 
 .deck-card.card-hackslash {
   top: 0;
-  right: 8px;
+  right: 0;
   z-index: 3;
   border-color: rgba(244, 63, 94, 0.45);
-  transform: rotate(2deg);
+  transform: rotate(1.5deg);
 }
 
 .deck-card.card-lampdrop {
-  top: 126px;
+  top: 120px;
   left: 0;
   z-index: 5;
   border-color: rgba(251, 113, 133, 0.45);
-  transform: rotate(-2.5deg);
+  transform: rotate(-2deg);
 }
 
 .deck-card.card-reader {
@@ -529,7 +535,7 @@ button:focus-visible {
   right: 0;
   z-index: 4;
   border-color: rgba(168, 85, 247, 0.45);
-  transform: rotate(1.5deg);
+  transform: rotate(1.2deg);
 }
 
 .deck-thumb {
@@ -1982,21 +1988,7 @@ button:focus-visible {
   }
 }
 
-@media (max-width: 820px) {
-  .videos-grid {
-    grid-template-columns: 1fr;
-  }
-}
-
-@media (max-width: 768px) {
-  body {
-    padding-bottom: 62px;
-  }
-
-  .container {
-    padding: 0 16px;
-  }
-
+@media (max-width: 1024px) {
   .nav-links {
     display: none;
   }
@@ -2016,6 +2008,22 @@ button:focus-visible {
     padding: 20px;
     border-bottom: 1px solid rgba(255, 255, 255, 0.1);
     gap: 16px;
+  }
+}
+
+@media (max-width: 820px) {
+  .videos-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  body {
+    padding-bottom: 62px;
+  }
+
+  .container {
+    padding: 0 16px;
   }
 
   .mobile-bottom-bar {
