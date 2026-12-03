@@ -892,6 +892,7 @@ button:focus-visible {
 /* Visual Column: クリーン分離構成（上部バッジ・中央ステージ・下部サムネバー） */
 .work-visual {
   position: relative;
+  min-width: 0;
   background: radial-gradient(circle at 50% 40%, #101b32 0%, #050912 85%);
   display: flex;
   flex-direction: column;
@@ -1035,6 +1036,7 @@ button:focus-visible {
 /* Info Column */
 .work-info {
   padding: 34px 36px;
+  min-width: 0;
   display: flex;
   flex-direction: column;
   justify-content: space-between;

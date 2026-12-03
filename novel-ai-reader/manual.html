@@ -2,7 +2,8 @@
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
-<title>小説AI朗読（Novel AI Reader）公式取扱説明書・全機能完全ガイド</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>源氏物語＆青空文庫AI朗読（Genji &amp; AI Novel PDF Reader）公式取扱説明書・全機能完全ガイド</title>
 <style>
   @page {
     size: A4;
@@ -20,98 +21,112 @@
     color: #1e293b;
     line-height: 1.6;
     font-size: 9.5pt;
-    margin: 0;
-    padding: 0;
+    margin: 0 auto;
+    max-width: 920px;
+    padding: 16px;
+    background: #ffffff;
   }
 
   /* 表紙 */
   .cover-page {
     page-break-after: always;
-    height: 100vh;
+    min-height: 540px;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    padding: 50px 30px;
-    background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #064e3b 100%);
+    padding: 44px 30px;
+    background: linear-gradient(135deg, #0f172a 0%, #3b1320 48%, #1e1b4b 100%);
     color: #ffffff;
     border-radius: 12px;
+    margin-bottom: 24px;
   }
   .cover-badge {
     display: inline-block;
     padding: 6px 18px;
-    background: rgba(16, 185, 129, 0.2);
-    border: 1px solid #10b981;
+    background: rgba(245, 158, 11, 0.22);
+    border: 1px solid #f59e0b;
     border-radius: 20px;
     font-size: 10pt;
     font-weight: 700;
-    color: #6ee7b7;
+    color: #fde68a;
     letter-spacing: 0.05em;
   }
   .cover-title-area {
-    margin-top: 80px;
+    margin-top: 40px;
+    margin-bottom: 32px;
   }
   .cover-title {
-    font-size: 32pt;
+    font-size: 28pt;
     font-weight: 900;
     line-height: 1.25;
-    margin: 0 0 16px 0;
-    background: linear-gradient(to right, #ffffff, #a7f3d0);
+    margin: 0 0 14px 0;
+    background: linear-gradient(to right, #ffffff, #fde68a, #6ee7b7);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
   }
   .cover-subtitle {
-    font-size: 15pt;
-    color: #cbd5e1;
+    font-size: 14pt;
+    color: #e2e8f0;
     font-weight: 600;
-    margin: 0 0 24px 0;
+    margin: 0 0 20px 0;
     line-height: 1.5;
   }
   .cover-desc {
-    font-size: 11pt;
-    color: #94a3b8;
-    max-width: 580px;
+    font-size: 10.5pt;
+    color: #cbd5e1;
+    max-width: 640px;
     line-height: 1.8;
-    border-left: 4px solid #10b981;
+    border-left: 4px solid #f59e0b;
     padding-left: 16px;
   }
   .cover-footer {
     display: flex;
     justify-content: space-between;
     align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 12px;
     border-top: 1px solid rgba(255, 255, 255, 0.2);
-    padding-top: 20px;
+    padding-top: 18px;
     font-size: 9pt;
-    color: #94a3b8;
+    color: #cbd5e1;
   }
 
   .page-break {
     page-break-before: always;
+    margin-top: 24px;
   }
 
   /* 見出し */
   h1 {
-    font-size: 16pt;
+    font-size: 15.5pt;
     font-weight: 800;
     color: #0f172a;
     border-bottom: 2.5px solid #2563eb;
     padding-bottom: 5px;
-    margin-top: 14px;
+    margin-top: 20px;
     margin-bottom: 12px;
     display: flex;
     align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  h1.heike-h1 {
+    border-bottom-color: #9f1239;
   }
   h1 .chapter-num {
     display: inline-block;
     background: #2563eb;
     color: white;
-    font-size: 10pt;
+    font-size: 9.5pt;
     font-weight: 700;
     padding: 3px 9px;
     border-radius: 6px;
-    margin-right: 10px;
+  }
+  h1.heike-h1 .chapter-num {
+    background: #9f1239;
   }
   h2 {
-    font-size: 12pt;
+    font-size: 11.5pt;
     font-weight: 700;
     color: #1e3a8a;
     margin-top: 14px;
@@ -168,31 +183,48 @@
     gap: 10px;
     margin: 10px 0;
   }
+  @media (max-width: 640px) {
+    .grid-2, .grid-3 {
+      grid-template-columns: 1fr;
+    }
+    .layout-with-image {
+      flex-direction: column;
+    }
+    .layout-image {
+      width: 100%;
+      max-width: 260px;
+    }
+  }
   .card {
     background: #f8fafc;
     border: 1px solid #e2e8f0;
     border-radius: 8px;
-    padding: 9px 11px;
+    padding: 10px 12px;
+  }
+  .card-heike {
+    background: #fff1f2;
+    border: 1px solid #fecdd3;
   }
   .card-title {
     font-weight: 700;
-    font-size: 9pt;
+    font-size: 9.2pt;
     color: #0f172a;
-    margin-bottom: 3px;
+    margin-bottom: 4px;
     display: flex;
     align-items: center;
+    flex-wrap: wrap;
     gap: 6px;
   }
   .card-desc {
-    font-size: 8pt;
+    font-size: 8.2pt;
     color: #475569;
-    line-height: 1.45;
+    line-height: 1.5;
   }
 
   .callout {
     background-color: #eff6ff;
     border-left: 4px solid #3b82f6;
-    padding: 8px 12px;
+    padding: 9px 12px;
     border-radius: 0 8px 8px 0;
     margin: 10px 0;
     font-size: 8.5pt;
@@ -216,6 +248,13 @@
   .callout-amber .callout-title {
     color: #b45309;
   }
+  .callout-crimson {
+    background-color: #fff1f2;
+    border-left: 4px solid #be123c;
+  }
+  .callout-crimson .callout-title {
+    color: #9f1239;
+  }
 
   .layout-with-image {
     display: flex;
@@ -227,7 +266,7 @@
     flex: 1;
   }
   .layout-image {
-    width: 170px;
+    width: 190px;
     text-align: center;
     flex-shrink: 0;
   }
@@ -281,12 +320,11 @@
     border-radius: 4px;
     font-size: 7pt;
     font-weight: 700;
-    margin-right: 4px;
   }
   .badge-blue { background: #dbeafe; color: #1e40af; }
   .badge-green { background: #d1fae5; color: #065f46; }
   .badge-amber { background: #fef3c7; color: #92400e; }
-  .badge-purple { background: #f3e8ff; color: #6b21a8; }
+  .badge-crimson { background: #ffe4e6; color: #9f1239; }
 </style>
 </head>
 <body>
@@ -294,24 +332,24 @@
 <!-- 表紙 -->
 <div class="cover-page">
   <div>
-    <span class="cover-badge">OFFICIAL DOCUMENTATION · VER 1.6.5</span>
+    <span class="cover-badge">OFFICIAL DOCUMENTATION · VER 1.9.17</span>
     <div class="cover-title-area">
-      <div class="cover-title">小説AI朗読<br><span style="font-size: 20pt; font-weight: 600;">Aozora & Document AI Reader</span></div>
-      <div class="cover-subtitle">全機能完全解説マニュアル &amp; リファレンスガイド</div>
+      <div class="cover-title">源氏物語＆青空文庫AI朗読<br><span style="font-size: 18pt; font-weight: 600;">Genji &amp; AI Novel PDF Reader</span></div>
+      <div class="cover-subtitle">3大古典スペシャル完全収録 × 全機能解説マニュアル &amp; リファレンスガイド</div>
       <div class="cover-desc">
-        青空文庫の名作ライブラリやWeb小説、テキスト文書を、AIが高精度に話者・感情を推論してドラマのように複数声優で読み上げる「次世代AIオーディオリーダー」の全機能・操作方法・仕様を網羅した公式ガイドブックです。
+        『源氏物語』全54帖・『竹取物語』全10段・『平家物語』全12章の3大古典スペシャル（完全オフライン・事前収録AI音声・4:1動く絵巻・10言語対応）から、青空文庫3段階・誤朗読抑止システム、手持ちPDF/Word/TXTの複数声優オート配役、2層ローカルAI、カーモードまでを網羅した公式ガイドブックです。
       </div>
     </div>
   </div>
   <div class="cover-footer">
     <div>
-      <strong>発行・開発:</strong> 小説AI朗読 プロダクト開発チーム<br>
+      <strong>発行・開発:</strong> Studio LampKeep (蒼灯機関)<br>
       <strong>対象プラットフォーム:</strong> Android 8.0+ / Web PWA<br>
-      <strong>対応形式:</strong> 青空文庫, Web小説 (なろう/カクヨム等), TXT, PDF, DOCX, 画像OCR
+      <strong>対応コンテンツ:</strong> 3大古典スペシャル（源氏・竹取・平家）, 青空文庫, PDF, DOCX/DOC, TXT, Markdown
     </div>
     <div style="text-align: right;">
-      2026年10月度 改訂版<br>
-      Version 1.6.5 (Build 36 準拠)
+      2026年12月度 改訂版<br>
+      Version 1.9.17 (Build 73 準拠)
     </div>
   </div>
 </div>
@@ -321,208 +359,186 @@
 <h1><span class="chapter-num">INDEX</span> 目次</h1>
 <div class="callout callout-emerald">
   <div class="callout-title">本マニュアルの目的と構成</div>
-  本マニュアルは、基本操作からAI自動配役のカスタマイズ、多言語翻訳、車載・Bluetooth連携、オフラインダウンロード、プレミアム特典まで全機能を網羅しています。
+  本マニュアルは、新搭載の3大古典スペシャル（『源氏物語』『竹取物語』『平家物語』）の楽しみ方から、青空文庫の誤朗読抑止、手持ちPDF/Word取り込み、2層ローカルAI＆VOICEVOX 9キャラ/28スタイル自動配役、車載カーモード、オフライン保存まで全機能を網羅しています。
 </div>
 
 <ul class="toc-list">
-  <li class="toc-item"><span class="toc-chapter">第1章: アプリケーション概要とコアアーキテクチャ</span><span class="toc-page">P. 2</span></li>
-  <li class="toc-item"><span class="toc-chapter">第2章: ホーム画面・作品検索・青空文庫ライブラリ</span><span class="toc-page">P. 3</span></li>
-  <li class="toc-item"><span class="toc-chapter">第3章: 外部小説・自作文書・ファイル取り込み機能</span><span class="toc-page">P. 4</span></li>
-  <li class="toc-item"><span class="toc-chapter">第4章: AI登場人物解析 &amp; 複数声優オート配役システム</span><span class="toc-page">P. 5</span></li>
-  <li class="toc-item"><span class="toc-chapter">第5章: 朗読プレイヤー &amp; 黄金比セリフ追従UI</span><span class="toc-page">P. 6</span></li>
-  <li class="toc-item"><span class="toc-chapter">第6章: ミニプレイヤー &amp; 音声生成ドッキングウィジェット</span><span class="toc-page">P. 7</span></li>
-  <li class="toc-item"><span class="toc-chapter">第7章: バックグラウンド再生 &amp; Bluetooth・車載連携</span><span class="toc-page">P. 8</span></li>
-  <li class="toc-item"><span class="toc-chapter">第8章: 多言語リアルタイム翻訳 &amp; 世界言語ネイティブ朗読</span><span class="toc-page">P. 9</span></li>
-  <li class="toc-item"><span class="toc-chapter">第9章: 4大カラーテーマ &amp; 読書タイポグラフィ・カーモード</span><span class="toc-page">P. 10</span></li>
-  <li class="toc-item"><span class="toc-chapter">第10章: オフライン保存 &amp; キャッシュ事前生成・本棚管理</span><span class="toc-page">P. 11</span></li>
-  <li class="toc-item"><span class="toc-chapter">第11章: プレミアム解放 &amp; リワードシステム</span><span class="toc-page">P. 12</span></li>
-  <li class="toc-item"><span class="toc-chapter">付録: タッチジェスチャー一覧 &amp; よくある質問 (FAQ)</span><span class="toc-page">P. 12</span></li>
+  <li class="toc-item"><span class="toc-chapter">第1章: アプリケーション概要と3大コアアーキテクチャ</span><span class="toc-page">§1</span></li>
+  <li class="toc-item"><span class="toc-chapter">第2章: 3大古典スペシャル完全ガイド（源氏物語・竹取物語・平家物語）</span><span class="toc-page">§2</span></li>
+  <li class="toc-item"><span class="toc-chapter">第3章: ホーム画面・青空文庫ライブラリ・3段階誤朗読抑止</span><span class="toc-page">§3</span></li>
+  <li class="toc-item"><span class="toc-chapter">第4章: 手持ち文書（PDF / Word / TXT / Markdown）ローカル取り込み</span><span class="toc-page">§4</span></li>
+  <li class="toc-item"><span class="toc-chapter">第5章: 2層ローカルAI・BYOK連携 ＆ VOICEVOX 9キャラ/28スタイル配役</span><span class="toc-page">§5</span></li>
+  <li class="toc-item"><span class="toc-chapter">第6章: 朗読プレイヤー・ミニプレイヤー・音声生成ドッキング</span><span class="toc-page">§6</span></li>
+  <li class="toc-item"><span class="toc-chapter">第7章: 画面OFFバックグラウンド再生 ＆ Bluetooth・カーモード連携</span><span class="toc-page">§7</span></li>
+  <li class="toc-item"><span class="toc-chapter">第8章: 10言語UI・字幕クラシックモード ＆ 多言語ネイティブ朗読</span><span class="toc-page">§8</span></li>
+  <li class="toc-item"><span class="toc-chapter">第9章: 4大カラーテーマ・縦書き・環境音BGM・睡眠タイマー</span><span class="toc-page">§9</span></li>
+  <li class="toc-item"><span class="toc-chapter">第10章: オフライン保存・本棚管理 ＆ プレミアム／リワード解放</span><span class="toc-page">§10</span></li>
+  <li class="toc-item"><span class="toc-chapter">付録: タッチジェスチャー一覧 ＆ よくある質問 (FAQ)</span><span class="toc-page">Appendix</span></li>
 </ul>
 
 <hr style="border: 0; border-top: 1px solid #e2e8f0; margin: 16px 0;">
 
 <!-- 第1章 -->
-<h1><span class="chapter-num">01</span> アプリケーション概要とコアアーキテクチャ</h1>
-<h2>1.1 「小説AI朗読」とは</h2>
-<p>「小説AI朗読（Novel AI Reader）」は、青空文庫の膨大な日本文学名作や各種Web小説、ユーザーがお手持ちのテキスト・PDF文書を、<strong>AIが瞬時に文脈・性別・口調・性格を読み解き、登場人物ごとに最適な声優ボイスを自動割り当ててドラマCDのようにドラマチックに朗読する</strong>次世代のオーディオブック＆リーダーアプリです。</p>
+<h1><span class="chapter-num">01</span> アプリケーション概要と3大コアアーキテクチャ</h1>
+<h2>1.1 「源氏物語＆青空文庫AI朗読」とは</h2>
+<p>「源氏物語＆青空文庫AI朗読｜現代超訳・PDFも聴ける（Genji &amp; AI Novel PDF Reader）」は、<strong>3大古典スペシャル（『源氏物語』全54帖・『竹取物語』全10段・『平家物語』全12章）の完全オフライン特別収録</strong>と、青空文庫の名作ライブラリおよびお手持ちのPDF・Word・テキスト文書を、<strong>AIが登場人物と感情を解析して複数声優でドラマのように朗読する</strong>次世代オーディオブック＆リーダーアプリです。</p>
 
 <h2>1.2 3つの独自コアテクノロジー</h2>
 <div class="grid-3">
   <div class="card">
-    <div class="card-title"><span class="badge badge-blue">AI</span> マルチボイス自動配役</div>
-    <div class="card-desc">本文（ナレーション）とセリフを厳密に判別し、文脈から発話者と感情スタイルを特定。複数声優（VOICEVOX / Native TTS）が織りなす立体的な朗読を実現。</div>
+    <div class="card-title"><span class="badge badge-crimson">CLASSICS</span> 3大古典スペシャル同梱</div>
+    <div class="card-desc">源氏（54帖/648音声）・竹取（10段/200音声）・平家（12章/240音声）の計1,088クリップの事前収録スタジオAI音声と計22種の4:1動く絵巻を100%オフライン内包。</div>
   </div>
   <div class="card">
-    <div class="card-title"><span class="badge badge-green">SPEED</span> 低遅延パイプライン</div>
-    <div class="card-desc">独自オーディオバッファリングとAudioTrackストリーミングにより、長い小説でも待たされることなくタップから1秒以内で即座に朗読を開始。</div>
+    <div class="card-title"><span class="badge badge-blue">LOCAL AI</span> 2層ローカルAI＋28スタイル</div>
+    <div class="card-desc">0MB内蔵文脈AI v2と任意Apache 2.0オンデバイスLLM（Qwen3/3.5 GGUF）が話者・感情を推論し、同梱VOICEVOX 9キャラ/28スタイルへ自動配役。</div>
   </div>
   <div class="card">
-    <div class="card-title"><span class="badge badge-amber">OFFLINE</span> 端末完結型セキュリティ</div>
-    <div class="card-desc">オンデバイスIndexedDBキャッシュとネイティブ音声エンジンを統合。電波の届かない飛行機・地下鉄でも完全オフラインで再生可能。</div>
+    <div class="card-title"><span class="badge badge-green">PRIVACY</span> 端末内完結・安心設計</div>
+    <div class="card-desc">アカウント登録不要。私的PDF/Word/TXTや読書履歴は端末内でローカル処理され、開発者サーバーへ収集・送信されません。</div>
   </div>
 </div>
 
-<div class="callout">
-  <div class="callout-title">ハイブリッド音声エンジンの採用</div>
-  表現力豊かな感情音声合成エンジン「VOICEVOX Native」と、省電力で高速・多言語対応の「OS標準ネイティブTTS」をシームレスに融合。各キャラクターの個性に合わせた最適な割り当てが可能です。
-</div>
-
-<!-- 第2章 -->
+<!-- 第2章: 3大古典スペシャル -->
 <div class="page-break"></div>
-<h1><span class="chapter-num">02</span> ホーム画面・作品検索・青空文庫ライブラリ</h1>
+<h1 class="heike-h1"><span class="chapter-num">02</span> 3大古典スペシャル完全ガイド（源氏・竹取・平家）</h1>
 
 <div class="layout-with-image">
   <div class="layout-text">
-    <h2>2.1 ホーム画面のインターフェース構成</h2>
-    <p>アプリ起動時のホーム画面は、迷わず直感的に聴きたい作品にアクセスできるよう洗練されたカード型デザインで設計されています。</p>
+    <h2>2.1 起動直後からワンタップで開く＆3作品シームレス切替</h2>
+    <p>アプリのホーム画面（特集・名作タブ）や上部メニュー・ドロワーから、3つの古典スペシャルをいつでもワンタップで開けます。あるスペシャルから別のスペシャルへ切り替えると、テーマ・絵巻・専用読み辞書・音声トラックが自動で切り替わり、読書位置もそれぞれ個別に保存されます。</p>
     <ul>
-      <li><strong>続きから聴く（Hero Resume Card）:</strong> 直前に再生していた作品のタイトル、話数、再生パーセント、カバー画像を大きく表示。ワンタップですぐに前回の再生箇所から再開できます。</li>
-      <li><strong>作品検索バー:</strong> 作品名、作家名、キーワード、小説URL、Nコードを1つの入力欄で横断検索可能。</li>
-      <li><strong>青空文庫クイックセレクション:</strong> 芥川龍之介、太宰治、夏目漱石、宮沢賢治、新美南吉などの名作をカテゴリ・作家別にワンタップで呼び出し。</li>
-      <li><strong>読書ストリーク &amp; 読書統計:</strong> 毎日の読書達成日数（ストリーク）と累計朗読時間が自動記録され、毎日の読書習慣を楽しく後押しします。</li>
+      <li><strong>完全オフライン再生:</strong> APIキー設定や追加ダウンロードは一切不要。機内モードでも即座に朗読を楽しめます。</li>
+      <li><strong>古典原文 ⇄ 現代語超訳 ⇄ 10言語切替:</strong> デフォルトは耳で聴いてすぐ情景が浮かぶ独自の現代語超訳。ワンタップで古典原文（ふりがな・ローマ字・和歌カード対応）や世界10言語（日・英・中・韓・西・仏・葡・独・泰・亜RTL）へ切替可能です。</li>
+      <li><strong>4:1 動く絵巻スクロール:</strong> 朗読の進行に合わせて、超横長4:1パノラマ絵巻が右から左へ滑らかに流れます（朗読画面・大型カーモード両対応）。</li>
+      <li><strong>AI再調整 ＆ ワンタップ「標準に戻す」:</strong> 「✨ AI朗読を再調整」や配役・速度カスタマイズを行った後も、ボタンひとつで公式の収録音声・演出状態へいつでも復元できます。</li>
     </ul>
   </div>
   <div class="layout-image">
-    <img src="file:///L:/システム開発/小説AI読み上げ/docs/manual_images/01_home_screen.png" alt="ホーム画面">
-    <div class="caption">▲ ホーム・作品検索画面</div>
+    <img src="../assets/img/novelreader/heike-hero.webp" alt="平家物語 全12章スペシャル キービジュアル">
+    <div class="caption">▲ 【NEW】『平家物語』全12章スペシャル</div>
   </div>
 </div>
 
-<h2>2.2 青空文庫名作ライブラリ</h2>
-<p>アプリ内には厳選された数千作品におよぶ青空文庫のパブリックドメイン文学作品がインデックス化されており、通信を消費することなく高速検索・即時朗読が可能です。</p>
-
+<h2>2.2 3大古典スペシャル収録内容一覧</h2>
 <table>
   <thead>
     <tr>
-      <th style="width: 25%;">代表的収録作家</th>
-      <th style="width: 45%;">代表作品例</th>
-      <th style="width: 30%;">配役・オーディオ特徴</th>
+      <th style="width: 22%;">作品タイトル</th>
+      <th style="width: 22%;">構成・配役</th>
+      <th style="width: 28%;">同梱オフラインAI音声 ＆ 絵巻</th>
+      <th style="width: 28%;">鑑賞・学習サポート</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td><strong>芥川龍之介</strong></td>
-      <td>羅生門、蜘蛛の糸、鼻、杜子春、河童</td>
-      <td>緊張感のある心理描写と明瞭な語り口</td>
+      <td><strong>【NEW】『平家物語』スペシャル</strong><br><span class="badge badge-crimson">v1.9.17</span></td>
+      <td>全12章・全4部構成<br>16配役（琵琶法師語り・清盛・忠度・敦盛・那須与一・二位尼・建礼門院 等）</td>
+      <td>日本語240クリップ（古典120＋現代120・v2スタジオ明瞭音声）<br>8種の4:1動く絵巻（祇園精舎・屋島・壇ノ浦・大原寂光院 等）</td>
+      <td>平家専用読み辞書（古典限定ルール分離）、和歌13首、古典用語集16語、1分音声ガイド、10言語対応</td>
     </tr>
     <tr>
-      <td><strong>太宰治</strong></td>
-      <td>走れメロス、人間失格、斜陽、津軽</td>
-      <td>メロスとセリヌンティウス等の熱い掛け合い</td>
+      <td><strong>『竹取物語』スペシャル</strong><br><span class="badge badge-amber">かぐや姫</span></td>
+      <td>全10段・全3篇構成<br>12配役（語り部・竹取の翁・かぐや姫・五人の貴公子・帝 等）</td>
+      <td>日本語200クリップ（古典100＋現代100）<br>6種の4:1動く平安絵巻（光る竹林・蓬莱の海・中秋望月・駿河の富士 等）</td>
+      <td>竹取専用読み辞書、和歌15首、古典用語集12語、1分音声ガイド、10言語対応</td>
     </tr>
     <tr>
-      <td><strong>夏目漱石</strong></td>
-      <td>吾輩は猫である、こころ、坊っちゃん</td>
-      <td>猫のユーモラスな語り口と登場人物の演じ分け</td>
-    </tr>
-    <tr>
-      <td><strong>新美南吉 / 宮沢賢治</strong></td>
-      <td>手袋を買いに、銀河鉄道の夜、注文の多い料理店</td>
-      <td>子狐や母狐の心温まる感情豊かなマルチボイス</td>
+      <td><strong>『源氏物語』スペシャル</strong><br><span class="badge badge-blue">全54帖</span></td>
+      <td>全54帖・全4部構成<br>18配役（光源氏・紫の上・藤壺・頭中将・薫・浮舟 等）</td>
+      <td>日本語648クリップ（古典＋現代）<br>8種の4:1動く平安絵巻（春宮・須磨の月海・宇治十帖 等）</td>
+      <td>平安専用読み辞書、和歌ルビ・ローマ字、平安用語辞典、1分音声ガイド、10言語対応</td>
     </tr>
   </tbody>
 </table>
 
+<div class="callout callout-crimson">
+  <div class="callout-title">事前収録スタジオAI音声・著作権に関するご案内</div>
+  3大古典スペシャルは世界的パブリックドメイン（Global PD Tier A）の原作をもとに本アプリ独自に執筆・翻案した鑑賞・学習用コンテンツであり、第三者の既刊翻訳ではありません。各特別編に同梱される事前収録音声は、オープンウェイトモデル「Irodori-TTS v4.1-Small」（MIT License）により文章属性指定のみで事前生成したAI合成音声であり、実在の人間による朗読や声の複製ではありません。個人聴取専用であり、音声ファイルやテキストの抽出・再配布は禁止されています。
+</div>
+
 <!-- 第3章 -->
-<h1><span class="chapter-num">03</span> 外部小説・自作文書・ファイル取り込み機能</h1>
-<h2>3.1 多様なソースからの文書取り込み</h2>
-<p>本アプリは青空文庫だけでなく、Web小説やユーザー自身のテキスト・文書ファイルを柔軟に取り込んでAI朗読させることができます。</p>
-
-<div class="grid-2">
-  <div class="card">
-    <div class="card-title">🌐 Web小説・URLダイレクト取り込み</div>
-    <div class="card-desc">「小説家になろう」「カクヨム」「ハーメルン」等の小説URLまたはNコードを入力するだけで、全エピソードの目次・本文を自動取得し、瞬時にAI解析します。</div>
-  </div>
-  <div class="card">
-    <div class="card-title">📁 ローカルファイルインポート</div>
-    <div class="card-desc">お手持ちのテキストファイル（.txt）、PDF文書、Wordファイル（.docx）、EPUBファイルを端末内からインポート。仕事の資料や電子書籍も朗読可能です。</div>
-  </div>
-</div>
-
-<div class="callout callout-amber">
-  <div class="callout-title">文字認識（画像OCR）取り込みにも対応</div>
-  紙の本や書類をスマートフォンカメラで撮影した写真から、高精度な内蔵OCR機能で文字を抽出し、そのままAIマルチボイスで朗読させることも可能です。
-</div>
-
-<!-- 第4章 -->
 <div class="page-break"></div>
-<h1><span class="chapter-num">04</span> AI登場人物解析 &amp; 複数声優オート配役システム</h1>
+<h1><span class="chapter-num">03</span> ホーム画面・青空文庫ライブラリ・3段階誤朗読抑止</h1>
 
 <div class="layout-with-image">
   <div class="layout-text">
-    <h2>4.1 マルチレイヤーAI解析の仕組み</h2>
-    <p>テキストを入力または選択すると、AIエンジンが本文をリアルタイムにスキャンし、以下の3段階で解析を実行します：</p>
-    <ol>
-      <li><strong>ナレーションとセリフの高精度分離:</strong> カギ括弧内外の構造、感嘆符、呼びかけを正確に識別。</li>
-      <li><strong>話者・キャラクターの特定:</strong> 文脈、発話前後の接続詞（「〜と太郎が言った」）、一人称・二人称、敬称・口調から発話者を自動判定。</li>
-      <li><strong>属性・感情推定:</strong> 推定された年齢・性別・性格に基づき、最適な声優ボイス・ピッチ・話速をマッピング。</li>
-    </ol>
-
-    <h2>4.2 配役カスタマイズ画面（Cast &amp; Voice Settings）</h2>
-    <p>下部ナビゲーションの「配役・声」タブから自由自在にカスタマイズできます。</p>
+    <h2>3.1 モバイル最適化3画面構成（探す／特集・名作／手持ち文書）</h2>
     <ul>
-      <li><strong>個別ボイス選択:</strong> ずんだもん、四国めたん、春日部つむぎ、標準TTS等の声優を変更。</li>
-      <li><strong>感情スタイルの選択:</strong> ノーマル、あまあま、ツンツン、セクシー、ささやき等を指定。</li>
-      <li><strong>ピッチ・話速・エコー:</strong> 声のトーン、話速、立体的な残響音を微調整。</li>
+      <li><strong>続きから聴く（Hero Resume Card）:</strong> 直前に再生していた作品のタイトル、章・話数、進捗率を大きく表示。ワンタップで前回箇所から再開できます。</li>
+      <li><strong>特集・名作（日替わり青空文庫＆グローバル公版名作館）:</strong> 3大古典スペシャルに加え、136名作プリセット初期収録・日替わり名作・18,000作品検索へ素早くアクセス。</li>
+      <li><strong>青空文庫 3段階・誤朗読抑止システム（私的文書は厳格除外）:</strong>
+        <ol>
+          <li><strong>Tier 0（完全オフライン）:</strong> 作品内ルビの自動継承＆旧字体・踊り字の読み正規化（画面の漢字表記は不変）。</li>
+          <li><strong>Tier 1（任意ON/OFF・青空文庫PD限定）:</strong> 未解決の難読語のみ Wikimedia 公開 API（日本語版 Wikipedia / Wiktionary）へ最小限照会し、記事本文は端末 RAM 上で即時破棄。</li>
+          <li><strong>Tier 2（端末内ローカルAI完結）:</strong> 内蔵ローカルAIによる文脈読み検証＆短いかな専用キャッシュ（クラウド送信ゼロ）。</li>
+        </ol>
+      </li>
     </ul>
   </div>
   <div class="layout-image">
-    <img src="file:///L:/システム開発/小説AI読み上げ/docs/manual_images/02_ai_reanalyze_modal.png" alt="AI配役解析">
-    <div class="caption">▲ AI自動配役 &amp; ボイス設定画面</div>
+    <img src="../assets/img/novelreader/01_home_screen.png" alt="ホーム画面">
+    <div class="caption">▲ ホーム・作品検索画面</div>
+  </div>
+</div>
+
+<!-- 第4章 -->
+<h1><span class="chapter-num">04</span> 手持ち文書（PDF / Word / TXT / Markdown）ローカル取り込み</h1>
+<p>お手持ちの文書ファイルを「手持ち文書」タブからインポートし、100%端末内ローカルでテキスト抽出・章分割・複数声優AI朗読できます。</p>
+<div class="grid-2">
+  <div class="card">
+    <div class="card-title">📁 100% 端末ローカル抽出＆ノイズ除去</div>
+    <div class="card-desc">PDF・Word（.docx / .doc）・TXT・Markdownに対応。URL・ページ番号・記号ノイズを自動スキップし、16言語以上を自動判定して最適な音声で朗読します。私的文書は開発者サーバーへ送信されません。</div>
+  </div>
+  <div class="card">
+    <div class="card-title">📷 スキャンPDF向け 任意BYOKクラウドOCR</div>
+    <div class="card-desc">テキスト層を含まないスキャンPDFを読み込んだ場合、ユーザーの明示的な同意とご自身のGemini APIキー設定時のみクラウドOCRを実行できます（無断アップロードなし）。</div>
   </div>
 </div>
 
 <!-- 第5章 -->
 <div class="page-break"></div>
-<h1><span class="chapter-num">05</span> 朗読プレイヤー &amp; 黄金比セリフ追従UI</h1>
+<h1><span class="chapter-num">05</span> 2層ローカルAI・BYOK連携 ＆ VOICEVOX 9キャラ/28スタイル配役</h1>
 
 <div class="layout-with-image">
   <div class="layout-text">
-    <h2>5.1 黄金比プレイヤー（1/3 : 1/3 : 1/3）</h2>
-    <p>長時間疲れることなく快適に読書・操作できるよう、画面を3分割した機能的レイアウトを採用しています。</p>
+    <h2>5.1 選べるAI推論エンジン構成</h2>
     <ul>
-      <li><strong>① 操作ペイン (上部):</strong> 再生・一時停止、スキップ、速度調整スライダー（0.5x〜3.0x）、スリープタイマー。</li>
-      <li><strong>② 追従本文ペイン (中央):</strong> 朗読中のセリフがグローイングバーで発光ハイライトされ、音声の進捗に合わせて自動スクロール。</li>
-      <li><strong>③ 情報・広告ペイン (下部):</strong> 作品情報、話数切り替え、誤タップを防ぐエルゴノミックセーフゾーン。</li>
+      <li><strong>内蔵「0MBローカル文脈AI v2」（標準・完全オフライン）:</strong> 追加ダウンロード不要で起動直後から話者・性別・感情を高精度推定。</li>
+      <li><strong>任意ダウンロード型 Apache 2.0 オンデバイスLLM（Qwen3 / Qwen3.5 GGUF）:</strong> 重みファイルのみ片方向ダウンロードし、本文送信ゼロで端末内オフライン推論。</li>
+      <li><strong>任意BYOKクラウドAI ＆ ユーザー所有PCローカルAPIサーバー:</strong> Google Gemini・OpenAI・Anthropic の任意キー設定、またはご自宅LAN内の LM Studio / Ollama / llama-server に接続可能（取得ガイド・実推論テスト・トークン計測搭載）。</li>
     </ul>
 
-    <h2>5.2 スリープタイマー機能</h2>
-    <p>就寝前の読書に最適なタイマー機能です。設定時間が経過するかキリの良い場所で自動停止します。</p>
-    <ul>
-      <li><strong>時間指定:</strong> 15分 / 30分 / 45分 / 60分</li>
-      <li><strong>コンテンツ連動:</strong> 「現在の話が終わったら停止」「章の終わりで停止」</li>
-    </ul>
+    <h2>5.2 同梱 VOICEVOX 9キャラ / 28スタイル 動的感情朗読</h2>
+    <p>下部メニュー「配役・声」タブやセリフ長押しから、四国めたん・ずんだもん・春日部つむぎ・雨晴はう・玄野武宏・剣崎雌雄・青山龍星・もち子(cv 明日葉よもぎ)・小夜/SAYO の全9キャラ/28スタイルやOS標準TTSを自由に割り当て、話速・ピッチ・間合いを調整できます。</p>
   </div>
   <div class="layout-image">
-    <img src="file:///L:/システム開発/小説AI読み上げ/docs/manual_images/03_player_screen.png" alt="朗読プレイヤー">
-    <div class="caption">▲ 黄金比プレイヤー画面</div>
+    <img src="../assets/img/novelreader/02_ai_reanalyze_modal.png" alt="AI配役解析画面">
+    <div class="caption">▲ AI自動配役 ＆ 再調整画面</div>
   </div>
 </div>
 
 <!-- 第6章 -->
-<h1><span class="chapter-num">06</span> ミニプレイヤー &amp; 音声生成ドッキングウィジェット</h1>
-<h2>6.1 アプリ内常駐ミニプレイヤー</h2>
-<p>朗読を再生したまま「作品を探す」「目次」「本棚」「配役・声」などの他画面に切り替えても、画面下部にスマートな<strong>ミニプレイヤー（Mini Player Bar）</strong>が常駐します。</p>
-<ul>
-  <li>現在発話中の「キャラクター名」「作品名（話数）」「セリフ本文」がリアルタイムに表示。</li>
-  <li>ミニプレイヤー上のボタンでダイレクト操作、タップで瞬時にフル朗読画面へスムーズ復帰。</li>
-</ul>
+<h1><span class="chapter-num">06</span> 朗読プレイヤー・ミニプレイヤー・音声生成ドッキング</h1>
+<div class="layout-with-image">
+  <div class="layout-text">
+    <ul>
+      <li><strong>ライブAI調整ステータスカード:</strong> 現在の推論モデル、配役・感情・現代語超訳の適用状況、AI/TTS先読み待機理由をリアルタイム表示。</li>
+      <li><strong>現代語超訳 2並列ローリング先読み:</strong> 聴いている間に次の段落をスムーズに先読みし、待ち時間を最小化。</li>
+      <li><strong>常駐ミニプレイヤー ＆ 音声生成プログレスウィジェット:</strong> 検索・目次・本棚など他タブ閲覧中も画面下部に常駐し、生成進捗確認とダイレクト再生操作が可能です。</li>
+      <li><strong>睡眠タイマー:</strong> 15分 / 30分 / 45分 / 60分、または「現在の話・章が終わったら停止」を指定可能。</li>
+    </ul>
+  </div>
+  <div class="layout-image">
+    <img src="../assets/img/novelreader/03_player_screen.png" alt="朗読プレイヤー画面">
+    <div class="caption">▲ 朗読プレイヤー画面</div>
+  </div>
+</div>
 
-<h2>6.2 音声生成プログレスウィジェット（スマート吸着ドッキング）</h2>
-<p>バックグラウンドで音声合成キャッシュを事前生成している際、ミニプレイヤーの直上にミリ単位でぴったりと幅・余白が統一された<strong>音声生成プログレスウィジェット</strong>がドッキング表示されます。</p>
-<ul>
-  <li><strong>リアルタイム進捗表示:</strong> 「生成中 · 第1話 19/26 73%」といった生成状況をパーセントとエメラルドグラデーションゲージで可視化。</li>
-  <li><strong>アニメーション波形:</strong> 動作中は音波アイコンがパルス明滅し、生成処理中であることを直感的に伝達。</li>
-  <li><strong>ワンタップ非表示:</strong> 右端の閉じるボタン（×）を押せば、生成を裏で継続したまま表示を格納可能。</li>
-</ul>
-
-<!-- 第7章 -->
+<!-- 第7章 & 第8章 -->
 <div class="page-break"></div>
-<h1><span class="chapter-num">07</span> バックグラウンド再生 &amp; Bluetooth・車載連携</h1>
-<h2>7.1 画面OFF・他アプリ使用中の完全バックグラウンド再生</h2>
-<p>Androidのフォアグラウンドサービス（Foreground Service）とメディアセッション規格に完全準拠。スマートフォンをポケットに入れたまま画面をスリープさせたり、SNSや地図アプリを閲覧しながらでも途切れることなく高音質朗読が続きます。</p>
-
-<h2>7.2 Bluetoothイヤホン &amp; 車載ステアリングスイッチ対応</h2>
+<h1><span class="chapter-num">07</span> 画面OFFバックグラウンド再生 ＆ Bluetooth・カーモード連携</h1>
+<p>Androidフォアグラウンドサービス＆メディアセッション完全準拠により、画面OFF・他アプリ利用中でも連続朗読が継続します。車載・移動向けの大型ボタン<strong>「カーモード」</strong>では、3大古典スペシャルの4:1動く絵巻をフル画面背景に楽しめます。</p>
 <table>
   <thead>
     <tr>
@@ -531,204 +547,84 @@
     </tr>
   </thead>
   <tbody>
-    <tr>
-      <td><strong>専用「次へ」ボタン (Next)</strong></td>
-      <td><strong>次のエピソード（次話）へスキップ</strong>（設定で3文送り等にも変更可）</td>
-    </tr>
-    <tr>
-      <td><strong>専用「前へ」ボタン (Prev)</strong></td>
-      <td><strong>前のエピソード（前話）へ戻る</strong></td>
-    </tr>
-    <tr>
-      <td><strong>再生 / 一時停止ボタン</strong></td>
-      <td>朗読の再生開始 / 一時停止</td>
-    </tr>
-    <tr>
-      <td><strong>1ボタン式イヤホン (シングルタップ)</strong></td>
-      <td>再生 / 一時停止</td>
-    </tr>
-    <tr>
-      <td><strong>1ボタン式イヤホン (ダブルタップ)</strong></td>
-      <td>次の文（セグメント）へスキップ</td>
-    </tr>
-    <tr>
-      <td><strong>1ボタン式イヤホン (トリプルタップ)</strong></td>
-      <td>前の文（セグメント）へ巻き戻し</td>
-    </tr>
-    <tr>
-      <td><strong>カーナビ AVRCP メタデータ</strong></td>
-      <td>ナビ画面に「タイトル」「話数」「現在発話中の登場人物名」をリアルタイム送出</td>
-    </tr>
+    <tr><td><strong>次へ / 前へボタン (Next / Prev)</strong></td><td>次の章・話 / 前の章・話へスキップ（設定で文送り変更可）</td></tr>
+    <tr><td><strong>再生 / 一時停止 / イヤホン1回タップ</strong></td><td>朗読の再生開始 / 一時停止</td></tr>
+    <tr><td><strong>イヤホン2回 / 3回タップ</strong></td><td>次の文へスキップ / 前の文へ巻き戻し</td></tr>
+    <tr><td><strong>カーナビ AVRCP 表示</strong></td><td>作品タイトル・章番号・発話キャラクター名をリアルタイム送出</td></tr>
   </tbody>
 </table>
 
-<!-- 第8章 -->
-<h1><span class="chapter-num">08</span> 多言語リアルタイム翻訳 &amp; 世界言語ネイティブ朗読</h1>
-<h2>8.1 AIリアルタイム翻訳機能</h2>
-<p>日本語で書かれた青空文庫やWeb小説を、AI翻訳エンジンによりリアルタイムに多言語へ変換できます。</p>
+<h1><span class="chapter-num">08</span> 10言語UI・字幕クラシックモード ＆ 多言語ネイティブ朗読</h1>
 <ul>
-  <li><strong>対応言語:</strong> 英語 (EN), 簡体字中国語 (ZH-CN), 繁体字中国語 (ZH-TW), 韓国語 (KO), スペイン語 (ES), フランス語 (FR), ポルトガル語 (PT), ドイツ語 (DE), ロシア語 (RU) など。</li>
-  <li><strong>文脈適応翻訳:</strong> 単なる機械直訳ではなく、前後のストーリー文脈や登場人物の口調（敬語、タメ口、方言）を反映した自然な翻訳を生成。</li>
-  <li><strong>各国語ネイティブTTS:</strong> 翻訳された外国語テキストを、各言語のネイティブ音声合成エンジンで正しく流暢に朗読。語学学習・シャドーイング教材としても最適です。</li>
+  <li><strong>10言語UI＆古典スペシャル対応:</strong> 日本語・英語・中国語・韓国語・スペイン語・フランス語・ポルトガル語・ドイツ語・タイ語・アラビア語（RTL対応）。</li>
+  <li><strong>字幕付きクラシック学習モード:</strong> 日本語スタジオ音声／VOICEVOX朗読＋外国語字幕＋ふりがな＋ローマ字＋0.75倍速学習ペースで、日本古典の鑑賞と語学学習を強力に支援します。</li>
 </ul>
 
-<!-- 第9章 -->
-<div class="page-break"></div>
-<h1><span class="chapter-num">09</span> 4大カラーテーマ &amp; 読書タイポグラフィ・カーモード</h1>
-<h2>9.1 WCAG AAA準拠の4大プレミアムカラーテーマ</h2>
-
+<!-- 第9章 & 第10章 -->
+<h1><span class="chapter-num">09</span> 4大カラーテーマ・縦書き・環境音BGM・睡眠タイマー</h1>
 <div class="grid-2">
-  <div class="card">
-    <div class="card-title">📄 紙白 (Paper)</div>
-    <div class="card-desc">上質な文庫用紙を思わせる清潔な純白背景（#FFFFFF）× 濃紺テキスト。日中の明るい室内や屋外に最適。</div>
-  </div>
-  <div class="card">
-    <div class="card-title">📜 茶紙 (Sepia)</div>
-    <div class="card-desc">古書のような温もりあるクリームベージュ（#FAF5EC）× 濃茶テキスト。ブルーライトを低減し長時間の読書でも目が疲れません。</div>
-  </div>
-  <div class="card">
-    <div class="card-title">🌙 夜間 (Dark)</div>
-    <div class="card-desc">深みのあるディープスレート（#121926）× ソフトホワイトテキスト。暗所での読書時に眩しさを極限まで抑えます。</div>
-  </div>
-  <div class="card">
-    <div class="card-title">🖤 漆黒 (OLED)</div>
-    <div class="card-desc">有機ELディスプレイで完全な黒（#000000）を発色させ、ピクセルを消灯することでバッテリー消費を劇的に削減。</div>
-  </div>
+  <div class="card"><div class="card-title">📄 紙白 (Paper) / 📜 茶紙 (Sepia)</div><div class="card-desc">日中や長時間読書でも疲れにくい高コントラスト配色（WCAG AAA/AA準拠）。</div></div>
+  <div class="card"><div class="card-title">🌙 夜間 (Dark) / 🖤 漆黒 (OLED)</div><div class="card-desc">暗所での眩しさを抑え、OLED画面の消費電力を大幅に削減。</div></div>
 </div>
+<p>4書体・文字サイズ無段階調整・縦書き/横書き切替・環境音ミキサー（雨音・焚き火・森・カフェ等）を搭載しています。</p>
 
-<h2>9.2 読書タイポグラフィ &amp; カーモード</h2>
-<ul>
-  <li><strong>フォント選択:</strong> しっぽり明朝、Noto Serif、Noto Sans、BIZ UDPゴシック、解星デコルなど美しく読みやすいフォントを自由に切り替え。</li>
-  <li><strong>文字サイズ・行間・字間:</strong> スライダーで無段階に調整可能。</li>
-  <li><strong>縦書き / 横書き切り替え:</strong> 日本の伝統的な文庫本縦組みスタイルと横組みスタイルをワンタップ切り替え。</li>
-  <li><strong>大型ボタン搭載「カーモード」:</strong> 車載スマートフォンホルダーや片手操作時に最適な、すべてのボタンが超大型化された運転・移動専用モード。</li>
-</ul>
-
-<!-- 第10章 -->
-<h1><span class="chapter-num">10</span> オフライン保存 &amp; キャッシュ事前生成・本棚管理</h1>
-
+<h1><span class="chapter-num">10</span> オフライン保存・本棚管理 ＆ プレミアム／リワード解放</h1>
 <div class="layout-with-image">
   <div class="layout-text">
-    <h2>10.1 一括オフラインダウンロード</h2>
-    <p>Wi-Fi接続時に長編小説や青空文庫全集を端末ストレージ（高速IndexedDB）にダウンロードできます。</p>
-    <ul>
-      <li><strong>完全機内モード対応:</strong> 通信が遮断された飛行機内や地下鉄でも通信ゼロでAIマルチボイス朗読を再生可能。</li>
-      <li><strong>自動しおり（Resume Memory）:</strong> 最後に聴いたエピソード番号、文節、再生秒数をミリ秒単位で完全自動保存。</li>
-      <li><strong>本棚・読書統計:</strong> お気に入り整理や、累計読書時間・読了冊数の可視化に対応。</li>
-    </ul>
-  </div>
-  <div class="layout-image">
-    <img src="file:///L:/システム開発/小説AI読み上げ/docs/manual_images/05_downloads_screen.png" alt="ダウンロード画面">
-    <div class="caption">▲ ダウンロード・オフライン管理画面</div>
-  </div>
-</div>
-
-<!-- 第11章 & 付録 -->
-<div class="page-break"></div>
-<h1><span class="chapter-num">11</span> プレミアム解放 &amp; リワードシステム</h1>
-
-<div class="layout-with-image">
-  <div class="layout-text">
-    <h2>11.1 柔軟な利用プラン</h2>
-    <p>本アプリは基本機能をすべて無料でお楽しみいただけます。さらに長時間の連続朗読やより快適な体験を求めるユーザーのために、2つの快適解放ルートを用意しています。</p>
-
     <table>
       <thead>
         <tr>
           <th>機能・項目</th>
-          <th>無料プラン（通常）</th>
-          <th>プレミアム / リワード解放</th>
+          <th>無料プラン</th>
+          <th>リワード / 買い切りプレミアム</th>
         </tr>
       </thead>
       <tbody>
-        <tr>
-          <td><strong>作品読み上げ</strong></td>
-          <td>無制限（全作品・全話）</td>
-          <td>無制限（全作品・全話）</td>
-        </tr>
-        <tr>
-          <td><strong>AIマルチボイス配役</strong></td>
-          <td>フル利用可能</td>
-          <td>フル利用可能</td>
-        </tr>
-        <tr>
-          <td><strong>画面OFF BG再生</strong></td>
-          <td>フォアグラウンドのみ</td>
-          <td><strong>リワードで3時間解放 / プレミアムで永久無制限</strong></td>
-        </tr>
-        <tr>
-          <td><strong>広告表示</strong></td>
-          <td>広告あり</td>
-          <td><strong>完全非表示（No Ads）</strong></td>
-        </tr>
+        <tr><td><strong>3大古典スペシャル・青空文庫・PDF朗読</strong></td><td>全機能利用可能</td><td>全機能利用可能</td></tr>
+        <tr><td><strong>画面OFFバックグラウンド再生</strong></td><td>フォアグラウンド再生</td><td><strong>リワードで3時間解放 / プレミアムで永久無制限</strong></td></tr>
+        <tr><td><strong>広告・評価ダイアログ</strong></td><td>バナー・全画面・動画広告あり</td><td><strong>プレミアムで全画面・動画広告＆評価ダイアログ非表示（下部バナー除く）</strong></td></tr>
       </tbody>
     </table>
-
-    <div class="callout callout-emerald">
-      <div class="callout-title">🎁 動画リワード広告による手軽な解放</div>
-      短い動画広告を1回視聴するだけで、課金することなく<strong>「3時間のバックグラウンド連続再生ボーナス」</strong>が即座に付与されます。
-    </div>
   </div>
   <div class="layout-image">
-    <img src="file:///L:/システム開発/小説AI読み上げ/docs/manual_images/06_settings_screen.png" alt="設定画面">
-    <div class="caption">▲ アプリ設定・機能管理画面</div>
+    <img src="../assets/img/novelreader/05_downloads_screen.png" alt="ダウンロード・オフライン管理画面">
+    <div class="caption">▲ オフライン保存・本棚画面</div>
   </div>
 </div>
 
-<hr style="border: 0; border-top: 1px solid #cbd5e1; margin: 16px 0;">
-
-<h1><span class="chapter-num">APPENDIX</span> 付録: タッチジェスチャー一覧 &amp; よくある質問 (FAQ)</h1>
-
-<h2>A.1 直感タッチジェスチャー一覧表</h2>
+<!-- 付録 -->
+<div class="page-break"></div>
+<h1><span class="chapter-num">APPENDIX</span> 付録: タッチジェスチャー一覧 ＆ よくある質問 (FAQ)</h1>
 <table>
   <thead>
     <tr>
-      <th style="width: 35%;">ジェスチャー操作</th>
-      <th style="width: 65%;">実行される機能</th>
+      <th style="width: 38%;">ジェスチャー操作</th>
+      <th style="width: 62%;">実行される機能</th>
     </tr>
   </thead>
   <tbody>
-    <tr>
-      <td><strong>画面右側 ダブルタップ</strong></td>
-      <td><strong>+3文スキップ（先送り）</strong></td>
-    </tr>
-    <tr>
-      <td><strong>画面左側 ダブルタップ</strong></td>
-      <td><strong>-3文スキップ（巻き戻し）</strong></td>
-    </tr>
-    <tr>
-      <td><strong>2本指タップ</strong></td>
-      <td><strong>朗読の再生 / 一時停止 切り替え</strong></td>
-    </tr>
-    <tr>
-      <td><strong>水平スワイプ（右から左 / 左から右）</strong></td>
-      <td><strong>次話 / 前話へエピソードジャンプ</strong></td>
-    </tr>
-    <tr>
-      <td><strong>2本指ピンチイン / ピンチアウト</strong></td>
-      <td><strong>本文文字サイズの無段階拡大・縮小 (12px〜32px)</strong></td>
-    </tr>
-    <tr>
-      <td><strong>セリフ行の長押し</strong></td>
-      <td><strong>該当キャラクターの配役編集画面を即座に開く</strong></td>
-    </tr>
+    <tr><td><strong>画面右側 / 左側 ダブルタップ</strong></td><td>+3文スキップ（先送り） / -3文スキップ（巻き戻し）</td></tr>
+    <tr><td><strong>2本指タップ</strong></td><td>朗読の再生 / 一時停止 切り替え</td></tr>
+    <tr><td><strong>水平スワイプ（右→左 / 左→右）</strong></td><td>次の章・話 / 前の章・話へジャンプ</td></tr>
+    <tr><td><strong>2本指ピンチイン / ピンチアウト</strong></td><td>本文文字サイズの無段階拡大・縮小</td></tr>
+    <tr><td><strong>セリフ行の長押し</strong></td><td>該当キャラクターの配役編集画面を開く</td></tr>
   </tbody>
 </table>
 
-<h2>A.2 よくある質問 (FAQ)</h2>
 <div class="grid-2">
   <div class="card">
-    <div class="card-title">Q. 画面OFFで音声が止まる場合は？</div>
-    <div class="card-desc">A. 「リワード広告の視聴（3時間ボーナス付与）」または「プレミアム解放」が必要です。また端末の省電力設定で「バッテリー最適化を解除」すると安定します。</div>
+    <div class="card-title">Q. 古典スペシャルの公式音声に戻したい</div>
+    <div class="card-desc">A. AI再調整や配役変更を行った後でも、スペシャル画面・プレイヤー上の「標準に戻す」ボタンを1タップするだけで、事前収録スタジオAI音声と公式演出へ即座に復元できます。</div>
   </div>
   <div class="card">
-    <div class="card-title">Q. キャラクターの声を変えたい</div>
-    <div class="card-desc">A. 下部メニューの「配役・声」タブまたはセリフ行の長押しから、声優ボイス、感情スタイル、ピッチ、話速、エコーをいつでも自由に変更できます。</div>
+    <div class="card-title">Q. 画面OFFで音声が止まる場合は？</div>
+    <div class="card-desc">A. 「リワード広告の視聴（3時間ボーナス付与）」または「買い切りプレミアム」で画面OFF連続再生が有効になります。端末のバッテリー最適化除外もあわせてご確認ください。</div>
   </div>
 </div>
 
-<div style="margin-top: 24px; padding-top: 10px; border-top: 1px solid #cbd5e1; text-align: center; font-size: 8pt; color: #94a3b8;">
-  小説AI朗読 公式取扱説明書 · Version 1.6.5 · © 2026 小説AI朗読開発チーム All Rights Reserved.
+<div style="margin-top: 24px; padding-top: 10px; border-top: 1px solid #cbd5e1; text-align: center; font-size: 8pt; color: #64748b;">
+  源氏物語＆青空文庫AI朗読 公式取扱説明書 · Version 1.9.17 · © 2026 Studio LampKeep (蒼灯機関) ·
+  <a href="index.html" style="color:#2563eb;">特設サイトへ戻る</a> ｜ <a href="terms.html" style="color:#2563eb;">利用規約</a> ｜ <a href="privacy.html" style="color:#2563eb;">プライバシーポリシー</a>
 </div>
 
 </body>

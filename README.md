@@ -18,12 +18,12 @@ Studio LampKeep（蒼灯機関）の公式ポータルサイトです。GitHub P
    - **公式PV (YouTube)**: [https://www.youtube.com/watch?v=hOTzv1ojSjA](https://www.youtube.com/watch?v=hOTzv1ojSjA)
    - **ポリシー**: [lampdrop-privacy.html](lampdrop-privacy.html)
 
-2. **青空文庫＆文書AI朗読 (Aozora & Document AI Reader)** — `v1.8.0` (Google Play 公開中)
-   - **ジャンル**: AI複数声優オート配役 × オーディオブック＆文書朗読プレイヤー (Android / Windows PWA)
-   - **特徴**: AI登場人物判別＆VOICEVOX 9キャラ完全内包、青空文庫18,000作品検索（136名作初期収録）、古典の現代語超訳＆7ヶ国語AI翻訳朗読、PDF・Word・TXT・Markdown流し込み＆AI OCR、画面OFF連続再生＆カーモード、4大テーマ・縦書き・環境音BGMミキサー。
+2. **源氏物語＆青空文庫AI朗読｜現代超訳・PDFも聴ける (Genji & AI Novel PDF Reader)** — `v1.9.17` (Google Play 公開中)
+   - **ジャンル**: 3大古典スペシャル完全オフライン収録 × AI複数声優オート配役 × オーディオブック＆PDF朗読プレイヤー (Android / Windows PWA)
+   - **特徴**: 3大古典スペシャル（『平家物語』全12章・16配役・240音声・8絵巻／『竹取物語』全10段・12配役・200音声・6絵巻／『源氏物語』全54帖・18配役・648音声・8絵巻、Irodori-TTS v4.1-Small MIT事前収録AI音声・10言語）、青空文庫3段階誤朗読抑止AI、2層ローカルAI（0MB内蔵AI v2＋任意Apache 2.0 Qwen3/3.5 GGUF）、VOICEVOX 9キャラ/28スタイル、16+言語PDF・Word・TXT端末ローカル朗読、画面OFF連続再生＆絵巻連動カーモード。
    - **Google Play**: [https://play.google.com/store/apps/details?id=com.lampkeep.novel.aireader](https://play.google.com/store/apps/details?id=com.lampkeep.novel.aireader)
    - **個別特設ページ**: [https://studiolampkeep.github.io/LampKeeper2026.github.io/novel-ai-reader/](https://studiolampkeep.github.io/LampKeeper2026.github.io/novel-ai-reader/)
-   - **公式PV / 使い方解説 (YouTube)**: [公式PV](https://www.youtube.com/watch?v=zmSuljL07sI) / [使い方解説ガイド](https://www.youtube.com/watch?v=WAGbbI9jg_A)
+   - **公式動画 (YouTube)**: [平家ショート](https://www.youtube.com/shorts/FofmspwfbOU) / [竹取ショート](https://www.youtube.com/shorts/53_4UoPLXSg) / [源氏ショート](https://www.youtube.com/shorts/bz6TLxuQYRQ) / [公式PV](https://www.youtube.com/watch?v=zmSuljL07sI) / [使い方解説ガイド](https://www.youtube.com/watch?v=WAGbbI9jg_A)
    - **ポリシー**: [privacy.html](privacy.html)
 
 ---

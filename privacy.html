@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>プライバシーポリシー | 青空文庫＆文書AI朗読</title>
-  <meta name="description" content="青空文庫＆文書AI朗読（Aozora & Document AI Reader）のプライバシーポリシー。Google Play データセーフティ申告と整合。" />
+  <title>プライバシーポリシー | 源氏物語＆青空文庫AI朗読 ― 複数声優オート配役プレイヤー</title>
+  <meta name="description" content="源氏物語＆青空文庫AI朗読（Genji & AI Novel PDF Reader）のプライバシーポリシー。Google Play データセーフティ申告および Studio LampKeep 公式ポータルと完全整合。" />
   <style>
     :root {
       --bg: #0b1220;
@@ -99,17 +99,23 @@
   <main class="wrap">
     <div>
       <span class="badge">Google Play / 個人情報保護 対応</span>
-      <p class="meta">最終改定日: 2026年10月8日　｜　適用対象: Android アプリ「青空文庫＆文書AI朗読」（Aozora & Document AI Reader）</p>
-      <h1>プライバシーポリシー</h1>
+      <p class="meta">最終改定日: 2026年12月3日　｜　適用対象: Android アプリ「源氏物語＆青空文庫AI朗読｜現代超訳・PDFも聴ける (Genji &amp; AI Novel PDF Reader)」</p>
+      <h1>プライバシーポリシー <span style="font-size:0.65em;font-weight:600;color:var(--muted);">/ Privacy Policy</span></h1>
       <p>
-        本プライバシーポリシー（以下「本ポリシー」）は、個人開発アプリ「青空文庫＆文書AI朗読」（パッケージ名: <code>com.lampkeep.novel.aireader</code>、以下「本アプリ」）における情報の取扱いを定めたものです。
-        本アプリは<strong>開発者運営の公開ユーザーアカウントサーバを持ちません</strong>。利用者データの多くは端末内に留まります。
+        本プライバシーポリシー（以下「本ポリシー」）は、Studio LampKeep が提供する個人開発アプリ「源氏物語＆青空文庫AI朗読｜現代超訳・PDFも聴ける (Genji &amp; AI Novel PDF Reader)」（パッケージ名: <code>com.lampkeep.novel.aireader</code>、以下「本アプリ」）における情報の取扱いを定めたものです。
+        本アプリは<strong>開発者運営の公開ユーザーアカウントサーバを持ちません</strong>。3大古典スペシャル（『源氏物語』『竹取物語』『平家物語』）のオフライン鑑賞・音声再生、PDF・文書解析、多言語判定、および2層ローカルAI処理を含め、利用者データの大部分は端末内でローカル処理されます。
+      </p>
+      <p class="meta" style="color:#93c5fd;">
+        公式公開Web版 URL: <a href="https://studiolampkeep.github.io/LampKeeper2026.github.io/privacy.html">https://studiolampkeep.github.io/LampKeeper2026.github.io/privacy.html</a>
+        　｜　<a href="#en-summary">English Summary</a>
       </p>
     </div>
 
     <h2>1. 事業者（開発者）情報</h2>
     <div class="box">
-      <p><strong>開発形態:</strong> 個人開発</p>
+      <p><strong>開発チーム:</strong> Studio LampKeep（個人開発）</p>
+      <p><strong>公式ポータルサイト:</strong> <a href="https://studiolampkeep.github.io/LampKeeper2026.github.io/">https://studiolampkeep.github.io/LampKeeper2026.github.io/</a></p>
+      <p><strong>特設紹介サイト:</strong> <a href="https://studiolampkeep.github.io/LampKeeper2026.github.io/novel-ai-reader/">https://studiolampkeep.github.io/LampKeeper2026.github.io/novel-ai-reader/</a></p>
       <p><strong>連絡先（プライバシー・権利侵害・UGC通報）:</strong><br />
         <a href="mailto:hosokawamamoru.mh@gmail.com">hosokawamamoru.mh@gmail.com</a>
       </p>
@@ -130,22 +136,40 @@
       </thead>
       <tbody>
         <tr>
-          <td>端末内データ</td>
-          <td>設定、既読位置、保存作品本文、音声キャッシュ、ブロックリスト、同意フラグ</td>
-          <td>端末のみ</td>
+          <td>端末内データ・私的文書 (PDF等)・3大古典スペシャル</td>
+          <td>設定、既読位置、保存作品本文、3大古典スペシャル（源氏・竹取・平家）同梱オフライン音声・絵巻、インポートした私的PDF/DOCX/TXT抽出結果、音声キャッシュ、任意ダウンロードしたローカルLLMモデル（GGUF）、ブロックリスト、同意フラグ</td>
+          <td>端末のみ（自動外部送信なし）</td>
           <td>機能利用に伴い保存</td>
         </tr>
         <tr>
           <td>青空文庫通信</td>
-          <td>利用者が検索・選択した作品の取得リクエスト</td>
+          <td>利用者が検索・選択した同梱外作品の取得リクエスト（日替わり名作選出および同梱多言語ガイドはオフライン端末内処理）</td>
           <td>青空文庫サーバー / 公式アーカイブ</td>
-          <td>作品取得時</td>
+          <td>同梱外作品取得時のみ</td>
         </tr>
         <tr>
-          <td>外部 LLM（任意）</td>
-          <td>配役解析用テキスト断片、利用者が入力した API キー</td>
-          <td>利用者が選んだ LLM 提供者（例: Google Gemini）</td>
-          <td>任意設定時のみ</td>
+          <td>青空文庫の難読語読み補完（任意・青空文庫PD作品のみ）</td>
+          <td>公開青空文庫の作品名・著者名および独立した難読候補語句（本文段落・私的文書・ユーザー情報は一切送信せず、取得スニペットは端末内ローカルAI処理後に即時破棄し短いかなペアのみローカル保存）</td>
+          <td>Wikimedia Foundation 公開 API（日本語版 Wikipedia <code>ja.wikipedia.org</code>・日本語版 Wiktionary <code>ja.wiktionary.org</code> ※HTTPS GET のみ）</td>
+          <td>任意（設定で ON/OFF 切替・キャッシュ消去可能。私的文書には一切不使用）</td>
+        </tr>
+        <tr>
+          <td>任意ローカルLLMモデル取得（GGUF）</td>
+          <td>利用者が明示的に選択したオープンウェイトAIモデル重み（GGUF）の片方向ダウンロード（小説本文・私的文書・読書データの送信は一切なし）</td>
+          <td>Hugging Face（huggingface.co / CDN）※HTTPS GET取得のみ</td>
+          <td>任意（利用者明示操作・Wi-Fi/容量確認時のみ）</td>
+        </tr>
+        <tr>
+          <td>外部 AI / クラウドOCR・翻訳（任意・明示同意制）</td>
+          <td>配役解析・翻訳用テキスト断片、または明示同意後のスキャンPDF画像データ、利用者が入力した API キー</td>
+          <td>利用者が選んだ AI 提供者（例: Google Gemini / OpenAI / Anthropic）またはユーザー所有PCローカルAPI</td>
+          <td>任意設定＆明示操作時のみ</td>
+        </tr>
+        <tr>
+          <td>OS 標準多言語 TTS</td>
+          <td>日本語以外の言語（英語・中国語・韓国語等）および標準TTS選択時の読み上げ対象テキスト</td>
+          <td>端末の OS 標準 TTS エンジン（Android TextToSpeech / ブラウザ Web Speech API）</td>
+          <td>多言語/標準TTS再生時</td>
         </tr>
         <tr>
           <td>広告（AdMob）</td>
@@ -164,30 +188,67 @@
 
     <h2>3. 詳細</h2>
 
-    <h3>3.1 端末内に保存される情報</h3>
-    <p>本アプリは次の情報を<strong>利用者の端末内</strong>（WebView の localStorage / IndexedDB、および Android アプリのプライベート領域等）に保存します。</p>
+    <h3>3.1 端末内に保存される情報および私的文書（PDF等）のローカル処理</h3>
+    <p>本アプリは次の情報を<strong>利用者の端末内</strong>（WebView の localStorage / IndexedDB、および Android アプリのプライベート領域等）に保存・処理します。</p>
     <ul>
-      <li>音声エンジン設定（ハイブリッド／VOICEVOX／標準 TTS）、話速、テーマ、配役プロファイル</li>
-      <li>ダウンロードした小説メタデータ・本文、合成済み音声キャッシュ（端末内保護のための暗号化を含む場合があります）</li>
+      <li>音声エンジン設定（ハイブリッド／VOICEVOX／標準 TTS）、多言語読み上げ設定、記号スキップ設定、話速、テーマ、配役プロファイル</li>
+      <li>利用者がインポートした私的文書（PDF / DOCX / DOC / TXT / Markdown）のテキスト抽出・記号ノイズ除去・言語自動判定・章分割結果（<strong>100%端末内ローカル処理</strong>。私的文書 <code>local_doc</code> / <code>doc_*</code> は共有機能・外部翻訳API・開発者サーバへ自動送信されません）</li>
+      <li>ダウンロードした青空文庫メタデータ・本文、合成済み音声キャッシュ（端末内保護のための暗号化を含む場合があります）、および任意ダウンロードしたオープンウェイトローカルLLMモデルファイル（Android クラウド自動バックアップ対象外のアプリ専用領域 <code>noBackupFilesDir/llm_models/</code> 等に保存）</li>
       <li>バックグラウンド再生解放の有効期限、広告表示間隔に関するカウンタ</li>
       <li>利用規約・著作権ポリシーへの同意フラグ</li>
       <li>利用者がブロックした作品・作者の一覧（端末ローカル。他端末へ自動同期しません）</li>
     </ul>
     <p>これらはアプリ機能の提供・高速化・オフライン利用のために用い、開発者のサーバへ<strong>自動アップロードされません</strong>。</p>
 
-    <h3>3.2 青空文庫へのアクセス</h3>
+    <h3>3.2 青空文庫へのアクセス（日替わり名作・グローバル古典ガイド含む）</h3>
     <p>
-      利用者が青空文庫作品の検索・作品表示・保存を行うと、本アプリは青空文庫の公式アーカイブ・GitHubミラー等へ通信します。
+      日替わり青空文庫の選出およびグローバル向け多言語解説・文化用語集は<strong>端末内の同梱データを用いてオフライン完結で動作</strong>し、バックグラウンドでの自動巡回・スクレイピング通信は行いません。
+      利用者が同梱外の青空文庫作品を検索・表示・保存する場合に限り、レート制限を遵守して青空文庫の公式アーカイブ・GitHubミラー等へ通信します。
       サイト側で記録されるアクセスログ等は、青空文庫の利用指針に従います。
       外部Web小説投稿サイトへの直接クローリング機能は提供しておらず、本アプリは<strong>成人向け（R18）ドメイン／パスへのアクセスを遮断</strong>する設計です。
     </p>
 
-    <h3>3.3 外部 AI（Gemini 等）— 任意</h3>
+    <h3>3.2.1 青空文庫の誤朗読抑止・オンライン読み補完（Wikipedia / Wiktionary API・任意）</h3>
     <p>
-      利用者が設定画面で API キーを入力し、クラウド LLM を有効にした場合に限り、登場人物判定・配役解析のために本文の一部が当該 API へ送信されます。
+      青空文庫パブリックドメイン作品の難読漢字・人名による誤朗読を抑止するため、まず取得済み作品内の明示ルビを<strong>端末内オフラインで自動継承（通信ゼロ）</strong>します。さらに設定の「青空文庫の誤朗読抑止（ネット読み取得＋内蔵ローカルLLM検証）」が有効な場合に限り、未解決の難読候補語句について Wikimedia Foundation 公開 MediaWiki API（日本語版 Wikipedia <code>https://ja.wikipedia.org/w/api.php</code> および日本語版 Wiktionary <code>https://ja.wiktionary.org/w/api.php</code>）へレート制限・1作品あたり上限付きの暗号化 HTTPS GET 通信を行う場合があります（商用辞書サイトの HTML スクレイピングは一切行いません）。
+    </p>
+    <ul>
+      <li><strong>青空文庫パブリックドメイン作品限定（私的文書は完全除外）:</strong> ユーザーが取り込んだ私的文書（PDF / DOCX / TXT・<code>local_doc</code>・<code>doc_*</code>・クリップボード等）および著作権存続作品では本機能は完全に無効化され、外部通信は一切発生しません。</li>
+      <li><strong>送信データの最小化:</strong> 送信するのは公開青空文庫の作品名・著者名および独立した短い難読候補語句のみであり、小説の文章・段落・ユーザー設定・端末識別子等は一切送信しません。</li>
+      <li><strong>端末内ローカルAI完結＆記事本文の即時破棄:</strong> 一時取得した導入スニペットは端末内完結の2層ローカルAI（3.2.5）のみで文脈上の読み仮名抽出に使用し（外部クラウドAIへの送信ゼロ）、処理直後にメモリ上から破棄します。Wikipedia / Wiktionary の記事本文を表示・保存・再配布することはなく、端末内キャッシュには短い「表記→かな」ペアのみを保持します（画面表示の原作漢字は改変しません）。</li>
+      <li><strong>利用者制御:</strong> 設定画面および読み仮名辞書モーダルからいつでも ON/OFF の切替および学習済み読みキャッシュのワンタップ消去が可能です。Wikimedia 側の通信ログ等の取扱いは <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy" target="_blank" rel="noopener noreferrer">Wikimedia Privacy Policy</a> をご確認ください。</li>
+    </ul>
+
+    <h3>3.2.5 オンデバイスローカルAI（0MB内蔵文脈エンジンおよび任意ダウンロード型ローカルLLM）</h3>
+    <p>本アプリのローカルAIは、用途と端末環境に応じて選べる<strong>2層構成</strong>で提供されます。</p>
+    <ul>
+      <li><strong>(a) 標準内蔵・高速文脈エンジン（追加 0 MB / 即時稼働）:</strong> 100%自社実装のオンデバイス文脈解析エンジンです。追加ダウンロード不要・通信ゼロで、登場人物判定や感情解析を端末内完結で実行します。</li>
+      <li><strong>(b) 任意ダウンロード型オープンウェイトローカルLLM（GGUF 形式）:</strong> 利用者が設定画面から明示的にモデルを選択・ダウンロードした場合に限り、売上上限や追加条件のない無条件商用利用可の OSI <strong>Apache License 2.0</strong> オープンウェイトモデル全6件（<code>Qwen3</code> / <code>Qwen3.5</code> シリーズ。条件付き商用・非商用モデルはカタログから完全除外・遮断）を、Hugging Face（<code>huggingface.co</code> / CDN）から暗号化 HTTPS GET 通信により端末専用プライベート領域へ直接取得します。</li>
+    </ul>
+    <p>
+      <strong>片方向モデル取得・本文送信ゼロの原則:</strong> モデルダウンロード通信はモデル重みファイルを取得する<strong>片方向通信のみ</strong>であり、利用者の小説本文、私的 PDF/DOCX/TXT 文書、読書履歴、配役データ、またはアカウント情報が Hugging Face や第三者へ送信されることは一切ありません。
+      ダウンロードおよび SHA-256 整合性検証完了後のローカル LLM 推論は<strong>100% 端末内オフライン</strong>で動作します。
+    </p>
+
+    <h3>3.3 外部 AI（BYOK クラウド LLM・クラウド OCR・翻訳・ユーザー所有PCローカルAPI）— 完全オプトイン</h3>
+    <p>
+      利用者が設定画面で自身の API キーを入力し、さらにクラウド AI 機能を有効化・明示的に操作した場合（BYOK: Bring Your Own Key）に限り、以下のデータが利用者の選択した外部 API 提供者（例: Google Gemini、OpenAI、Anthropic 等）へ直接送信されます。
+    </p>
+    <ul>
+      <li><strong>配役解析・翻訳（任意）:</strong> 登場人物判定・配役解析またはAI翻訳のため、利用者が明示的に実行した本文の一部を当該 API へ送信します。</li>
+      <li><strong>スキャン画像 PDF のクラウド OCR（明示同意時のみ）:</strong> テキスト層を含まないスキャン画像 PDF を読み込んだ場合でも、利用者の同意なしに自動アップロードすることは一切ありません。利用者が確認画面で明示的にクラウド OCR 実行を選択した場合に限り、設定済みの Gemini API キーを用いて Google Gemini API へ送信されます。</li>
+      <li><strong>Google Gemini API 無料枠（Free Tier）に関するご注意:</strong> Google Gemini API の追加利用規約（<a href="https://ai.google.dev/gemini-api/terms" rel="noopener noreferrer" target="_blank">Gemini API Terms of Service</a>）では、無料枠（Unpaid Services）で送信されたプロンプト・テキスト断片・画像データを Google が製品および機械学習技術の改善に利用する場合があると規定されています。機密性の高い私的文書や未公開原稿を扱う場合は、端末内完結のローカルAI（3.2.5）または有料枠（Paid Tier）のご利用を推奨します。</li>
+    </ul>
+    <p>
       API キーは端末内に保存され、開発者が収集・保管することはありません。
-      ローカル／ルールベース解析のみを用いる場合、この送信は行われません。
-      LLM 提供者側の取扱いは各社ポリシー（例: <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>）をご確認ください。
+      オンデバイス／ローカル処理のみを用いる場合、外部 AI サービスへの本文送信は一切行われません。
+    </p>
+
+    <h3>3.3.1 音声合成（3大古典スペシャル同梱AI音声・オンデバイス VOICEVOX・OS 標準多言語 TTS）</h3>
+    <p>
+      『源氏物語』全54帖・『竹取物語』全10段・『平家物語』全12章の特別収録音声（MITライセンス「Irodori-TTS v4.1-Small」による事前生成AI合成音声、実在人物の声の複製なし）および日本語キャラクター朗読用オンデバイスエンジン（VOICEVOX CORE）はすべてアプリに同梱されており、音声再生・生成のための外部通信は発生しません。
+      英語・中国語・韓国語・欧州言語等の多言語朗読（多言語 PDF 読み上げ、多言語ガイド音声、翻訳朗読）および標準 TTS 選択時は、Android OS 標準の <code>TextToSpeech</code> エンジンまたはブラウザの Web Speech API を呼び出します。
+      OS 標準 TTS が端末内音声パックで処理するかネットワーク音声を利用するかは、利用者の端末設定および OS／TTS エンジン提供者のプライバシーポリシーに従います。
     </p>
 
     <h3>3.4 広告（Google AdMob）</h3>
@@ -213,8 +274,8 @@
 
     <h3>3.6 共有・エクスポート</h3>
     <p>
-      共有機能を用いる場合、作品タイトルおよび公開ページ URL 等のメタデータを共有シートへ渡すことがあります。
-      本文全文や生成音声ファイルを、アプリの標準機能としてインターネット上へ自動公開・再配布することはありません。
+      共有機能を用いる場合、青空文庫パブリックドメイン作品のタイトル・著者名・短い紹介文および公開ページ URL 等のメタデータのみ（最大文字数制限あり）を共有シートへ渡すことがあります。
+      利用者が取り込んだ私的文書（PDF / TXT 等）の情報や、作品の本文全文・翻訳全文・生成音声ファイルを、アプリの標準機能としてインターネット上へ自動公開・再配布することはありません。
     </p>
 
     <h2>4. 開発者が収集しないもの</h2>
@@ -227,8 +288,8 @@
 
     <h2>5. 第三者提供</h2>
     <p>
-      開発者は、法令に基づく場合または利用者の明確な指示（通報メールの送信、任意の外部 LLM 利用、広告 SDK による Google への送信）を除き、個人データを第三者に提供しません。
-      AdMob / LLM / 小説サイトへの送信は、各サービスの運営者の管理下で処理されます。
+      開発者は、法令に基づく場合または利用者の明確な指示（通報メールの送信、任意の外部 AI / クラウド OCR 利用、広告 SDK による Google への送信）を除き、個人データを第三者に提供しません。
+      AdMob / 外部 AI / OS 標準 TTS / 青空文庫アーカイブへの送信、青空文庫パブリックドメイン作品限定の読み補完通信（Wikimedia Foundation 公開 API への HTTPS GET・私的文書および本文段落の送信なし）、ならびに利用者が任意選択したモデル重みダウンロード（Hugging Face への片方向 HTTPS GET・本文送信なし）の通信メタデータは、各サービスまたは OS 提供者の管理下で処理されます。
     </p>
 
     <h2>6. 子どものプライバシー</h2>
@@ -245,7 +306,9 @@
 
     <h2>8. データの確認・削除</h2>
     <ul>
-      <li>端末内データ: アプリの設定内「ストレージ管理」等からキャッシュ・保存作品・ブロック履歴を消去できます。アプリのアンインストールでも端末内データは削除されます。</li>
+      <li>端末内データ: アプリの設定内「ストレージ管理」等からキャッシュ・保存作品・学習済み読みキャッシュ・ブロック履歴を消去できます。アプリのアンインストールでも端末内データは削除されます。</li>
+      <li>青空文庫の学習済み読みキャッシュ: 設定画面および読み仮名辞書モーダルの「学習済み読みキャッシュを消去」ボタンからワンタップで削除でき、機能自体の ON/OFF もいつでも切り替えられます。</li>
+      <li>任意ダウンロードしたローカルLLMモデル（GGUF）: 設定画面のローカルLLM管理からいつでも削除でき、アプリアンインストール時にも自動消去されます。</li>
       <li>通報メール: 窓口へ削除・訂正を希望する場合は、該当メールの特定に必要な情報を添えてご連絡ください。</li>
       <li>広告 ID: 端末設定からリセット／オプトアウトできます。</li>
       <li>外部 LLM API キー: 設定画面から削除できます。</li>
@@ -254,30 +317,46 @@
     <h2>9. Google Play データセーフティ申告との関係</h2>
     <p>Play Console の Data Safety フォームは、本ポリシーと次の方針で整合させます。</p>
     <ul>
-      <li>収集する可能性があるデータ: 端末・その他 ID（広告 ID）、アプリ操作（広告関連）、（任意）その他（通報メール内容）</li>
-      <li>データ共有: Google（広告）／利用者が選択した LLM 提供者／利用者が送信した通報メールの宛先（開発者）</li>
-      <li>暗号化通信: はい（転送中）</li>
+      <li>収集する可能性があるデータ: 端末・その他 ID（広告 ID）、アプリ操作（広告関連）、（任意）その他（利用者が明示送信した通報メール内容）</li>
+      <li>収集しないデータ: 利用者の私的 PDF・文書本文、既読位置、ブックマーク、オンデバイス音声キャッシュ、オンデバイスローカルLLM推論データ、学習済み読みキャッシュ（すべて端末内完結。任意のGGUFモデル取得時および青空文庫PD限定の読み補完通信時も私的文書・本文段落の送信なし）</li>
+      <li>データ共有: Google（広告）／利用者が自身で設定・明示同意した外部 AI（BYOK LLM・クラウド OCR）提供者／利用者が送信した通報メールの宛先（開発者）</li>
+      <li>暗号化通信: はい（転送中 HTTPS）</li>
       <li>アカウント作成: なし</li>
       <li>子ども向け: いいえ</li>
     </ul>
 
-    <h2>10. 本ポリシーの変更</h2>
+    <h2 id="en-summary">10. English Summary (Privacy Policy Overview)</h2>
+    <div class="box">
+      <p><strong>App:</strong> Genji &amp; AI Novel PDF Reader (<code>com.lampkeep.novel.aireader</code>) by Studio LampKeep — Last updated: December 3, 2026.</p>
+      <ul>
+        <li><strong>No Developer Accounts or Cloud Storage:</strong> We do not operate user account servers. Reading progress, bookmarks, settings, and offline caches stay locally on your device.</li>
+        <li><strong>Three Offline Classical Specials &amp; On-Device Audio:</strong> Pre-recorded synthetic AI audio for <em>The Tale of Genji</em> (54 ch.), <em>The Tale of the Bamboo Cutter</em> (10 ch.), and <em>The Tale of the Heike</em> (12 ch.) (MIT-licensed Irodori-TTS v4.1-Small, no human voice cloning) and bundled VOICEVOX CORE run 100% offline on-device with zero network transmission.</li>
+        <li><strong>100% Local-First PDF &amp; Document Processing:</strong> Text extraction, symbol/noise filtering, language detection, and chapter splitting for your private PDF/DOCX/TXT files run locally on-device. Private documents (<code>local_doc</code> / <code>doc_*</code>) are never silently uploaded or included in share sheets.</li>
+        <li><strong>Two-Tier On-Device Local AI:</strong> (a) The built-in 0 MB context engine (<code>builtin-context-v2</code>, First-Party) runs 100% on-device with zero network traffic. (b) Optional open-weight local LLM models (6 Apache License 2.0 <code>Qwen3</code> / <code>Qwen3.5</code> GGUF models) are downloaded strictly one-way over HTTPS from Hugging Face into device private storage only when you initiate the download; zero novel text or private documents are transmitted, and all inference runs offline.</li>
+        <li><strong>Opt-In BYOK Cloud AI &amp; OCR Only:</strong> Cloud LLM analysis/translation or scanned-PDF OCR (e.g., Google Gemini API) only transmits data when you supply your own API key and explicitly confirm the action. Under Google's Gemini API Free Tier terms, submitted content may be used by Google to improve its products; use on-device Local AI or a Paid Tier for confidential documents.</li>
+        <li><strong>Optional Aozora Bunko Reading Lookup (Public-Domain Works Only):</strong> Prioritizes offline intra-work ruby propagation and—only when enabled—queries isolated kanji candidate terms via rate-limited HTTPS GET to Japanese Wikipedia/Wiktionary MediaWiki APIs (strictly disabled for private documents <code>local_doc</code> / <code>doc_*</code> / PDF / clipboard and in-copyright works). Snippets are disambiguated locally via on-device AI and discarded immediately in RAM.</li>
+        <li><strong>Ads &amp; Reports:</strong> Google AdMob may process Advertising ID and device/ad-event data per Google's Privacy Policy. UGC/copyright reports are user-initiated emails sent via your mail app to <a href="mailto:hosokawamamoru.mh@gmail.com">hosokawamamoru.mh@gmail.com</a> (24–48h response target).</li>
+      </ul>
+    </div>
+
+    <h2>11. 本ポリシーの変更</h2>
     <p>
       本ポリシーは法令・サービス内容の変更に応じて改定することがあります。重要な変更がある場合は、アプリ内表示または本ページの改定日更新により周知します。
       改定後に本アプリを継続利用した場合、改定後の内容に同意したものとみなすことがあります。
     </p>
 
-    <h2>11. お問い合わせ</h2>
+    <h2>12. お問い合わせ</h2>
     <div class="box">
       <p><strong>メール:</strong> <a href="mailto:hosokawamamoru.mh@gmail.com">hosokawamamoru.mh@gmail.com</a></p>
       <p style="margin-bottom:0;">アプリ内: 作品カード／目次／朗読画面の「通報」、設定内のブロック一覧・ストレージ管理</p>
     </div>
 
     <div class="footer">
-      <span>&copy; 2026 青空文庫＆文書AI朗読（個人開発）</span>
+      <span>&copy; 2026 Studio LampKeep（源氏物語＆青空文庫AI朗読）</span>
       <span>
-        <a href="terms.html">利用規約</a> ・
-        <a href="index.html">アプリへ</a>
+        <a href="index.html">Studio LampKeep 公式ポータル</a> ・
+        <a href="novel-ai-reader/terms.html">利用規約</a> ・
+        <a href="novel-ai-reader/index.html">特設サイトへ</a>
       </span>
     </div>
   </main>

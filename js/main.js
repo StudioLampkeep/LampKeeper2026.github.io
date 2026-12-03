@@ -48,42 +48,44 @@ const APP_DATA = {
 
   novelreader: {
     title: '源氏物語＆青空文庫AI朗読｜現代超訳・PDFも聴ける',
-    subtitle: 'Genji & AI Novel PDF Reader (v1.9.3)',
-    category: '『源氏物語』全54帖特別収録 × 4:1動く平安絵巻 × AI朗読ディレクター',
+    subtitle: 'Genji & AI Novel PDF Reader (v1.9.17)',
+    category: '3大古典スペシャル（源氏54帖・竹取10段・平家12章）× 事前収録AI音声 × 4:1動く絵巻',
     specs: [
-      { label: '最新バージョン / 対応', value: 'v1.9.3 / Android 8.0+（Google Play 公開中）' },
-      { label: '特別収録', value: '紫式部『源氏物語』全54帖（100%オフライン・独自現代超訳・古典原文・10言語・8種の4:1平安絵巻）' },
-      { label: '料金', value: '基本無料 / プレミアム買い切りアップグレード' },
-      { label: '収録ボイス', value: 'VOICEVOX 9キャラクター（四国めたん / ずんだもん / 春日部つむぎ / 雨晴はう / 玄野武宏 / 剣崎雌雄 / 青山龍星 / もち子 / 小夜/SAYO）＆ 16+言語OS音声' },
-      { label: '収録・対応文書', value: '源氏物語 全54帖・青空文庫18,000作（136名作初期収録）・PDF / Word / TXT / Markdown' },
-      { label: 'ながら聴き機能', value: '画面OFF連続再生 ＆ 平安絵巻連動「カーモード」・Bluetooth操作対応' }
+      { label: '最新バージョン / 対応', value: 'v1.9.17 / Android 8.0+（Google Play 公開中）' },
+      { label: '3大古典特別収録', value: '『平家物語』全12章（16配役/240音声/8絵巻）・『竹取物語』全10段（12配役/200音声/6絵巻）・『源氏物語』全54帖（18配役/648音声/8絵巻）— 100%オフライン' },
+      { label: '収録AI音声 / クレジット', value: '特別収録: Irodori-TTS v4.1-Small（MIT・事前生成合成音声、実在人物クローンなし）＋ 同梱VOICEVOX 9キャラ/28スタイル ＋ 16+言語OS音声' },
+      { label: 'ローカルAI / 誤朗読抑止', value: '0MB内蔵文脈AI v2＋任意Apache 2.0 Qwen3/3.5 GGUF＋任意BYOK/PCローカルAPI・青空文庫3段階誤朗読抑止（私的文書は除外）' },
+      { label: '収録・対応文書', value: '3大古典スペシャル・青空文庫18,000作（136名作初期収録）・PDF / Word / TXT / Markdown（端末内ローカル抽出）' },
+      { label: '料金 / ながら聴き', value: '基本無料 / プレミアム買い切り（画面OFF無制限BG再生・全画面/動画広告非表示［下部バナー除く］）・絵巻連動カーモード' }
     ],
-    description: `紫式部『源氏物語』全54帖を完全オフライン特別収録！現代語超訳・古典原文（ふりがな／ローマ字）・世界10言語と、場面に応じて右から左へ流れる8種の4:1平安絵巻スクロールに対応。
-さらに青空文庫の日本文学名作18,000作品やお手持ちの16+言語PDF・Word・テキスト文書を、VOICEVOX 9キャラクターの複数声優オート配役＆v1.9.3 AI朗読ディレクターでドラマCDのように楽しめます。アカウント登録不要・私的文書は端末ローカル処理で安心。`,
+    description: `新登場『平家物語』全12章・『竹取物語』全10段・『源氏物語』全54帖の3大古典スペシャルを、計1,088件の事前収録スタジオAI音声（Irodori-TTS v4.1-Small MIT・実在人物クローンなし）と計22種の4:1動く絵巻付きで完全オフライン特別収録！
+さらに青空文庫の3段階・誤朗読抑止AI、2層ローカルAI、VOICEVOX 9キャラ/28スタイル、お手持ちの16+言語PDF・Word・テキスト文書の端末内ローカル朗読に対応。アカウント登録不要・私的文書は端末ローカル完結で安心です。`,
     features: [
-      '『源氏物語』全54帖を100%オフライン特別収録：独自現代語超訳・古典原文・10言語・1分音声ガイド・平安用語辞典',
-      '8種の4:1超横長・平安絵巻スクロール：朗読画面＆大型カーモードで場面展開に合わせて滑らかにクロスフェード',
-      'v1.9.3 AI朗読ディレクター：古典デフォルト超訳、ライブ調整ステータス、モデル変更時の即時再調整、1タップ再調整',
-      'AI複数声優オート配役 ＆ VOICEVOX 9キャラ収録：ナレーションとセリフを自動判別して声分け朗読',
-      '青空文庫18,000作品検索 ＆ 16+言語PDF/Word/TXT端末ローカル朗読',
-      '画面OFFバックグラウンド再生・大型ボタン「カーモード」・4大テーマ・縦書き・環境音BGM・睡眠タイマー'
+      '【NEW】『平家物語』全12章・全4部スペシャル：祇園精舎〜那須与一〜壇ノ浦〜灌頂巻・16配役・v2明瞭スタジオAI音声240件・8種4:1絵巻・和歌13首・10言語',
+      '【NEW】『竹取物語』全10段・全3篇スペシャル（かぐや姫）：12配役・スタジオAI音声200件・6種4:1平安絵巻・和歌15首・10言語',
+      '『源氏物語』全54帖スペシャル：18配役・スタジオAI音声648件・8種4:1平安絵巻・10言語・ワンタップ「標準に戻す」',
+      '青空文庫 3段階・誤朗読抑止システム＆2層ローカルAI（0MB内蔵AI v2＋任意Apache 2.0 Qwen3/3.5 GGUF、私的文書は厳格除外）',
+      'VOICEVOX 9キャラ/28スタイル動的感情配役 ＆ 16+言語PDF/Word/TXT端末ローカル朗読',
+      '画面OFFバックグラウンド再生・絵巻連動「カーモード」・4大テーマ・縦書き・環境音BGM・睡眠タイマー'
     ],
     gallery: [
+      { src: 'assets/img/optimized/novelreader/heike_hero.webp', thumb: 'assets/img/optimized/novelreader/heike_hero_thumb.webp', caption: '【NEW】『平家物語』全12章スペシャル — 16配役・240スタジオAI音声・8種4:1戦絵巻' },
+      { src: 'assets/img/optimized/novelreader/heike_arc3_elegy.webp', thumb: 'assets/img/optimized/novelreader/heike_arc3_elegy_thumb.webp', caption: '【NEW】『平家物語』— 忠度・敦盛・屋島（那須与一）・壇ノ浦の叙事詩' },
+      { src: 'assets/img/optimized/novelreader/taketori_hero.webp', thumb: 'assets/img/optimized/novelreader/taketori_hero_thumb.webp', caption: '【NEW】『竹取物語』全10段スペシャル（かぐや姫）— 12配役・200音声・6種平安絵巻' },
       { src: 'assets/img/optimized/novelreader/feature_graphic.webp', thumb: 'assets/img/optimized/novelreader/feature_graphic_thumb.webp', caption: '公式キービジュアル：『源氏物語』全54帖特別収録 × 現代超訳 × 4:1動く平安絵巻' },
-      { src: 'assets/img/optimized/novelreader/promo_genji_01.webp', thumb: 'assets/img/optimized/novelreader/promo_genji_01_thumb.webp', caption: '① 『源氏物語』全54帖スペシャル ＆ ライブAI朗読調整カード' },
-      { src: 'assets/img/optimized/novelreader/promo_genji_02.webp', thumb: 'assets/img/optimized/novelreader/promo_genji_02_thumb.webp', caption: '② 8種の4:1平安絵巻スクロール ＆ 大型カーモード連動' },
-      { src: 'assets/img/optimized/novelreader/promo_genji_03.webp', thumb: 'assets/img/optimized/novelreader/promo_genji_03_thumb.webp', caption: '③ 現代語超訳・古典原文（ルビ／ローマ字）・世界10言語切替' },
-      { src: 'assets/img/optimized/novelreader/promo_01.webp', thumb: 'assets/img/optimized/novelreader/promo_01_thumb.webp', caption: '④ 複数声優オート配役：ナレーションとセリフを自動判別し声分け朗読' },
-      { src: 'assets/img/optimized/novelreader/promo_03.webp', thumb: 'assets/img/optimized/novelreader/promo_03_thumb.webp', caption: '⑤ VOICEVOX 9キャラ収録：キャラ別の声・速さ・間合いを自在調整' },
-      { src: 'assets/img/optimized/novelreader/promo_06.webp', thumb: 'assets/img/optimized/novelreader/promo_06_thumb.webp', caption: '⑥ 16+言語 PDF・Word・テキスト文書の端末ローカル取り込み' },
-      { src: 'assets/img/optimized/novelreader/promo_07.webp', thumb: 'assets/img/optimized/novelreader/promo_07_thumb.webp', caption: '⑦ 4大読書テーマ・縦書き・環境音BGM・おやすみタイマー' }
+      { src: 'assets/img/optimized/novelreader/promo_genji_01.webp', thumb: 'assets/img/optimized/novelreader/promo_genji_01_thumb.webp', caption: '『源氏物語』全54帖スペシャル ＆ ライブAI朗読調整カード' },
+      { src: 'assets/img/optimized/novelreader/promo_genji_02.webp', thumb: 'assets/img/optimized/novelreader/promo_genji_02_thumb.webp', caption: '4:1動く絵巻スクロール ＆ 大型カーモード連動' },
+      { src: 'assets/img/optimized/novelreader/promo_01.webp', thumb: 'assets/img/optimized/novelreader/promo_01_thumb.webp', caption: 'VOICEVOX 9キャラ/28スタイル複数声優オート配役' },
+      { src: 'assets/img/optimized/novelreader/promo_06.webp', thumb: 'assets/img/optimized/novelreader/promo_06_thumb.webp', caption: '16+言語 PDF・Word・テキスト文書の端末ローカル取り込み' }
     ],
     links: [
       { text: 'Google Play ストアで入手', url: 'https://play.google.com/store/apps/details?id=com.lampkeep.novel.aireader', isExternal: true },
       { text: '特設公式サイト', url: 'novel-ai-reader/index.html', isExternal: false },
-      { text: '源氏物語ショート動画 (YouTube)', url: 'https://www.youtube.com/shorts/bz6TLxuQYRQ', isExternal: true, isSecondary: true },
+      { text: '平家物語ショート (YouTube)', url: 'https://www.youtube.com/shorts/FofmspwfbOU', isExternal: true, isSecondary: true },
+      { text: '竹取物語ショート (YouTube)', url: 'https://www.youtube.com/shorts/53_4UoPLXSg', isExternal: true, isSecondary: true },
+      { text: '源氏物語ショート (YouTube)', url: 'https://www.youtube.com/shorts/bz6TLxuQYRQ', isExternal: true, isSecondary: true },
       { text: '公式PVを視聴 (YouTube)', url: 'https://www.youtube.com/watch?v=zmSuljL07sI', isExternal: true, isSecondary: true },
-      { text: '公式取扱説明書 (PDF)', url: 'novel-ai-reader/小説AI朗読_全機能取扱説明書_完全マニュアル.pdf', isExternal: false, isSecondary: true },
+      { text: '最新Webマニュアル', url: 'novel-ai-reader/manual.html', isExternal: false, isSecondary: true },
       { text: 'プライバシーポリシー', url: 'novel-ai-reader/privacy.html', isExternal: false, isSecondary: true }
     ]
   },
