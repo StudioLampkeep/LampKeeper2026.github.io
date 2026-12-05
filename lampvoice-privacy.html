@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>プライバシーポリシー・利用規約 (Privacy Policy &amp; Freeware EULA) - LampVoice | Studio LampKeep</title>
+    <meta name="description" content="Studio LampKeep（蒼灯機関）が完全無料で公開するWindows向け100%ローカルAI音声入力アプリ『LampVoice v2.3.0』の公式プライバシーポリシーおよびフリーウェア利用規約（日本語 / English）。音声データ外部送信ゼロ・個人商用利用OK。">
+    <link rel="canonical" href="https://studiolampkeep.github.io/LampKeeper2026.github.io/lampvoice-privacy.html">
+    <link rel="icon" type="image/png" href="assets/img/lampvoice/icon.png">
+    <link rel="apple-touch-icon" href="assets/img/lampvoice/icon.png">
+    <meta name="theme-color" content="#04070e">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-abyss: #04070e;
+            --card-bg: rgba(11, 18, 32, 0.92);
+            --card-border: rgba(34, 230, 255, 0.34);
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --lamp-cyan: #22e6ff;
+            --lamp-sky: #38bdf8;
+            --lamp-violet: #a855f7;
+            --lamp-emerald: #34d399;
+            --brass-gold: #e5c158;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-abyss);
+            background-image:
+                radial-gradient(circle at 18% 0%, rgba(34, 230, 255, 0.14) 0%, transparent 52%),
+                radial-gradient(circle at 86% 26%, rgba(168, 85, 247, 0.11) 0%, transparent 48%),
+                radial-gradient(circle at 22% 88%, rgba(52, 211, 153, 0.08) 0%, transparent 50%);
+            color: var(--text-main);
+            font-family: 'Inter', 'Noto Sans JP', -apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif;
+            line-height: 1.82;
+            padding: 40px 20px 64px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 20px;
+            padding: 48px 44px;
+            box-shadow: 0 24px 56px rgba(0, 0, 0, 0.82), 0 0 36px rgba(34, 230, 255, 0.10);
+            backdrop-filter: blur(14px);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--lamp-cyan), var(--lamp-sky), var(--lamp-violet), var(--brass-gold));
+        }
+
+        .top-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 24px;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        .nav-back {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            color: var(--lamp-cyan);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 700;
+            transition: transform 0.2s ease, color 0.2s ease;
+        }
+
+        .nav-back:hover {
+            color: #ffffff;
+            transform: translateX(-2px);
+        }
+
+        .lang-tabs {
+            display: inline-flex;
+            gap: 8px;
+        }
+
+        .lang-tab {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(34, 230, 255, 0.34);
+            color: var(--text-muted);
+            padding: 6px 14px;
+            border-radius: 999px;
+            font-size: 0.82rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .lang-tab.active, .lang-tab:hover {
+            background: rgba(34, 230, 255, 0.2);
+            border-color: var(--lamp-cyan);
+            color: #ffffff;
+        }
+
+        .header {
+            border-bottom: 1px solid rgba(34, 230, 255, 0.20);
+            padding-bottom: 24px;
+            margin-bottom: 28px;
+        }
+
+        .title-row {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 12px;
+            flex-wrap: wrap;
+        }
+        .title-row > div {
+            flex: 1;
+            min-width: 240px;
+        }
+
+        .app-icon {
+            width: 56px;
+            height: 56px;
+            border-radius: 14px;
+            border: 1.5px solid rgba(34, 230, 255, 0.5);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.55);
+            flex-shrink: 0;
+        }
+
+        h1 {
+            font-size: clamp(1.45rem, 3vw, 1.95rem);
+            line-height: 1.3;
+            color: #ffffff;
+        }
+
+        .meta-line {
+            color: var(--text-muted);
+            font-size: 0.88rem;
+        }
+
+        .guarantee-box {
+            background: rgba(16, 185, 129, 0.12);
+            border: 1px solid rgba(52, 211, 153, 0.48);
+            border-radius: 14px;
+            padding: 18px 20px;
+            margin-bottom: 28px;
+            font-size: 0.94rem;
+            color: #e2e8f0;
+        }
+
+        .guarantee-box strong {
+            color: #6ee7b7;
+        }
+
+        h2 {
+            font-size: 1.18rem;
+            color: var(--lamp-cyan);
+            margin: 28px 0 12px;
+            padding-left: 12px;
+            border-left: 3px solid var(--lamp-cyan);
+        }
+
+        p {
+            margin-bottom: 14px;
+            color: #cbd5e1;
+            font-size: 0.95rem;
+        }
+
+        ul, ol {
+            margin: 0 0 16px 22px;
+            color: #cbd5e1;
+            font-size: 0.94rem;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        code {
+            background: rgba(34, 230, 255, 0.12);
+            border: 1px solid rgba(34, 230, 255, 0.24);
+            color: #7eeeff;
+            padding: 1px 6px;
+            border-radius: 5px;
+            font-size: 0.88em;
+        }
+
+        a {
+            color: #7eeeff;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .section-divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(34, 230, 255, 0.36), transparent);
+            margin: 36px 0 28px;
+        }
+
+        .lang-panel {
+            display: none;
+        }
+
+        .lang-panel.active {
+            display: block;
+        }
+
+        footer {
+            margin-top: 40px;
+            padding-top: 22px;
+            border-top: 1px solid rgba(255, 255, 255, 0.10);
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.85rem;
+        }
+
+        footer a {
+            margin: 0 10px;
+        }
+
+        @media (max-width: 640px) {
+            body { padding: 20px 12px 48px; }
+            .container { padding: 28px 20px; }
+        }
+    </style>
+</head>
+<body>
+<main class="container">
+    <div class="top-bar">
+        <div class="nav-links">
+            <a href="lampvoice/index.html" class="nav-back">&larr; LampVoice 特設ページへ戻る</a>
+            <a href="index.html" class="nav-back" style="color: var(--brass-gold);">Studio LampKeep ポータル</a>
+        </div>
+        <div class="lang-tabs" role="tablist" aria-label="Language Switcher">
+            <button type="button" class="lang-tab active" data-lang-btn="ja" role="tab" aria-selected="true">日本語</button>
+            <button type="button" class="lang-tab" data-lang-btn="en" role="tab" aria-selected="false">English</button>
+        </div>
+    </div>
+
+    <div class="header">
+        <div class="title-row">
+            <img src="assets/img/lampvoice/icon.png" alt="LampVoice Icon" class="app-icon" width="56" height="56">
+            <div>
+                <h1>LampVoice プライバシーポリシー ＆ フリーウェア利用規約</h1>
+                <p class="meta-line">LampVoice v2.3.0 (100% Free Edition) · Studio LampKeep (蒼灯機関) · 最終改定: 2026年</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Japanese Panel -->
+    <div class="lang-panel active" data-lang-panel="ja">
+        <div class="guarantee-box">
+            <strong>【最重要原則】音声データ・文字起こしテキストの収集およびアカウント・決済情報の取得は一切ありません</strong><br>
+            LampVoice v2.3.0 は、完全無料（個人・商用利用OK）・アカウント登録不要の 100% ローカル AI 音声入力アプリです。録音音声、Faster-Whisper 認識結果、内蔵ローカル LLM（Qwen3-4B 等）による文章整形・翻訳テキスト、個人辞書、スニペット、および入力履歴は<strong>すべてお客様の Windows PC 内部（<code>127.0.0.1</code>）のみで完結</strong>し、Studio LampKeep のサーバーへ送信・保存・AI 学習利用されることは一切ありません。
+        </div>
+
+        <h2>1. プライバシーポリシー（基本方針）</h2>
+        <p>Studio LampKeep（蒼灯機関、以下「当社」）は、Windows 向け完全無料ソフトウェア『LampVoice』および本公式サイトの提供にあたり、利用者のプライバシー保護を最優先に設計しています。LampVoice はアカウント作成・ライセンスキー入力・クレジットカード登録を一切必要としないため、氏名・住所・決済情報・メールアドレス等を自動的に収集することはありません。</p>
+
+        <h2>2. アプリケーション内での 100% ローカル処理</h2>
+        <ul>
+            <li>マイクからの音声入力、Faster-Whisper によるローカル音声認識、内蔵ローカル LLM（Vulkan / CUDA / CPU 対応 llama.cpp）による文章整形・音声編集コマンド・リアルタイム翻訳、カーソル前後文脈の読み取り（パスワード入力欄は技術的に完全除外）、個人辞書、音声スニペット、および入力履歴データベース（SQLite）は、すべてお客様の PC 内部（<code>127.0.0.1</code>）で処理されます。</li>
+            <li><strong>シークレットモード（Incognito Mode）</strong>を有効にしている間は、入力履歴はローカル PC 内ディスクにも一切保存されず、外部 Web 検索も技術的に完全遮断されます。</li>
+        </ul>
+
+        <h2>3. オプトイン機能および任意の外部通信について</h2>
+        <p>通常の音声入力・文章整形・翻訳では外部通信を行いません。以下の利用者が明示的に選択・操作する機能に限り、必要最小限の通信が発生します。</p>
+        <ul>
+            <li><strong>オプトイン Web 検索機能（設定でオフ可能・シークレットモード時は完全遮断）</strong>：利用者が音声 Web 検索（<code>Right Alt + G</code>）、検索意図を含む音声コマンド、またはダッシュボードの <code>Ctrl+K</code> Web 検索を実行した場合のみ、検索クエリを設定済みの検索プロバイダ（自動モードでは Wikipedia / Google News RSS / DuckDuckGo、または任意設定の Brave Search API / Tavily / SearXNG）へ送信します。検索結果の要約は PC 内のローカル LLM で生成します。</li>
+            <li><strong>公式自動アップデート確認・差分取得</strong>：起動時の自動確認または「今すぐアップデートを確認」実行時に、GitHub Releases（<code>LampKeeper2026/LampVoice-Releases</code>）から公開マニフェストおよび SHA-256 検証済み差分パッケージを取得します（音声・履歴・個人情報は一切送信しません。自動確認は設定でオフにでき、オフライン時はそのまま動作します）。</li>
+            <li><strong>オープンソース AI モデルのダウンロード</strong>：利用者がモデル管理画面からダウンロードを選択した場合に限り、Hugging Face 等の公開リポジトリからモデルファイルを取得します。</li>
+            <li><strong>任意設定の外部 LLM エンドポイント</strong>：詳細設定で利用者ご自身が Ollama や OpenAI 互換サーバー URL を指定した場合に限り、指定先へ通信します。</li>
+        </ul>
+
+        <h2>4. 本公式サイトにおける情報の取り扱い</h2>
+        <ul>
+            <li>本公式サイトは静的な紹介・配布案内ページであり、会員登録フォーム・決済処理・追跡型広告タグ・リマーケティング Cookie は一切設置していません。</li>
+            <li>表示言語（日本語 / English）の切替状態のみ、ブラウザの <code>localStorage</code> に保存されます。YouTube 埋め込み動画はプライバシー強化モード（<code>youtube-nocookie.com</code>）を使用し、再生ボタンをクリックするまで読み込みません。</li>
+            <li>サポート窓口（<a href="mailto:hosokawamamoru.mh@gmail.com">hosokawamamoru.mh@gmail.com</a>）へ直接メールでお問い合わせいただいた場合は、ご返信およびサポート対応の目的にのみ使用します。</li>
+        </ul>
+
+        <div class="section-divider"></div>
+
+        <h2>5. フリーウェア利用規約（EULA）概要 — 個人・商用利用OK</h2>
+        <ol>
+            <li><strong>無償使用許諾（個人・法人・商用利用OK）</strong>：当社は利用者に対し、所有または管理する Windows PC（台数制限なし）上で LampVoice を無償でインストール・使用する非独占的・世界的・永久的な使用権を付与します。個人利用だけでなく、法人・フリーランス・開発業務・ライティング業務などの商用利用も完全無料（¥0）です。</li>
+            <li><strong>禁止事項</strong>：同梱の <code>THIRD_PARTY_LICENSES.txt</code> に記載された各オープンソースライセンスで認められる範囲を除き、本インストーラーや実行ファイルの無断再配布・有償販売・改変配布・公式配布元を偽装したミラー公開、リバースエンジニアリング、著作権表示の削除を禁止します（紹介記事・SNS・動画等からの公式ダウンロード URL へのリンク共有は歓迎します）。</li>
+            <li><strong>重要システム非対応（CUDA / Vulkan 免責）</strong>：本ソフトウェアおよび GPU アクセラレーション機能（NVIDIA CUDA / Vulkan 等）は、生命維持装置、医療機器、原子力制御、航空管制、自動運転車両等の高リスク／ミッションクリティカル用途向けに設計・認証されていません。</li>
+            <li><strong>サードパーティコンポーネント</strong>：本ソフトウェアには MIT / Apache-2.0 / BSD-3-Clause / MPL-2.0 / PSF 等の商用利用可能なオープンソースコンポーネントを含みます。詳細は同梱の <code>THIRD_PARTY_LICENSES.txt</code> をご参照ください。</li>
+            <li><strong>無保証・準拠法</strong>：本ソフトウェアは無償のフリーウェアとして現状有姿（AS-IS）で提供され、音声認識・AI 整形・Web 検索要約の完全性等について一切の保証を行いません。本規約は日本法に準拠します。</li>
+        </ol>
+
+        <h2>6. お問い合わせ窓口</h2>
+        <p>
+            <strong>Studio LampKeep（蒼灯機関）サポート・プライバシー窓口</strong><br>
+            Email: <a href="mailto:hosokawamamoru.mh@gmail.com">hosokawamamoru.mh@gmail.com</a><br>
+            Official Portal: <a href="https://studiolampkeep.github.io/LampKeeper2026.github.io/">https://studiolampkeep.github.io/LampKeeper2026.github.io/</a><br>
+            Official YouTube: <a href="https://www.youtube.com/@StudioLampkeep" target="_blank" rel="noopener noreferrer">https://www.youtube.com/@StudioLampkeep</a>
+        </p>
+    </div>
+
+    <!-- English Panel -->
+    <div class="lang-panel" data-lang-panel="en">
+        <div class="guarantee-box">
+            <strong>Core Guarantee: Zero Cloud Voice Upload &amp; Zero Account / Payment Data Collection</strong><br>
+            LampVoice v2.3.0 is a 100% free (Personal &amp; Commercial Use OK), no-account local AI voice input application for Windows. All microphone audio, Faster-Whisper recognition, local LLM (Qwen3-4B, etc.) polishing and translation, personal dictionary, snippets, and dictation history stay <strong>100% locally on your Windows PC (<code>127.0.0.1</code>)</strong>. Studio LampKeep never uploads, stores, or trains AI models on your voice or text.
+        </div>
+
+        <h2>1. Privacy Policy Overview</h2>
+        <p>Studio LampKeep ("Publisher") designs LampVoice and this official website with user privacy first. Because LampVoice requires zero account registration, zero license keys, and zero billing information, Publisher does not automatically collect your name, address, payment credentials, or email address.</p>
+
+        <h2>2. 100% Local On-Device Processing</h2>
+        <ul>
+            <li>All voice capture, Faster-Whisper transcription, bundled local LLM (llama.cpp with Vulkan / CUDA / CPU) text polishing, voice edit commands, real-time translation, surrounding cursor context reading (password fields are strictly excluded), personal dictionary, voice snippets, and SQLite dictation history execute exclusively inside your local PC (<code>127.0.0.1</code>).</li>
+            <li>While <strong>Incognito Mode</strong> is enabled, transcripts are never written to local disk and external Web Search is strictly blocked.</li>
+        </ul>
+
+        <h2>3. Optional &amp; Opt-In Network Requests</h2>
+        <p>Standard dictation and polishing perform zero network traffic. Network requests occur only for explicit user-controlled features:</p>
+        <ul>
+            <li><strong>Opt-In Web Search (Toggleable &amp; Blocked in Incognito)</strong>: Only when you explicitly invoke Voice Web Search (<code>Right Alt + G</code>), a search-intent voice command, or Dashboard <code>Ctrl+K</code> Web Search is the query sent to your configured search provider (Wikipedia / Google News RSS / DuckDuckGo in Auto mode, or optional Brave / Tavily / SearXNG). Answer synthesis runs locally on your PC.</li>
+            <li><strong>Free Automatic Delta Updates</strong>: Update checks fetch public release manifests and SHA-256-verified delta patches exclusively from GitHub Releases (<code>LampKeeper2026/LampVoice-Releases</code>) with zero voice, transcript, or personal data transmitted. Auto-update can be disabled in Settings, and LampVoice works offline seamlessly.</li>
+            <li><strong>Open-Source AI Model Downloads</strong>: Downloading optional Whisper or Qwen3 GGUF models connects directly to Hugging Face only when initiated by you.</li>
+            <li><strong>Custom External LLM Endpoints</strong>: Only contacted if you manually enter an Ollama or OpenAI-compatible URL in Advanced Settings.</li>
+        </ul>
+
+        <h2>4. Official Website Data Practices</h2>
+        <ul>
+            <li>This static informational website contains zero login forms, zero payment processing, and zero third-party ad tracking cookies.</li>
+            <li>Only browser <code>localStorage</code> is used to remember your Japanese / English language toggle. Embedded YouTube videos use privacy-enhanced mode (<code>youtube-nocookie.com</code>) and load only after you click play.</li>
+            <li>Emails sent directly to <a href="mailto:hosokawamamoru.mh@gmail.com">hosokawamamoru.mh@gmail.com</a> are used strictly to reply to your support inquiry.</li>
+        </ul>
+
+        <div class="section-divider"></div>
+
+        <h2>5. Freeware EULA Summary — Personal &amp; Commercial Use OK</h2>
+        <ol>
+            <li><strong>Free Perpetual License</strong>: Studio LampKeep grants you a free, non-exclusive, worldwide, perpetual license to install and use LampVoice on Windows PCs you own or manage (no device count cap) for both personal and commercial/corporate work at ¥0.</li>
+            <li><strong>Restrictions</strong>: Except as permitted by permissive open-source licenses listed in <code>THIRD_PARTY_LICENSES.txt</code>, you may not repackage, resell, modify and redistribute, or mirror the official installer/binaries (linking directly to the official Studio LampKeep page or GitHub Releases is warmly encouraged), reverse engineer the compiled binaries, or strip copyright attributions.</li>
+            <li><strong>Non-Life-Critical Disclaimer</strong>: LampVoice and its GPU acceleration runtimes (CUDA / Vulkan) are not certified for life-support, medical, nuclear, aviation, or other mission-critical high-risk environments.</li>
+            <li><strong>Open-Source Attributions</strong>: LampVoice includes commercial-friendly open-source components (MIT, Apache-2.0, BSD-3-Clause, MPL-2.0, PSF). See <code>THIRD_PARTY_LICENSES.txt</code> included with the installation.</li>
+            <li><strong>AS-IS &amp; Governing Law</strong>: Provided free of charge "AS-IS" without warranties of any kind. Governed by the laws of Japan.</li>
+        </ol>
+
+        <h2>6. Contact</h2>
+        <p>
+            <strong>Studio LampKeep Support &amp; Privacy</strong><br>
+            Email: <a href="mailto:hosokawamamoru.mh@gmail.com">hosokawamamoru.mh@gmail.com</a><br>
+            Official Portal: <a href="https://studiolampkeep.github.io/LampKeeper2026.github.io/">https://studiolampkeep.github.io/LampKeeper2026.github.io/</a><br>
+            Official YouTube: <a href="https://www.youtube.com/@StudioLampkeep" target="_blank" rel="noopener noreferrer">https://www.youtube.com/@StudioLampkeep</a>
+        </p>
+    </div>
+
+    <footer>
+        <div style="margin-bottom: 10px;">
+            <a href="lampvoice/index.html">LampVoice 特設ページ</a>
+            <a href="index.html">Studio LampKeep ポータル</a>
+            <a href="https://github.com/LampKeeper2026/LampVoice-Releases/releases/latest" target="_blank" rel="noopener noreferrer">GitHub Releases</a>
+            <a href="https://www.youtube.com/@StudioLampkeep" target="_blank" rel="noopener noreferrer">公式 YouTube</a>
+        </div>
+        <p>&copy; 2026 Studio LampKeep (蒼灯機関). All Rights Reserved.</p>
+    </footer>
+</main>
+
+<script>
+(function () {
+    const btns = document.querySelectorAll('[data-lang-btn]');
+    const panels = document.querySelectorAll('[data-lang-panel]');
+    function setLang(lang) {
+        btns.forEach(b => {
+            const on = b.dataset.langBtn === lang;
+            b.classList.toggle('active', on);
+            b.setAttribute('aria-selected', String(on));
+        });
+        panels.forEach(p => p.classList.toggle('active', p.dataset.langPanel === lang));
+        document.documentElement.lang = lang;
+        try { localStorage.setItem('lampvoice_site_lang', lang); } catch (_) {}
+    }
+    btns.forEach(b => b.addEventListener('click', () => setLang(b.dataset.langBtn)));
+    try {
+        const saved = localStorage.getItem('lampvoice_site_lang');
+        if (saved === 'en' || saved === 'ja') setLang(saved);
+    } catch (_) {}
+})();
+</script>
+</body>
+</html>

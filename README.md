@@ -10,7 +10,16 @@ Studio LampKeep（蒼灯機関）の公式ポータルサイトです。GitHub P
 
 ## 🌟 公開中タイトル (Released)
 
-1. **LampDrop：混沌迷宮の蒼き灯火 (LampDrop: Chaos Labyrinth)** — `v1.0.72` (Google Play 公開中)
+1. **LampVoice｜完全無料・100%ローカルAI音声入力 (100% Free Edition)** — `v2.3.0` (Windows 11 / 10 64-bit 無料公開中)
+   - **ジャンル**: 100%ローカル完結AI音声入力ユーティリティ（個人・法人商用利用OK・アカウント登録不要・音声データ送信ゼロ）
+   - **特徴**: Faster-Whisper GPU＋内蔵ローカルLLM (Qwen3-4B等 / llama.cpp) による超高速自動整形・待機時VRAM 0MB、音声編集コマンド (`Right Alt + Space`)、リアルタイム翻訳 (`Right Alt + T`)、音声Web検索 (`Right Alt + G`)＆`Ctrl+K`横断検索、SHA-256検証済み自動差分アップデート永久無料。
+   - **無料インストーラー**: [LampVoice_Setup_v2.3.0.exe](https://github.com/LampKeeper2026/LampVoice-Releases/releases/latest/download/LampVoice_Setup_v2.3.0.exe)
+   - **GitHub Releases**: [https://github.com/LampKeeper2026/LampVoice-Releases/releases/latest](https://github.com/LampKeeper2026/LampVoice-Releases/releases/latest)
+   - **個別特設ページ**: [https://studiolampkeep.github.io/LampKeeper2026.github.io/lampvoice/](https://studiolampkeep.github.io/LampKeeper2026.github.io/lampvoice/)
+   - **公式PV (YouTube)**: [https://www.youtube.com/watch?v=m2CF12iArV0](https://www.youtube.com/watch?v=m2CF12iArV0)
+   - **ポリシー・規約**: [lampvoice-privacy.html](lampvoice-privacy.html)
+
+2. **LampDrop：混沌迷宮の蒼き灯火 (LampDrop: Chaos Labyrinth)** — `v1.0.72` (Google Play 公開中)
    - **ジャンル**: 本格アーケードパズル × ダークファンタジー迷宮RPG (Android)
    - **特徴**: 90%透過12×20盤面、全46枚フルアートカード（15大ボス＋20種モブ波状戦＋味方11）、ボス必殺テレグラフ破り、自動難易度『魔導炉』、EX深淵（LV60–99）、日英6本ボーカルMV、9言語対応。
    - **Google Play**: [https://play.google.com/store/apps/details?id=com.lampkeep.blockdrop1988](https://play.google.com/store/apps/details?id=com.lampkeep.blockdrop1988)
@@ -18,7 +27,7 @@ Studio LampKeep（蒼灯機関）の公式ポータルサイトです。GitHub P
    - **公式PV (YouTube)**: [https://www.youtube.com/watch?v=hOTzv1ojSjA](https://www.youtube.com/watch?v=hOTzv1ojSjA)
    - **ポリシー**: [lampdrop-privacy.html](lampdrop-privacy.html)
 
-2. **源氏物語＆青空文庫AI朗読｜現代超訳・PDFも聴ける (Genji & AI Novel PDF Reader)** — `v1.9.17` (Google Play 公開中)
+3. **源氏物語＆青空文庫AI朗読｜現代超訳・PDFも聴ける (Genji & AI Novel PDF Reader)** — `v1.9.17` (Google Play 公開中)
    - **ジャンル**: 3大古典スペシャル完全オフライン収録 × AI複数声優オート配役 × オーディオブック＆PDF朗読プレイヤー (Android / Windows PWA)
    - **特徴**: 3大古典スペシャル（『平家物語』全12章・16配役・240音声・8絵巻／『竹取物語』全10段・12配役・200音声・6絵巻／『源氏物語』全54帖・18配役・648音声・8絵巻、Irodori-TTS v4.1-Small MIT事前収録AI音声・10言語）、青空文庫3段階誤朗読抑止AI、2層ローカルAI（0MB内蔵AI v2＋任意Apache 2.0 Qwen3/3.5 GGUF）、VOICEVOX 9キャラ/28スタイル、16+言語PDF・Word・TXT端末ローカル朗読、画面OFF連続再生＆絵巻連動カーモード。
    - **Google Play**: [https://play.google.com/store/apps/details?id=com.lampkeep.novel.aireader](https://play.google.com/store/apps/details?id=com.lampkeep.novel.aireader)
@@ -47,6 +56,9 @@ Studio LampKeep（蒼灯機関）の公式ポータルサイトです。GitHub P
 ```
 .
 ├── index.html                  # 総合ポータルトップページ
+├── lampvoice/                  # LampVoice 特設公式サイト
+│   └── index.html              # LampVoice v2.3.0 紹介ページ（日英切替・公式PV・ギャラリー）
+├── lampvoice-privacy.html      # LampVoice プライバシーポリシー＆フリーウェア利用規約（日英併記）
 ├── lampdrop/                   # LampDrop 特設公式サイト一式
 │   ├── index.html              # LampDrop 特設サイトトップ
 │   ├── img/                    # 高画質ゲーム画面・フルアートカード画像

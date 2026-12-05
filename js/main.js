@@ -4,6 +4,46 @@
  */
 
 const APP_DATA = {
+  lampvoice: {
+    title: 'LampVoice｜100%ローカルAI音声入力',
+    subtitle: 'LampVoice v2.3.0 (100% Free Edition — Windows 11/10 · 個人・商用利用OK)',
+    category: '完全無料・100%ローカルAI音声入力 × Faster-Whisper GPU × 内蔵ローカルLLM',
+    specs: [
+      { label: '最新バージョン / 対応OS', value: 'v2.3.0 / Windows 11・Windows 10 (64-bit)' },
+      { label: '料金・商用利用', value: '¥0 完全無料（アカウント登録不要・個人＆法人商用利用OK・台数制限なし）' },
+      { label: 'ローカルAIエンジン', value: 'Faster-Whisper GPU ＋ 内蔵ローカルLLM (Qwen3-4B 等 / llama.cpp) 標準内包' },
+      { label: 'GPU / CPU対応', value: 'NVIDIA CUDA (RTX)・AMD Radeon / Intel Arc (Vulkan)・CPU 自動最適化＆待機時VRAM 0MB' },
+      { label: '主要ショートカット', value: 'Right Alt (音声入力) / Right Alt+Space (音声編集) / Right Alt+T (翻訳) / Right Alt+G (Web検索) / Ctrl+K (横断検索)' },
+      { label: 'プライバシー＆自動更新', value: '音声データ外部送信ゼロ (127.0.0.1完結・シークレット遮断) / SHA-256検証済み自動差分更新 永久無料' }
+    ],
+    description: `話すだけで、完璧な文章に。アカウント登録も月額課金も一切不要で、Studio LampKeep（蒼灯機関）が完全無料（個人・商用利用OK）で公開する Windows 向け次世代ローカルAI音声入力ソフトウェアです。
+Faster-Whisper GPU と内蔵ローカルLLM（Qwen3-4B 等）を標準内包し、言い淀み・言い直し補正、アプリ別の敬語・トーン適応、選択テキストの音声編集コマンド（Right Alt + Space）、リアルタイム翻訳（Right Alt + T）、音声Web検索（Right Alt + G）＆ Ctrl+K 横断検索まで超高速に処理します。
+無操作時は自動スリープして待機時VRAM消費 0MB を実現。起動時の自動差分アップデートも永久無料です。`,
+    features: [
+      '完全無料 ¥0（個人・法人商用利用OK）：文字数制限・試用期限・アカウント登録・広告一切なし、全機能＆自動差分更新が永久無料',
+      '100% PC内ローカル完結（音声データ送信ゼロ）：Faster-Whisper GPU＋内蔵ローカルLLM (Qwen3-4B) で最短196ms〜整形＆待機時VRAM 0MB',
+      'アプリ別トーン自動適応＆前後文脈理解：Gmail敬語／Slack簡潔トーン／VS Code技術文脈へ自動最適化（パスワード欄は完全除外）',
+      '音声編集コマンド (Right Alt + Space) ＆ リアルタイム翻訳 (Right Alt + T)：選択部分のその場書き換え・新規ドラフト・オフライン翻訳対応',
+      '音声Web検索 (Right Alt + G) ＆ Ctrl+K 横断検索：出典リンク付きローカルAI要約＆履歴・辞書・スニペット横断検索（シークレット時は外部検索を完全遮断）',
+      '個人辞書・音声スニペット・ライト＆ダークテーマ・日英UI切替・オフライン動作対応'
+    ],
+    gallery: [
+      { src: 'assets/img/optimized/lampvoice/feature_graphic.webp', thumb: 'assets/img/optimized/lampvoice/feature_graphic_thumb.webp', caption: '公式キービジュアル：LampVoice v2.3.0（完全無料・100%ローカルAI音声入力）' },
+      { src: 'assets/img/optimized/lampvoice/screen_01_home.webp', thumb: 'assets/img/optimized/lampvoice/screen_01_home_thumb.webp', caption: '① ホームダッシュボード：入力速度統計・クイックショートカット・Studio LampKeep案内' },
+      { src: 'assets/img/optimized/lampvoice/screen_02_ai_sandbox.webp', thumb: 'assets/img/optimized/lampvoice/screen_02_ai_sandbox_thumb.webp', caption: '② ライブ AI プレイグラウンド：言い直し・フィラー自動整形（Local LLM 258ms）' },
+      { src: 'assets/img/optimized/lampvoice/screen_03_web_search.webp', thumb: 'assets/img/optimized/lampvoice/screen_03_web_search_thumb.webp', caption: '③ Ctrl+K 横断検索＆音声Web検索：出典リンク付きローカルLLM要約' },
+      { src: 'assets/img/optimized/lampvoice/screen_04_free_edition_dark.webp', thumb: 'assets/img/optimized/lampvoice/screen_04_free_edition_dark_thumb.webp', caption: '④ 完全無料エディション＆自動差分アップデートセンター（Darkテーマ）' },
+      { src: 'assets/img/optimized/lampvoice/screen_05_free_edition_light.webp', thumb: 'assets/img/optimized/lampvoice/screen_05_free_edition_light_thumb.webp', caption: '⑤ 完全無料エディション＆自動アップデート設定（Lightテーマ）' }
+    ],
+    links: [
+      { text: 'Windows版を無料ダウンロード (v2.3.0)', url: 'https://github.com/LampKeeper2026/LampVoice-Releases/releases/latest/download/LampVoice_Setup_v2.3.0.exe', isExternal: true },
+      { text: 'LampVoice 特設公式サイト', url: 'lampvoice/index.html', isExternal: false },
+      { text: '公式PVを視聴 (YouTube)', url: 'https://www.youtube.com/watch?v=m2CF12iArV0', isExternal: true, isSecondary: true },
+      { text: 'GitHub Releases (更新履歴)', url: 'https://github.com/LampKeeper2026/LampVoice-Releases/releases/latest', isExternal: true, isSecondary: true },
+      { text: 'プライバシーポリシー・利用規約', url: 'lampvoice-privacy.html', isExternal: false, isSecondary: true }
+    ]
+  },
+
   blockdrop: {
     title: 'LampDrop：混沌迷宮の蒼き灯火',
     subtitle: 'LampDrop: Chaos Labyrinth ― 暗闇を切り裂く、蒼き刃と魔導ランタンの共鳴',

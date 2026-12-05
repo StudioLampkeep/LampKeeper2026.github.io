@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Studio LampKeep (蒼灯機関) - 公式Webサイト | インディーゲーム＆アプリ開発</title>
 
-  <meta name="description" content="Studio LampKeep (蒼灯機関) の公式ポータルサイト。公開中の『LampDrop：混沌迷宮の蒼き灯火』『源氏物語＆青空文庫AI朗読』に加え、開発中・先行テスト中の『Prince of Chaos: Hack & Slash』『パパの駐車道場』『Prince of Chaos』をご紹介しています。">
-  <meta name="keywords" content="Studio LampKeep, 蒼灯機関, LampDrop, 源氏物語＆青空文庫AI朗読, Prince of Chaos Hack and Slash, パパの駐車道場, Prince of Chaos, インディーゲーム, Androidアプリ">
+  <meta name="description" content="Studio LampKeep (蒼灯機関) の公式ポータルサイト。公開中のWindows完全無料ローカルAI音声入力『LampVoice』・『LampDrop：混沌迷宮の蒼き灯火』・『源氏物語＆青空文庫AI朗読』に加え、開発中・先行テスト中の『Prince of Chaos: Hack & Slash』『パパの駐車道場』『Prince of Chaos』をご紹介しています。">
+  <meta name="keywords" content="Studio LampKeep, 蒼灯機関, LampVoice, ローカルAI音声入力, LampDrop, 源氏物語＆青空文庫AI朗読, Prince of Chaos Hack and Slash, パパの駐車道場, Prince of Chaos, インディーゲーム, Windowsアプリ, Androidアプリ">
 
   <!-- OGP & Canonical -->
   <link rel="canonical" href="https://studiolampkeep.github.io/LampKeeper2026.github.io/">
@@ -21,15 +21,65 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "Studio LampKeep (蒼灯機関)",
-    "url": "https://studiolampkeep.github.io/LampKeeper2026.github.io/",
-    "logo": "https://studiolampkeep.github.io/LampKeeper2026.github.io/assets/img/brand/logo.png",
-    "email": "hosokawamamoru.mh@gmail.com",
-    "sameAs": [
-      "https://www.youtube.com/@StudioLampkeep",
-      "https://www.youtube.com/channel/UC94IVnhW44LmIG2r6elk6pg",
-      "https://github.com/StudioLampkeep"
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "Studio LampKeep (蒼灯機関)",
+        "url": "https://studiolampkeep.github.io/LampKeeper2026.github.io/",
+        "logo": "https://studiolampkeep.github.io/LampKeeper2026.github.io/assets/img/brand/logo.png",
+        "email": "hosokawamamoru.mh@gmail.com",
+        "sameAs": [
+          "https://www.youtube.com/@StudioLampkeep",
+          "https://www.youtube.com/channel/UC94IVnhW44LmIG2r6elk6pg",
+          "https://github.com/StudioLampkeep",
+          "https://github.com/LampKeeper2026/LampVoice-Releases"
+        ]
+      },
+      {
+        "@type": "ItemList",
+        "name": "Studio LampKeep Released Software & Games",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "LampVoice",
+              "softwareVersion": "2.3.0",
+              "operatingSystem": "Windows 11, Windows 10 (64-bit)",
+              "applicationCategory": "UtilitiesApplication",
+              "url": "https://studiolampkeep.github.io/LampKeeper2026.github.io/lampvoice/",
+              "downloadUrl": "https://github.com/LampKeeper2026/LampVoice-Releases/releases/latest/download/LampVoice_Setup_v2.3.0.exe",
+              "offers": {
+                "@type": "Offer",
+                "price": "0",
+                "priceCurrency": "JPY"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "VideoGame",
+              "name": "LampDrop：混沌迷宮の蒼き灯火",
+              "operatingSystem": "Android",
+              "url": "https://studiolampkeep.github.io/LampKeeper2026.github.io/lampdrop/"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "源氏物語＆青空文庫AI朗読",
+              "operatingSystem": "Android",
+              "applicationCategory": "BooksApplication",
+              "url": "https://studiolampkeep.github.io/LampKeeper2026.github.io/novel-ai-reader/"
+            }
+          }
+        ]
+      }
     ]
   }
   </script>
@@ -43,8 +93,9 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Space+Grotesk:wght@700&display=swap" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Space+Grotesk:wght@700&display=swap"></noscript>
 
+  <link rel="preload" as="image" href="assets/img/optimized/lampvoice/feature_graphic.webp" type="image/webp">
   <link rel="preload" as="image" href="assets/img/optimized/blockdrop/feature_graphic.webp" type="image/webp">
-  <link rel="stylesheet" href="css/style.css?v=3.3">
+  <link rel="stylesheet" href="css/style.css?v=3.4">
 </head>
 <body>
 
@@ -99,7 +150,7 @@
               <span class="gradient-text">熱狂の世界へ</span>
             </h1>
             <p class="hero-lead">
-              本格アーケードパズル×迷宮RPG、3大古典（『源氏物語』『竹取物語』『平家物語』）に声と絵巻を宿すAI朗読アプリ、
+              完全無料のWindows向け100%ローカルAI音声入力『LampVoice』、本格アーケードパズル×迷宮RPG『LampDrop』、3大古典（『源氏物語』『竹取物語』『平家物語』）に声と絵巻を宿すAI朗読アプリ、
               そして開発中・先行テスト中の3DハクスラRPGや駐車練習シミュレーターまで。
               手触りの心地よさと独自の世界観にこだわる、Studio LampKeep の公式ポータルです。
             </p>
@@ -118,7 +169,7 @@
 
             <div class="hero-stats-bar">
               <div class="stat-item">
-                <div class="stat-number accent-live">2</div>
+                <div class="stat-number accent-live">3</div>
                 <div class="stat-label">Released Apps</div>
               </div>
               <div class="stat-item">
@@ -132,18 +183,18 @@
             </div>
           </div>
 
-          <!-- Right: Floating Showcase Deck (Top 3 Featured Highlights) -->
+          <!-- Right: Floating Showcase Deck (Top 3 Live Featured Highlights) -->
           <div class="hero-deck-wrapper" aria-label="注目タイトルのプレビュー">
             <div class="deck-glow-ambient" aria-hidden="true"></div>
 
-            <!-- Card 1: Prince of Chaos: Hack & Slash (NEW Closed Testing) -->
-            <a href="#work-pochackslash" class="deck-card card-hackslash" data-open-modal="pochackslash">
-              <img src="assets/img/optimized/poc-hackslash/feature_graphic.webp" alt="Prince of Chaos: Hack &amp; Slash" class="deck-thumb" width="480" height="270" decoding="async" fetchpriority="high">
+            <!-- Card 1: LampVoice (NEW Windows Free Edition) -->
+            <a href="#work-lampvoice" class="deck-card card-lampvoice" data-open-modal="lampvoice">
+              <img src="assets/img/optimized/lampvoice/feature_graphic.webp" alt="LampVoice｜完全無料・100%ローカルAI音声入力" class="deck-thumb" width="480" height="270" decoding="async" fetchpriority="high">
               <div class="deck-meta">
-                <span class="deck-tag" style="color:#fb7185; border-color:rgba(244,63,94,0.5);">3D Hack &amp; Slash</span>
-                <span class="deck-platform" style="color:#7dd3fc;">🧪 先行テスト中</span>
+                <span class="deck-tag" style="color:var(--lamp-cyan-core); border-color:rgba(34,230,255,0.5);">Local AI Voice</span>
+                <span class="deck-platform" style="color:#6ee7b7;">● 無料公開中</span>
               </div>
-              <div class="deck-title">Prince of Chaos: Hack &amp; Slash</div>
+              <div class="deck-title">LampVoice (Windows)</div>
             </a>
 
             <!-- Card 2: LampDrop -->
@@ -168,10 +219,15 @@
           </div>
         </div>
 
-        <!-- Quick Jump Lineup Strip (All 5 Titles at a Glance) -->
-        <div class="hero-lineup-strip" aria-label="全5タイトル クイックアクセス">
-          <span class="lineup-strip-label">ALL 5 TITLES</span>
+        <!-- Quick Jump Lineup Strip (All 6 Titles at a Glance) -->
+        <div class="hero-lineup-strip" aria-label="全6タイトル クイックアクセス">
+          <span class="lineup-strip-label">ALL 6 TITLES</span>
           <div class="lineup-chips">
+            <a href="#work-lampvoice" class="lineup-chip">
+              <img src="assets/img/optimized/lampvoice/icon.webp" alt="" width="24" height="24" decoding="async">
+              <span class="chip-dot live" title="公開中"></span>
+              <span>LampVoice</span>
+            </a>
             <a href="#work-lampdrop" class="lineup-chip">
               <img src="assets/img/optimized/blockdrop/icon.webp" alt="" width="24" height="24" decoding="async">
               <span class="chip-dot live" title="公開中"></span>
@@ -215,17 +271,17 @@
           <span class="section-tag">Featured Works</span>
           <h2 class="section-title">公開中 ＆ 開発中タイトル</h2>
           <p class="section-desc">
-            指先に馴染む手触りと、心に残る世界観。Google Play で公開中のタイトルから、クローズドテスト配信中・鋭意製作中の新作まで一挙にご紹介します。
+            指先に馴染む手触りと、心に残る世界観。Windows 完全無料ローカルAIアプリや Google Play 公開中のタイトルから、クローズドテスト配信中・鋭意製作中の新作まで一挙にご紹介します。
           </p>
         </div>
 
         <!-- Filter Bar with Accurate Counts -->
         <div class="filter-bar" role="tablist" aria-label="作品カテゴリー絞り込み">
           <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">
-            すべて <span class="filter-count">5</span>
+            すべて <span class="filter-count">6</span>
           </button>
           <button class="filter-btn" data-filter="released" role="tab" aria-selected="false">
-            ● 公開中 <span class="filter-count">2</span>
+            ● 公開中 <span class="filter-count">3</span>
           </button>
           <button class="filter-btn" data-filter="wip" role="tab" aria-selected="false">
             🚧 開発中・テスト中 <span class="filter-count">3</span>
@@ -234,7 +290,7 @@
             ゲーム <span class="filter-count">4</span>
           </button>
           <button class="filter-btn" data-filter="app" role="tab" aria-selected="false">
-            ツール・AI <span class="filter-count">2</span>
+            ツール・AI <span class="filter-count">3</span>
           </button>
         </div>
 
@@ -242,11 +298,86 @@
 
           <!-- Group 1: Released -->
           <div class="works-group-label live" data-group="released">
-            <span>✦ 公開中タイトル — LIVE ON GOOGLE PLAY</span>
+            <span>✦ 公開中タイトル — LIVE ON WINDOWS &amp; GOOGLE PLAY</span>
           </div>
 
-          <!-- Project 1: LampDrop (Released) -->
-          <article id="work-lampdrop" class="work-card theme-pink reveal" data-category="game released">
+          <!-- Project 1: LampVoice (Released - Windows Freeware) -->
+          <article id="work-lampvoice" class="work-card theme-cyan reveal" data-category="app released">
+            <div class="work-visual">
+              <div class="work-visual-top">
+                <div class="work-visual-badges">
+                  <span class="badge-tag status-live">● 無料公開中 (v2.3.0)</span>
+                  <span class="badge-tag platform-windows">Windows 11/10</span>
+                  <span class="badge-tag">完全無料・100%ローカルAI</span>
+                </div>
+                <button class="work-zoom-btn" data-open-modal="lampvoice" aria-label="LampVoice の詳細・ギャラリーを開く">
+                  ⤢ 拡大
+                </button>
+              </div>
+              <div class="work-stage" data-open-modal="lampvoice">
+                <img src="assets/img/optimized/lampvoice/feature_graphic.webp" alt="LampVoice v2.3.0｜完全無料・100%ローカルAI音声入力" class="work-visual-main" loading="lazy" decoding="async">
+              </div>
+              <div class="work-visual-thumbs" aria-label="LampVoice スクリーンショット切替">
+                <img src="assets/img/optimized/lampvoice/feature_graphic_thumb.webp" alt="公式キービジュアル" data-src="assets/img/optimized/lampvoice/feature_graphic.webp" class="active" loading="lazy" decoding="async" width="68" height="44">
+                <img src="assets/img/optimized/lampvoice/screen_01_home_thumb.webp" alt="ホームダッシュボード" data-src="assets/img/optimized/lampvoice/screen_01_home.webp" loading="lazy" decoding="async" width="68" height="44">
+                <img src="assets/img/optimized/lampvoice/screen_02_ai_sandbox_thumb.webp" alt="ライブAIプレイグラウンド" data-src="assets/img/optimized/lampvoice/screen_02_ai_sandbox.webp" loading="lazy" decoding="async" width="68" height="44">
+                <img src="assets/img/optimized/lampvoice/screen_03_web_search_thumb.webp" alt="Ctrl+K横断検索＆Web要約" data-src="assets/img/optimized/lampvoice/screen_03_web_search.webp" loading="lazy" decoding="async" width="68" height="44">
+                <img src="assets/img/optimized/lampvoice/screen_04_free_edition_dark_thumb.webp" alt="完全無料版＆自動更新 Dark" data-src="assets/img/optimized/lampvoice/screen_04_free_edition_dark.webp" loading="lazy" decoding="async" width="68" height="44">
+                <img src="assets/img/optimized/lampvoice/screen_05_free_edition_light_thumb.webp" alt="完全無料版＆自動更新 Light" data-src="assets/img/optimized/lampvoice/screen_05_free_edition_light.webp" loading="lazy" decoding="async" width="68" height="44">
+              </div>
+            </div>
+
+            <div class="work-info">
+              <div>
+                <div class="work-category cyan">✦ Windows 11/10 向け 100%ローカルAI音声入力 × Faster-Whisper GPU × 内蔵ローカルLLM</div>
+                <div class="work-title-group">
+                  <img src="assets/img/optimized/lampvoice/icon.webp" alt="LampVoice Icon" class="work-app-icon" loading="lazy" decoding="async" width="48" height="48">
+                  <h3 class="work-title">LampVoice</h3>
+                </div>
+                <p class="work-subtitle">― 話すだけで、完璧な文章に。完全無料（個人・商用利用OK）v2.3.0 ―</p>
+                <p class="work-description">
+                  アカウント登録も月額課金も一切不要！<strong>完全無料 ¥0（個人・法人商用利用OK）</strong>で使える Windows 向け 100% ローカル AI 音声入力アプリ。
+                  <strong>Faster-Whisper GPU</strong> と内蔵ローカル LLM（<strong>Qwen3-4B</strong> 等）を標準内包し、音声データ外部送信ゼロのまま言い淀み補正・敬語調整・音声編集・リアルタイム翻訳・音声Web検索まで瞬時にこなします。
+                </p>
+
+                <ul class="work-features">
+                  <li>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span><strong>100%ローカル完結＆待機時 VRAM 0MB</strong>：音声・テキスト送信ゼロ（127.0.0.1完結）、NVIDIA CUDA / Vulkan / CPU 自動最適化＆自動スリープ</span>
+                  </li>
+                  <li>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span><strong>音声編集・リアルタイム翻訳・音声Web検索</strong>：<code>Right Alt + Space</code> 編集、<code>Right Alt + T</code> 翻訳、<code>Right Alt + G</code> ＆ <code>Ctrl+K</code> 横断検索</span>
+                  </li>
+                  <li>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span><strong>完全無料・自動差分アップデート永久無料</strong>：アカウント登録不要・台数制限なし・SHA-256検証済み軽量差分更新＆シークレットモード搭載</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="work-footer">
+                <a href="https://github.com/LampKeeper2026/LampVoice-Releases/releases/latest/download/LampVoice_Setup_v2.3.0.exe" class="btn-card-action btn-card-primary">
+                  無料ダウンロード (v2.3.0) ↓
+                </a>
+                <a href="lampvoice/index.html" class="btn-card-action btn-card-secondary">
+                  特設公式サイト ↗
+                </a>
+                <a href="https://www.youtube.com/watch?v=m2CF12iArV0" target="_blank" rel="noopener noreferrer" class="btn-card-action btn-card-youtube">
+                  🎬 公式PV ↗
+                </a>
+                <button class="btn-card-action btn-card-secondary" data-open-modal="lampvoice">
+                  詳細・ギャラリー
+                </button>
+                <a href="lampvoice-privacy.html" class="btn-card-ghost">
+                  プライバシー・規約
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: LampDrop (Released) -->
+          <article id="work-lampdrop" class="work-card reverse theme-pink reveal" data-category="game released">
             <div class="work-visual">
               <div class="work-visual-top">
                 <div class="work-visual-badges">
@@ -320,8 +451,8 @@
             </div>
           </article>
 
-          <!-- Project 2: Novel AI Reader (Released) -->
-          <article id="work-novelreader" class="work-card reverse theme-purple reveal" data-category="app released">
+          <!-- Project 3: Novel AI Reader (Released) -->
+          <article id="work-novelreader" class="work-card theme-purple reveal" data-category="app released">
             <div class="work-visual">
               <div class="work-visual-top">
                 <div class="work-visual-badges">
@@ -650,6 +781,25 @@
         <div class="videos-grid">
           <article class="video-showcase-card reveal">
             <div class="video-frame-wrap">
+              <button class="yt-facade" type="button" data-yt-id="m2CF12iArV0" data-yt-title="【公式PV】LampVoice｜完全無料・100%ローカルAI音声入力アプリ（Windows / 個人・商用OK）" aria-label="動画を再生：【公式PV】LampVoice｜完全無料・100%ローカルAI音声入力アプリ">
+                <img src="assets/img/optimized/lampvoice/pv_thumb.webp" alt="LampVoice 公式PV サムネイル" loading="lazy" decoding="async" width="960" height="540">
+                <div class="yt-facade-overlay">
+                  <span class="yt-play-btn" aria-hidden="true">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><polygon points="8 5 19 12 8 19 8 5"></polygon></svg>
+                  </span>
+                  <span class="yt-play-hint">クリックして再生</span>
+                </div>
+              </button>
+            </div>
+            <div class="video-showcase-body">
+              <span class="video-badge">NEW · LAMPVOICE OFFICIAL PV</span>
+              <h3>【公式PV】LampVoice｜完全無料・100%ローカルAI音声入力</h3>
+              <p>Windows 11/10 対応・完全無料（個人・商用OK）。Faster-Whisper GPU＋内蔵Qwen3-4B、音声編集・翻訳・音声Web検索・Ctrl+K横断検索を紹介する公式PV。</p>
+            </div>
+          </article>
+
+          <article class="video-showcase-card reveal">
+            <div class="video-frame-wrap">
               <button class="yt-facade" type="button" data-yt-id="hOTzv1ojSjA" data-yt-title="【公式PV】LampDrop：混沌迷宮の蒼き灯火｜実機プレイ＆MV公式トレーラー" aria-label="動画を再生：【公式PV】LampDrop：混沌迷宮の蒼き灯火">
                 <img src="https://i.ytimg.com/vi/hOTzv1ojSjA/hqdefault.jpg" alt="LampDrop 公式PV サムネイル" loading="lazy" decoding="async" width="480" height="360">
                 <div class="yt-facade-overlay">
@@ -767,6 +917,9 @@
           <a href="https://www.youtube.com/@StudioLampkeep" target="_blank" rel="noopener noreferrer" class="btn-youtube-accent">
             <span>▶</span> Studio LampKeep 公式YouTubeチャンネル (@StudioLampkeep) ↗
           </a>
+          <a href="https://www.youtube.com/playlist?list=PLC1SS_ldlDGU" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+            <span>🎙️</span> LampVoice 再生リスト ↗
+          </a>
           <a href="https://www.youtube.com/playlist?list=PLKiFcEdlrty4" target="_blank" rel="noopener noreferrer" class="btn-secondary">
             <span>🎮</span> LampDrop 再生リスト ↗
           </a>
@@ -848,6 +1001,22 @@
         </div>
 
         <div class="policy-cards">
+          <!-- Policy 0: LampVoice -->
+          <div class="policy-card reveal">
+            <div class="policy-card-top">
+              <span class="policy-badge live">● 公開中 / Windows 11・10</span>
+              <h3>LampVoice (v2.3.0)</h3>
+              <p>
+                完全無料・100%ローカルAI音声入力アプリ『LampVoice』のプライバシーポリシーおよびフリーウェア利用規約（個人・商用利用OK・音声送信ゼロ）を明記しています。
+              </p>
+            </div>
+            <div class="policy-links-row">
+              <a href="lampvoice-privacy.html" class="policy-link-btn">プライバシー・規約 ↗</a>
+              <a href="lampvoice/index.html" class="policy-link-pill accent">特設サイト ↗</a>
+              <a href="https://github.com/LampKeeper2026/LampVoice-Releases/releases/latest" target="_blank" rel="noopener noreferrer" class="policy-link-pill">GitHub Releases ↗</a>
+            </div>
+          </div>
+
           <!-- Policy 1: LampDrop -->
           <div class="policy-card reveal">
             <div class="policy-card-top">
@@ -963,6 +1132,7 @@
 
         <ul class="footer-links">
           <li><a href="#works">Works</a></li>
+          <li><a href="lampvoice/index.html">LampVoice</a></li>
           <li><a href="#wip-projects">In Dev</a></li>
           <li><a href="#videos">YouTube</a></li>
           <li><a href="#about">About</a></li>
@@ -1014,6 +1184,6 @@
     </a>
   </nav>
 
-  <script src="js/main.js?v=3.3" defer></script>
+  <script src="js/main.js?v=3.4" defer></script>
 </body>
 </html>

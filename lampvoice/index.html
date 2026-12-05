@@ -1,0 +1,1671 @@
+<!DOCTYPE html>
+<html lang="ja" data-lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>LampVoice v2.3.0｜完全無料・100%ローカルAI音声入力 (Windows) | Studio LampKeep (蒼灯機関)</title>
+    <meta name="description" content="完全無料（個人・商用利用OK）・アカウント登録不要・音声データ外部送信ゼロのWindows向け100%ローカルAI音声入力アプリ『LampVoice v2.3.0』。Faster-Whisper GPU＋内蔵ローカルLLM (Qwen3-4B) で言い淀み補正・敬語調整・音声編集・リアルタイム翻訳・音声Web検索＆Ctrl+K検索までPC内で完結。">
+    <meta name="keywords" content="LampVoice, ローカルAI音声入力, Windows 音声入力, 無料 音声入力, Faster-Whisper, Qwen3, ローカルLLM, オフライン音声認識, 音声Web検索, Studio LampKeep, 蒼灯機関">
+    <link rel="canonical" href="https://studiolampkeep.github.io/LampKeeper2026.github.io/lampvoice/">
+    <link rel="icon" type="image/png" href="../assets/img/lampvoice/icon.png">
+    <link rel="apple-touch-icon" href="../assets/img/lampvoice/icon.png">
+    <meta name="theme-color" content="#04070e">
+
+    <!-- Open Graph / Twitter Card -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Studio LampKeep (蒼灯機関)">
+    <meta property="og:url" content="https://studiolampkeep.github.io/LampKeeper2026.github.io/lampvoice/">
+    <meta property="og:title" content="LampVoice v2.3.0｜完全無料・100%ローカルAI音声入力 (Windows) | Studio LampKeep">
+    <meta property="og:description" content="話すだけで、完璧な文章に。完全無料（個人・商用OK）・音声送信ゼロのWindows向けローカルAI音声入力アプリ。Faster-Whisper＋内蔵Qwen3-4B、音声編集・翻訳・音声Web検索・自動差分更新まで永久無料。">
+    <meta property="og:image" content="https://studiolampkeep.github.io/LampKeeper2026.github.io/assets/img/lampvoice/feature_graphic.png">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="og:locale:alternate" content="en_US">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="LampVoice v2.3.0｜完全無料・100%ローカルAI音声入力 (Windows)">
+    <meta name="twitter:description" content="¥0 完全無料（個人・商用OK）・音声データ外部送信ゼロ・Faster-Whisper GPU＋内蔵ローカルLLM (Qwen3-4B)。">
+    <meta name="twitter:image" content="https://studiolampkeep.github.io/LampKeeper2026.github.io/assets/img/lampvoice/feature_graphic.png">
+
+    <!-- Structured Data (SoftwareApplication + VideoObject JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "LampVoice",
+          "alternateName": ["LampVoice v2.3.0", "LampVoice 100% Free Edition"],
+          "description": "100% free (personal and commercial use OK), 100% local on-device AI voice input software for Windows 11/10 featuring bundled Faster-Whisper GPU and local LLM (Qwen3-4B), voice edit commands, real-time translation, opt-in voice Web search, Ctrl+K global search, and forever-free automatic delta updates.",
+          "operatingSystem": "Windows 11, Windows 10 (64-bit)",
+          "applicationCategory": "UtilitiesApplication",
+          "softwareVersion": "2.3.0",
+          "inLanguage": ["ja", "en"],
+          "url": "https://studiolampkeep.github.io/LampKeeper2026.github.io/lampvoice/",
+          "downloadUrl": "https://github.com/LampKeeper2026/LampVoice-Releases/releases/latest/download/LampVoice_Setup_v2.3.0.exe",
+          "releaseNotes": "https://github.com/LampKeeper2026/LampVoice-Releases/releases/latest",
+          "image": "https://studiolampkeep.github.io/LampKeeper2026.github.io/assets/img/lampvoice/feature_graphic.png",
+          "screenshot": [
+            "https://studiolampkeep.github.io/LampKeeper2026.github.io/assets/img/lampvoice/screen_01_home.png",
+            "https://studiolampkeep.github.io/LampKeeper2026.github.io/assets/img/lampvoice/screen_02_ai_sandbox.png",
+            "https://studiolampkeep.github.io/LampKeeper2026.github.io/assets/img/lampvoice/screen_03_web_search.png",
+            "https://studiolampkeep.github.io/LampKeeper2026.github.io/assets/img/lampvoice/screen_04_free_edition_dark.png",
+            "https://studiolampkeep.github.io/LampKeeper2026.github.io/assets/img/lampvoice/screen_05_free_edition_light.png"
+          ],
+          "author": {
+            "@type": "Organization",
+            "name": "Studio LampKeep (蒼灯機関)",
+            "url": "https://studiolampkeep.github.io/LampKeeper2026.github.io/",
+            "email": "hosokawamamoru.mh@gmail.com",
+            "sameAs": [
+              "https://www.youtube.com/@StudioLampkeep",
+              "https://www.youtube.com/channel/UC94IVnhW44LmIG2r6elk6pg",
+              "https://github.com/StudioLampkeep"
+            ]
+          },
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "JPY",
+            "availability": "https://schema.org/InStock",
+            "description": "100% Free Forever for personal and commercial use. No account required, no feature limits, free automatic delta updates."
+          }
+        },
+        {
+          "@type": "VideoObject",
+          "name": "【公式PV】LampVoice｜完全無料・100%ローカルAI音声入力アプリ（Windows / 個人・商用OK）",
+          "description": "Studio LampKeep（蒼灯機関）が完全無料で公開するWindows向け100%ローカルAI音声入力アプリ『LampVoice v2.3.0』公式プロモーションビデオ。Faster-Whisper GPU＋内蔵ローカルLLM (Qwen3-4B) による自動整形、音声編集コマンド、リアルタイム翻訳、音声Web検索・Ctrl+K検索を紹介。",
+          "thumbnailUrl": [
+            "https://i.ytimg.com/vi/m2CF12iArV0/maxresdefault.jpg",
+            "https://i.ytimg.com/vi/m2CF12iArV0/hqdefault.jpg",
+            "https://studiolampkeep.github.io/LampKeeper2026.github.io/assets/img/lampvoice/feature_graphic.png"
+          ],
+          "uploadDate": "2026-12-06T00:20:00+09:00",
+          "duration": "PT45S",
+          "contentUrl": "https://www.youtube.com/watch?v=m2CF12iArV0",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/m2CF12iArV0",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Studio LampKeep (蒼灯機関)",
+            "url": "https://studiolampkeep.github.io/LampKeeper2026.github.io/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://studiolampkeep.github.io/LampKeeper2026.github.io/assets/img/brand/logo.png"
+            }
+          }
+        }
+      ]
+    }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Space+Grotesk:wght@600;700&display=swap" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Space+Grotesk:wght@600;700&display=swap"></noscript>
+
+    <style>
+        /* Studio LampKeep Official Design System — LampVoice v2.3.0 Obsidian & Mystic Cyan */
+        :root {
+            --bg-abyss: #04070e;
+            --bg-deep: #070d18;
+            --surface: rgba(12, 19, 34, 0.90);
+            --surface-solid: #0c1424;
+            --surface-elevated: #111c32;
+            --border-subtle: rgba(255, 255, 255, 0.10);
+            --border-cyan: rgba(34, 230, 255, 0.36);
+            --text-pure: #f8fafc;
+            --text-silver: #cbd5e1;
+            --text-muted: #94a3b8;
+            --cyan: #22e6ff;
+            --sky: #38bdf8;
+            --cyan-deep: #0284c7;
+            --violet: #a855f7;
+            --emerald: #34d399;
+            --gold: #e5c158;
+            --rose: #fb7185;
+            --font-display: 'Cinzel', 'Hiragino Mincho ProN', 'Yu Mincho', serif;
+            --font-spec: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            --font-base: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', 'Yu Gothic UI', 'Meiryo', sans-serif;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; color-scheme: dark; overflow-x: clip; }
+        body {
+            font-family: var(--font-base);
+            background: var(--bg-abyss);
+            background-image:
+                radial-gradient(ellipse 65% 42% at 15% 8%, rgba(34, 230, 255, 0.14), transparent 58%),
+                radial-gradient(ellipse 52% 40% at 86% 24%, rgba(168, 85, 247, 0.12), transparent 56%),
+                radial-gradient(ellipse 50% 42% at 50% 88%, rgba(52, 211, 153, 0.08), transparent 60%);
+            color: var(--text-pure);
+            line-height: 1.75;
+            min-height: 100vh;
+            overflow-x: clip;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        a { color: inherit; text-decoration: none; }
+        img { max-width: 100%; height: auto; display: block; }
+        button { font-family: inherit; cursor: pointer; border: none; background: none; }
+        section[id] { scroll-margin-top: 84px; }
+
+        .wrap { max-width: 1140px; margin: 0 auto; padding: 0 20px 76px; }
+
+        /* Sticky Header */
+        .topbar-wrap {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(4, 7, 14, 0.88);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            margin-bottom: 28px;
+        }
+        .topbar {
+            max-width: 1140px;
+            margin: 0 auto;
+            padding: 13px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+        .brand-back {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--gold);
+            font-weight: 800;
+            font-size: 0.92rem;
+            letter-spacing: 0.03em;
+            white-space: nowrap;
+        }
+        .brand-back:hover { color: #ffffff; }
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            flex-wrap: wrap;
+            font-size: 0.88rem;
+        }
+        .nav-links a { color: var(--text-silver); font-weight: 600; transition: color 0.2s ease; }
+        .nav-links a:hover { color: var(--cyan); }
+        .topbar-actions {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+        .lang-toggle {
+            display: inline-flex;
+            align-items: center;
+            padding: 3px;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(34, 230, 255, 0.34);
+        }
+        .lang-opt {
+            padding: 4px 11px;
+            border-radius: 999px;
+            font-size: 0.78rem;
+            font-weight: 700;
+            color: var(--text-muted);
+            transition: background-color 0.2s ease, color 0.2s ease;
+        }
+        .lang-opt.is-active {
+            background: var(--cyan);
+            color: #04070e;
+        }
+        .btn-top-dl {
+            padding: 7px 15px;
+            border-radius: 999px;
+            background: linear-gradient(135deg, var(--cyan), var(--cyan-deep));
+            color: #04070e;
+            font-weight: 800;
+            font-size: 0.82rem;
+            white-space: nowrap;
+            box-shadow: 0 4px 16px rgba(34, 230, 255, 0.32);
+            transition: transform 0.2s ease;
+        }
+        .btn-top-dl:hover { transform: translateY(-1px); }
+
+        /* Hero Panel */
+        .hero {
+            background: var(--surface);
+            border: 1px solid var(--border-cyan);
+            border-radius: 24px;
+            padding: 38px 34px;
+            box-shadow: 0 24px 62px rgba(0, 0, 0, 0.76), 0 0 38px rgba(34, 230, 255, 0.08);
+            position: relative;
+            overflow: hidden;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; height: 4px;
+            background: linear-gradient(90deg, var(--cyan), var(--sky), var(--violet), var(--gold));
+        }
+        .pill-row { display: flex; flex-wrap: wrap; gap: 9px; margin-bottom: 18px; }
+        .pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 5px 13px;
+            border-radius: 999px;
+            font-size: 0.78rem;
+            font-weight: 700;
+            background: rgba(34, 230, 255, 0.12);
+            border: 1px solid rgba(34, 230, 255, 0.44);
+            color: #7eeeff;
+        }
+        .pill.free {
+            background: rgba(16, 185, 129, 0.18);
+            border-color: rgba(52, 211, 153, 0.56);
+            color: #6ee7b7;
+        }
+        .pill.violet {
+            background: rgba(168, 85, 247, 0.18);
+            border-color: rgba(192, 132, 252, 0.48);
+            color: #e9d5ff;
+        }
+        .pill.gold {
+            background: rgba(229, 193, 88, 0.14);
+            border-color: rgba(229, 193, 88, 0.45);
+            color: var(--gold);
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.08fr 0.92fr;
+            gap: 32px;
+            align-items: start;
+        }
+        .hero-header {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            margin-bottom: 16px;
+        }
+        .hero-icon {
+            width: 74px;
+            height: 74px;
+            border-radius: 18px;
+            border: 2px solid rgba(34, 230, 255, 0.52);
+            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.65), 0 0 24px rgba(34, 230, 255, 0.25);
+            flex-shrink: 0;
+        }
+        .hero-title {
+            font-size: clamp(1.65rem, 3.2vw, 2.35rem);
+            line-height: 1.24;
+            font-weight: 800;
+            color: #ffffff;
+        }
+        .hero-title-sub {
+            display: block;
+            font-size: 0.54em;
+            font-weight: 700;
+            color: var(--cyan);
+            margin-top: 4px;
+        }
+        .hero-lead {
+            color: var(--text-silver);
+            font-size: 0.98rem;
+            line-height: 1.8;
+            margin-bottom: 22px;
+        }
+        .cta-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 11px;
+            margin-bottom: 18px;
+        }
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 12px 22px;
+            border-radius: 12px;
+            font-weight: 700;
+            font-size: 0.93rem;
+            transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+        }
+        .btn:hover { transform: translateY(-2px); }
+        .btn-primary {
+            background: linear-gradient(135deg, var(--cyan) 0%, var(--sky) 60%, var(--cyan-deep) 100%);
+            color: #04070e;
+            box-shadow: 0 8px 24px rgba(34, 230, 255, 0.34);
+        }
+        .btn-primary:hover { box-shadow: 0 12px 30px rgba(34, 230, 255, 0.5); }
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(34, 230, 255, 0.38);
+            color: var(--text-pure);
+        }
+        .btn-secondary:hover { background: rgba(34, 230, 255, 0.14); border-color: var(--cyan); }
+        .btn-yt {
+            background: rgba(239, 68, 68, 0.15);
+            border: 1px solid rgba(248, 113, 113, 0.5);
+            color: #fecaca;
+        }
+        .btn-yt:hover { background: rgba(239, 68, 68, 0.28); color: #ffffff; }
+
+        .hero-meta-note {
+            font-size: 0.82rem;
+            color: var(--text-muted);
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px 16px;
+        }
+        .hero-meta-note a { color: #7eeeff; text-decoration: underline; }
+
+        /* Interactive Live Dictation Demo Card */
+        .demo-card {
+            background: rgba(7, 13, 25, 0.96);
+            border: 1px solid rgba(34, 230, 255, 0.30);
+            border-radius: 18px;
+            overflow: hidden;
+            box-shadow: 0 18px 44px rgba(0, 0, 0, 0.65);
+        }
+        .demo-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 11px 16px;
+            background: rgba(255, 255, 255, 0.04);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            font-family: var(--font-spec);
+            font-size: 0.74rem;
+            font-weight: 700;
+            color: var(--cyan);
+            letter-spacing: 0.05em;
+        }
+        .demo-dots { display: flex; gap: 6px; }
+        .demo-dots span { width: 9px; height: 9px; border-radius: 50%; background: rgba(255, 255, 255, 0.22); }
+        .demo-dots span:first-child { background: #fb7185; }
+        .demo-dots span:nth-child(2) { background: #fbbf24; }
+        .demo-dots span:nth-child(3) { background: #34d399; }
+        .demo-tabs {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 6px;
+            padding: 12px 14px 4px;
+        }
+        .demo-tab {
+            padding: 7px 10px;
+            border-radius: 9px;
+            font-size: 0.78rem;
+            font-weight: 700;
+            color: var(--text-muted);
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: all 0.2s ease;
+            text-align: center;
+        }
+        .demo-tab.is-active {
+            background: rgba(34, 230, 255, 0.16);
+            border-color: rgba(34, 230, 255, 0.62);
+            color: #ffffff;
+        }
+        .demo-body { padding: 12px 14px 14px; display: flex; flex-direction: column; gap: 10px; }
+        .demo-bubble {
+            padding: 12px 14px;
+            border-radius: 12px;
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.09);
+        }
+        .demo-bubble.polished {
+            background: rgba(34, 230, 255, 0.08);
+            border-color: rgba(34, 230, 255, 0.38);
+        }
+        .demo-bubble-label {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.72rem;
+            font-weight: 700;
+            color: var(--text-muted);
+            margin-bottom: 6px;
+        }
+        .demo-kbd {
+            font-family: var(--font-spec);
+            padding: 2px 7px;
+            border-radius: 5px;
+            background: rgba(34, 230, 255, 0.14);
+            border: 1px solid rgba(34, 230, 255, 0.36);
+            color: #7eeeff;
+            font-size: 0.7rem;
+        }
+        .demo-text {
+            font-size: 0.88rem;
+            line-height: 1.62;
+            color: #f8fafc;
+            white-space: pre-line;
+        }
+        .demo-pipe {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            font-family: var(--font-spec);
+            font-size: 0.74rem;
+            font-weight: 700;
+            color: #c084fc;
+        }
+        .demo-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 14px;
+            background: rgba(3, 6, 12, 0.82);
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            font-size: 0.74rem;
+            font-weight: 700;
+            color: var(--text-muted);
+        }
+        .demo-local {
+            color: #6ee7b7;
+            background: rgba(16, 185, 129, 0.14);
+            border: 1px solid rgba(52, 211, 153, 0.4);
+            padding: 2px 9px;
+            border-radius: 999px;
+        }
+
+        /* Trust Strip */
+        .trust-strip {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 14px;
+            margin-top: 26px;
+            padding-top: 22px;
+            border-top: 1px solid rgba(255, 255, 255, 0.10);
+        }
+        .trust-item {
+            background: rgba(6, 11, 22, 0.76);
+            border: 1px solid rgba(255, 255, 255, 0.09);
+            border-radius: 14px;
+            padding: 14px 16px;
+            text-align: center;
+        }
+        .trust-val {
+            font-family: var(--font-spec);
+            font-size: 1.55rem;
+            font-weight: 800;
+            color: var(--cyan);
+            line-height: 1.2;
+        }
+        .trust-val.emerald { color: var(--emerald); }
+        .trust-lbl { font-size: 0.78rem; color: var(--text-silver); margin-top: 4px; line-height: 1.45; }
+
+        /* Section Box */
+        .panel-box {
+            margin-top: 30px;
+            background: var(--surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: 22px;
+            padding: 32px 30px;
+            box-shadow: 0 18px 42px rgba(0, 0, 0, 0.56);
+        }
+        .panel-box.accent-cyan { border-color: rgba(34, 230, 255, 0.30); }
+        .panel-box.accent-violet { border-color: rgba(168, 85, 247, 0.30); }
+        .panel-box.accent-emerald { border-color: rgba(52, 211, 153, 0.30); }
+
+        .sec-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 18px;
+        }
+        .sec-eyebrow {
+            font-family: var(--font-spec);
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--cyan);
+            margin-bottom: 5px;
+        }
+        .sec-title {
+            font-size: clamp(1.25rem, 2.4vw, 1.65rem);
+            font-weight: 800;
+            color: #ffffff;
+            line-height: 1.3;
+        }
+        .sec-desc {
+            color: var(--text-silver);
+            font-size: 0.93rem;
+            margin-bottom: 20px;
+            max-width: 820px;
+        }
+
+        /* Official YouTube PV Player */
+        .pv-layout {
+            display: grid;
+            grid-template-columns: 1.35fr 0.65fr;
+            gap: 24px;
+            align-items: center;
+        }
+        .video-frame-wrap {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            background: #03060c;
+            border-radius: 16px;
+            overflow: hidden;
+            border: 1px solid rgba(34, 230, 255, 0.38);
+            box-shadow: 0 18px 44px rgba(0, 0, 0, 0.75);
+        }
+        .video-frame-wrap iframe {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+        .yt-facade {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            display: block;
+            padding: 0;
+            overflow: hidden;
+            cursor: pointer;
+        }
+        .yt-facade img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.35s ease, opacity 0.25s ease;
+            opacity: 0.92;
+        }
+        .yt-facade:hover img { transform: scale(1.03); opacity: 1; }
+        .yt-facade-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(4, 7, 14, 0.72) 0%, rgba(4, 7, 14, 0.14) 55%, rgba(4, 7, 14, 0.25) 100%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+        .yt-play-btn {
+            width: 72px;
+            height: 50px;
+            border-radius: 14px;
+            background: rgba(239, 68, 68, 0.94);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #ffffff;
+            box-shadow: 0 10px 28px rgba(0, 0, 0, 0.65);
+            transition: transform 0.2s ease, background-color 0.2s ease;
+        }
+        .yt-facade:hover .yt-play-btn { transform: scale(1.08); background: #ef4444; }
+        .yt-play-hint {
+            font-family: var(--font-spec);
+            font-size: 0.78rem;
+            font-weight: 700;
+            color: #ffffff;
+            padding: 4px 13px;
+            border-radius: 999px;
+            background: rgba(4, 7, 14, 0.78);
+            border: 1px solid rgba(255, 255, 255, 0.22);
+        }
+        .pv-info { display: flex; flex-direction: column; gap: 14px; }
+        .pv-badge {
+            align-self: flex-start;
+            padding: 4px 11px;
+            border-radius: 999px;
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.06em;
+            background: rgba(244, 63, 94, 0.16);
+            border: 1px solid rgba(251, 113, 133, 0.45);
+            color: #fda4af;
+        }
+        .pv-info h3 { font-size: 1.15rem; line-height: 1.4; color: #ffffff; }
+        .pv-info p { font-size: 0.89rem; color: var(--text-silver); line-height: 1.72; }
+        .pv-actions { display: flex; flex-direction: column; gap: 9px; margin-top: 4px; }
+
+        /* Feature Grid */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+        }
+        .feat-card {
+            background: rgba(15, 24, 42, 0.88);
+            border: 1px solid rgba(255, 255, 255, 0.10);
+            border-radius: 16px;
+            padding: 22px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 12px;
+            transition: border-color 0.2s ease, transform 0.2s ease;
+        }
+        .feat-card:hover { border-color: rgba(34, 230, 255, 0.45); transform: translateY(-2px); }
+        .feat-card h3 { color: #ffffff; font-size: 1.02rem; margin-bottom: 6px; }
+        .feat-card p { color: var(--text-silver); font-size: 0.89rem; line-height: 1.68; }
+        .feat-tag {
+            align-self: flex-start;
+            font-family: var(--font-spec);
+            font-size: 0.72rem;
+            font-weight: 700;
+            padding: 3px 10px;
+            border-radius: 999px;
+            background: rgba(34, 230, 255, 0.10);
+            border: 1px solid rgba(34, 230, 255, 0.30);
+            color: #7eeeff;
+        }
+
+        /* Shortcut Cheat Sheet */
+        .shortcut-strip {
+            margin-top: 20px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+        }
+        .shortcut-pill {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            padding: 11px 14px;
+            border-radius: 12px;
+            background: rgba(5, 10, 20, 0.85);
+            border: 1px solid rgba(34, 230, 255, 0.24);
+            font-size: 0.84rem;
+        }
+        .shortcut-pill kbd {
+            font-family: var(--font-spec);
+            font-size: 0.76rem;
+            font-weight: 700;
+            padding: 3px 8px;
+            border-radius: 6px;
+            background: rgba(34, 230, 255, 0.14);
+            border: 1px solid rgba(34, 230, 255, 0.4);
+            color: #7eeeff;
+            white-space: nowrap;
+        }
+
+        /* Gallery Grid */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+        }
+        .gallery-item {
+            background: rgba(5, 10, 18, 0.84);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 14px;
+            overflow: hidden;
+            cursor: zoom-in;
+            transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+        }
+        .gallery-item:hover {
+            transform: translateY(-3px);
+            border-color: rgba(34, 230, 255, 0.58);
+            box-shadow: 0 14px 30px rgba(0, 0, 0, 0.62);
+        }
+        .gallery-item img {
+            width: 100%;
+            aspect-ratio: 16 / 10;
+            object-fit: cover;
+            object-position: top center;
+            background: #060b14;
+        }
+        .gallery-cap {
+            padding: 10px 12px;
+            font-size: 0.82rem;
+            color: #e2e8f0;
+            text-align: center;
+            font-weight: 600;
+        }
+
+        /* System Requirements Grid */
+        .specs-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 14px;
+        }
+        .spec-card {
+            background: rgba(7, 13, 25, 0.85);
+            border: 1px solid rgba(255, 255, 255, 0.10);
+            border-left: 3px solid var(--cyan);
+            border-radius: 12px;
+            padding: 15px 16px;
+        }
+        .spec-label {
+            font-family: var(--font-spec);
+            font-size: 0.74rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--cyan);
+            margin-bottom: 5px;
+        }
+        .spec-val { font-size: 0.9rem; color: var(--text-pure); line-height: 1.6; }
+
+        /* FAQ Accordion */
+        .faq-list { display: flex; flex-direction: column; gap: 10px; }
+        .faq-item {
+            background: rgba(7, 13, 25, 0.85);
+            border: 1px solid rgba(255, 255, 255, 0.10);
+            border-radius: 14px;
+            overflow: hidden;
+        }
+        .faq-q {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 14px;
+            padding: 16px 20px;
+            text-align: left;
+            color: #ffffff;
+            font-size: 0.95rem;
+            font-weight: 700;
+        }
+        .faq-q:hover { background: rgba(34, 230, 255, 0.06); }
+        .faq-icon { color: var(--cyan); font-size: 1rem; transition: transform 0.2s ease; flex-shrink: 0; }
+        .faq-item.is-open .faq-icon { transform: rotate(180deg); }
+        .faq-a {
+            display: none;
+            padding: 0 20px 18px;
+            font-size: 0.9rem;
+            color: var(--text-silver);
+            line-height: 1.78;
+        }
+        .faq-item.is-open .faq-a { display: block; }
+
+        /* Privacy / EULA Summary & Final Download CTA */
+        .legal-summary {
+            display: grid;
+            grid-template-columns: 1.25fr 0.75fr;
+            gap: 24px;
+            align-items: center;
+        }
+        .legal-summary ul { margin: 10px 0 0 18px; color: var(--text-silver); font-size: 0.9rem; }
+        .legal-summary li { margin-bottom: 6px; }
+
+        /* Lightbox */
+        .lightbox {
+            position: fixed;
+            inset: 0;
+            background: rgba(2, 6, 12, 0.93);
+            backdrop-filter: blur(8px);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            gap: 14px;
+            padding: 24px;
+            z-index: 999;
+        }
+        .lightbox.open { display: flex; }
+        .lightbox img {
+            max-width: min(1280px, 95vw);
+            max-height: 82vh;
+            width: auto;
+            height: auto;
+            border-radius: 14px;
+            border: 1px solid rgba(34, 230, 255, 0.48);
+            box-shadow: 0 24px 64px rgba(0, 0, 0, 0.88);
+        }
+        .lightbox-caption { color: #f8fafc; font-size: 0.95rem; font-weight: 600; text-align: center; }
+        .lightbox-close {
+            position: absolute;
+            top: 18px;
+            right: 22px;
+            background: rgba(255, 255, 255, 0.12);
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            color: #ffffff;
+            border-radius: 999px;
+            padding: 8px 16px;
+            font-size: 0.88rem;
+            font-weight: 700;
+        }
+        .lightbox-close:hover { background: rgba(34, 230, 255, 0.28); }
+
+        footer {
+            margin-top: 48px;
+            padding-top: 24px;
+            border-top: 1px solid rgba(255, 255, 255, 0.10);
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.86rem;
+        }
+        footer a { color: #7eeeff; margin: 0 10px; }
+        footer a:hover { text-decoration: underline; }
+
+        @media (max-width: 960px) {
+            .hero-grid, .pv-layout, .legal-summary { grid-template-columns: 1fr; }
+            .features-grid, .gallery-grid, .shortcut-strip, .specs-grid { grid-template-columns: repeat(2, 1fr); }
+            .trust-strip { grid-template-columns: repeat(2, 1fr); }
+        }
+        @media (max-width: 640px) {
+            .hero { padding: 26px 18px; }
+            .panel-box { padding: 24px 18px; }
+            .features-grid, .gallery-grid, .shortcut-strip, .specs-grid { grid-template-columns: 1fr; }
+            .nav-links { display: none; }
+            .demo-tabs { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="topbar-wrap">
+    <nav class="topbar" aria-label="LampVoice Navigation">
+        <a href="../index.html" class="brand-back" data-i18n="nav.back">&larr; Studio LampKeep（蒼灯機関）公式ポータル</a>
+        <div class="nav-links">
+            <a href="#pv" data-i18n="nav.pv">公式PV</a>
+            <a href="#features" data-i18n="nav.features">機能</a>
+            <a href="#gallery" data-i18n="nav.gallery">画面ギャラリー</a>
+            <a href="#requirements" data-i18n="nav.req">動作環境</a>
+            <a href="#faq" data-i18n="nav.faq">FAQ</a>
+            <a href="../lampvoice-privacy.html" data-i18n="nav.privacy">規約・プライバシー</a>
+        </div>
+        <div class="topbar-actions">
+            <button type="button" class="lang-toggle" id="langToggle" aria-label="Switch Language">
+                <span class="lang-opt is-active" data-lang-opt="ja">日本語</span>
+                <span class="lang-opt" data-lang-opt="en">EN</span>
+            </button>
+            <a class="btn-top-dl" href="https://github.com/LampKeeper2026/LampVoice-Releases/releases/latest/download/LampVoice_Setup_v2.3.0.exe" data-i18n="nav.download">無料ダウンロード</a>
+        </div>
+    </nav>
+</div>
+
+<div class="wrap">
+    <!-- Hero -->
+    <section class="hero">
+        <div class="pill-row">
+            <span class="pill free" data-i18n="pill.free">● NEW v2.3.0 完全無料（個人・商用利用OK）</span>
+            <span class="pill" data-i18n="pill.os">Windows 11 / 10 (64-bit)</span>
+            <span class="pill violet" data-i18n="pill.local">100% ローカルAI完結・音声送信ゼロ</span>
+            <span class="pill gold" data-i18n="pill.update">アカウント登録不要・自動差分更新 永久無料</span>
+        </div>
+
+        <div class="hero-grid">
+            <div>
+                <div class="hero-header">
+                    <img src="../assets/img/lampvoice/icon.png" alt="LampVoice Icon" class="hero-icon" width="74" height="74">
+                    <h1 class="hero-title">
+                        LampVoice
+                        <span class="hero-title-sub" data-i18n="hero.subtitle">話すだけで、完璧な文章に。完全無料の100%ローカルAI音声入力</span>
+                    </h1>
+                </div>
+
+                <p class="hero-lead" data-i18n="hero.lead">
+                    アカウント登録も月額課金も一切不要。Studio LampKeep（蒼灯機関）が完全無料で公開する Windows 向け次世代ローカルAI音声入力アプリです。
+                    Faster-Whisper GPU と内蔵ローカルLLM（Qwen3-4B 等）が、言い淀み・言い直し補正、アプリ別の敬語・トーン調整、音声編集コマンド、リアルタイム翻訳、音声Web検索＆Ctrl+K横断検索まで一瞬で仕上げます。
+                </p>
+
+                <div class="cta-row">
+                    <a class="btn btn-primary" href="https://github.com/LampKeeper2026/LampVoice-Releases/releases/latest/download/LampVoice_Setup_v2.3.0.exe" data-i18n="hero.ctaDl">Windows版を無料ダウンロード (v2.3.0) ↓</a>
+                    <a class="btn btn-yt" href="#pv" data-i18n="hero.ctaPv">▶ 公式PVを見る</a>
+                    <a class="btn btn-secondary" href="https://github.com/LampKeeper2026/LampVoice-Releases/releases/latest" target="_blank" rel="noopener noreferrer" data-i18n="hero.ctaRel">GitHub Releases ↗</a>
+                </div>
+
+                <div class="hero-meta-note">
+                    <span data-i18n="hero.meta1">インストーラー: LampVoice_Setup_v2.3.0.exe (約228MB / SHA-256検証済み)</span>
+                    <a href="../lampvoice-privacy.html" data-i18n="hero.meta2">プライバシーポリシー＆フリーウェア利用規約</a>
+                </div>
+            </div>
+
+            <!-- Interactive 4-Mode Live Dictation Demo -->
+            <div class="demo-card" aria-label="LampVoice Interactive Demo">
+                <div class="demo-top">
+                    <div class="demo-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                    <span>LampVoice · LIVE LOCAL ENGINE</span>
+                </div>
+                <div class="demo-tabs" role="tablist" aria-label="Demo Modes">
+                    <button type="button" class="demo-tab is-active" role="tab" aria-selected="true" data-demo-mode="dictate" data-i18n="demo.tabDictate">自動整形ディクテーション</button>
+                    <button type="button" class="demo-tab" role="tab" aria-selected="false" data-demo-mode="edit" data-i18n="demo.tabEdit">音声編集コマンド</button>
+                    <button type="button" class="demo-tab" role="tab" aria-selected="false" data-demo-mode="translate" data-i18n="demo.tabTranslate">リアルタイム翻訳</button>
+                    <button type="button" class="demo-tab" role="tab" aria-selected="false" data-demo-mode="search" data-i18n="demo.tabSearch">音声Web検索</button>
+                </div>
+                <div class="demo-body">
+                    <div class="demo-bubble">
+                        <div class="demo-bubble-label">
+                            <span id="demoRawLabel">マイク発話（そのまま話す）</span>
+                            <span id="demoApp">Slack · #product-team</span>
+                        </div>
+                        <p class="demo-text" id="demoRaw">「えーっと、明日の会議なんだけど、3時に、いや4時に変更してください…」</p>
+                    </div>
+                    <div class="demo-pipe">
+                        <span>▼</span>
+                        <span id="demoPipeline">Faster-Whisper GPU + Embedded Local LLM (Qwen3-4B)</span>
+                    </div>
+                    <div class="demo-bubble polished">
+                        <div class="demo-bubble-label">
+                            <span id="demoOutLabel">カーソル位置へ自動挿入</span>
+                            <span class="demo-kbd" id="demoShortcut">Right Alt</span>
+                        </div>
+                        <p class="demo-text" id="demoOut">明日の会議は4時に変更してください。</p>
+                    </div>
+                </div>
+                <div class="demo-footer">
+                    <span id="demoMetric">196ms〜 · RTX / Vulkan / CPU 自動最適化</span>
+                    <span class="demo-local" id="demoBadge">0 bytes クラウド送信</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="trust-strip">
+            <div class="trust-item">
+                <div class="trust-val emerald">¥0</div>
+                <div class="trust-lbl" data-i18n="trust.price">完全無料・個人＆法人商用利用OK</div>
+            </div>
+            <div class="trust-item">
+                <div class="trust-val">0 MB</div>
+                <div class="trust-lbl" data-i18n="trust.vram">待機時VRAM消費（自動スリープ解放）</div>
+            </div>
+            <div class="trust-item">
+                <div class="trust-val">100%</div>
+                <div class="trust-lbl" data-i18n="trust.local">PC内ローカルAI完結・音声送信ゼロ</div>
+            </div>
+            <div class="trust-item">
+                <div class="trust-val emerald">FREE</div>
+                <div class="trust-lbl" data-i18n="trust.updates">全機能開放・自動差分更新 永久無料</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Official YouTube PV Showcase -->
+    <section id="pv" class="panel-box accent-cyan">
+        <div class="sec-head">
+            <div>
+                <div class="sec-eyebrow">Official Promotion Video</div>
+                <h2 class="sec-title" data-i18n="pv.heading">LampVoice v2.3.0 公式プロモーションビデオ</h2>
+            </div>
+        </div>
+        <div class="pv-layout">
+            <div class="video-frame-wrap">
+                <button type="button" class="yt-facade" id="lampvoiceYtFacade" data-yt-id="m2CF12iArV0" data-yt-title="【公式PV】LampVoice｜完全無料・100%ローカルAI音声入力アプリ（Windows / 個人・商用OK）" aria-label="LampVoice 公式PVを再生">
+                    <img src="../assets/img/optimized/lampvoice/pv_thumb.webp" alt="LampVoice 公式PV サムネイル" decoding="async" width="960" height="540">
+                    <div class="yt-facade-overlay">
+                        <span class="yt-play-btn" aria-hidden="true">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><polygon points="8 5 19 12 8 19 8 5"></polygon></svg>
+                        </span>
+                        <span class="yt-play-hint" data-i18n="pv.clickPlay">クリックして公式PVを再生 (YouTube)</span>
+                    </div>
+                </button>
+            </div>
+            <div class="pv-info">
+                <span class="pv-badge">LAMPVOICE · OFFICIAL PV</span>
+                <h3 data-i18n="pv.title">【公式PV】LampVoice｜完全無料・100%ローカルAI音声入力アプリ</h3>
+                <p data-i18n="pv.desc">
+                    Faster-Whisper GPU＋内蔵ローカルLLM (Qwen3-4B) による超高速ディクテーション、音声編集コマンド (Right Alt + Space)、リアルタイム翻訳 (Right Alt + T)、音声Web検索 (Right Alt + G)＆Ctrl+K横断検索まで、v2.3.0 完全無料版の全機能を凝縮した公式トレーラーです。
+                </p>
+                <div class="pv-actions">
+                    <a class="btn btn-yt" href="https://www.youtube.com/watch?v=m2CF12iArV0" target="_blank" rel="noopener noreferrer" data-i18n="pv.watchYt">▶ YouTube で視聴する ↗</a>
+                    <a class="btn btn-secondary" href="https://www.youtube.com/playlist?list=PLC1SS_ldlDGU" target="_blank" rel="noopener noreferrer" data-i18n="pv.playlist">🎙️ LampVoice 再生リスト ↗</a>
+                    <a class="btn btn-secondary" href="https://www.youtube.com/@StudioLampkeep" target="_blank" rel="noopener noreferrer" data-i18n="pv.channel">公式チャンネル (@StudioLampkeep) ↗</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6 Core Features + Shortcuts -->
+    <section id="features" class="panel-box">
+        <div class="sec-head">
+            <div>
+                <div class="sec-eyebrow">Core Architecture</div>
+                <h2 class="sec-title" data-i18n="feat.heading">完全無料・制限ゼロで使える6つのローカルAI機能</h2>
+            </div>
+        </div>
+        <p class="sec-desc" data-i18n="feat.lead">
+            外部AIアプリの準備も月額APIキーも不要。インストール直後から、仕事・開発・執筆のすべてのWindowsアプリでプライバシーを守りながら最速入力できます。
+        </p>
+
+        <div class="features-grid">
+            <article class="feat-card">
+                <div>
+                    <h3 data-i18n="f1.title">内包ローカルAIサーバー (Idle VRAM 0MB)</h3>
+                    <p data-i18n="f1.desc">Faster-Whisper GPU と Vulkan 対応 llama.cpp (Qwen3-4B 等) を標準内包。NVIDIA RTX・AMD Radeon・Intel GPU・CPU へ自動最適化し、待機時は自動スリープで VRAM 消費 0MB を実現します。</p>
+                </div>
+                <span class="feat-tag">Faster-Whisper + Qwen3-4B · Idle 0MB</span>
+            </article>
+
+            <article class="feat-card">
+                <div>
+                    <h3 data-i18n="f2.title">アプリ別トーン自動適応＆前後文脈理解</h3>
+                    <p data-i18n="f2.desc">Gmail なら丁寧なビジネス敬語、Slack や Discord なら簡潔なチャット文体、VS Code なら技術文脈へ自動最適化。カーソル前後のテキストを安全に読み取り（パスワード欄は完全除外）、自然に繋ぎます。</p>
+                </div>
+                <span class="feat-tag">Context-Aware Polishing</span>
+            </article>
+
+            <article class="feat-card">
+                <div>
+                    <h3 data-i18n="f3.title">音声編集コマンド＆AI回答カード</h3>
+                    <p data-i18n="f3.desc">選択テキストに対し「箇条書きにして」「もっと丁寧に」と話すだけでその場書き換え。未選択時は新規ドラフト生成、読み取り専用画面では作業ウィンドウのフォーカスを奪わないAI回答カードを表示します。</p>
+                </div>
+                <span class="feat-tag">Right Alt + Space</span>
+            </article>
+
+            <article class="feat-card">
+                <div>
+                    <h3 data-i18n="f4.title">リアルタイム多言語翻訳</h3>
+                    <p data-i18n="f4.desc">日本語で話した内容を英語・中国語・韓国語などへ瞬時に自然なトーンでローカル翻訳し、そのままカーソル位置へ貼り付け。オフライン環境でも遅延なく翻訳できます。</p>
+                </div>
+                <span class="feat-tag">Right Alt + T</span>
+            </article>
+
+            <article class="feat-card">
+                <div>
+                    <h3 data-i18n="f5.title">音声Web検索＆Ctrl+K横断検索</h3>
+                    <p data-i18n="f5.desc">Right Alt + G で最新情報を音声Web検索し、ローカルAIが出典リンク付きで要約表示。ダッシュボードでは Ctrl+K で履歴・辞書・スニペット・Webを一瞬で横断検索（シークレット時は外部検索を完全遮断）。</p>
+                </div>
+                <span class="feat-tag">Right Alt + G · Ctrl+K</span>
+            </article>
+
+            <article class="feat-card">
+                <div>
+                    <h3 data-i18n="f6.title">個人辞書・スニペット＆永久無料自動更新</h3>
+                    <p data-i18n="f6.desc">専門用語・人名を個人辞書に登録して認識精度を強化し、音声トリガーで定型文を展開するスニペットを搭載。起動時の自動更新＆SHA-256検証済み軽量差分パッチもすべて永久無料です。</p>
+                </div>
+                <span class="feat-tag">Dictionary · Auto Delta Updates</span>
+            </article>
+        </div>
+
+        <div class="shortcut-strip" aria-label="Default Shortcuts">
+            <div class="shortcut-pill"><span data-i18n="sc.dictate">音声入力（自動整形）</span><kbd>Right Alt</kbd></div>
+            <div class="shortcut-pill"><span data-i18n="sc.edit">音声編集・作成コマンド</span><kbd>Right Alt + Space</kbd></div>
+            <div class="shortcut-pill"><span data-i18n="sc.trans">リアルタイム翻訳</span><kbd>Right Alt + T</kbd></div>
+            <div class="shortcut-pill"><span data-i18n="sc.web">音声Web検索＆AI要約</span><kbd>Right Alt + G</kbd></div>
+            <div class="shortcut-pill"><span data-i18n="sc.ctrlk">履歴・辞書・Web横断検索</span><kbd>Ctrl + K</kbd></div>
+            <div class="shortcut-pill"><span data-i18n="sc.repaste">直前の入力を再貼り付け</span><kbd>Ctrl + Shift + Alt + V</kbd></div>
+        </div>
+    </section>
+
+    <!-- Real UI Screenshot Gallery -->
+    <section id="gallery" class="panel-box accent-violet">
+        <div class="sec-head">
+            <div>
+                <div class="sec-eyebrow">Real Dashboard UI</div>
+                <h2 class="sec-title" data-i18n="gal.heading">LampVoice v2.3.0 実機スクリーンショット・ギャラリー</h2>
+            </div>
+            <span style="font-size:0.82rem; color:var(--text-muted);" data-i18n="gal.hint">画像をクリックすると高解像度で拡大表示できます</span>
+        </div>
+
+        <div class="gallery-grid">
+            <figure class="gallery-item" data-full="../assets/img/lampvoice/feature_graphic.png" data-caption="① LampVoice v2.3.0 公式キービジュアル（完全無料・100%ローカルAI音声入力）">
+                <img src="../assets/img/optimized/lampvoice/feature_graphic.webp" alt="LampVoice 公式キービジュアル" width="960" height="540" decoding="async">
+                <figcaption class="gallery-cap" data-i18n="gal.c1">① 公式キービジュアル（v2.3.0 Free Edition）</figcaption>
+            </figure>
+            <figure class="gallery-item" data-full="../assets/img/lampvoice/screen_01_home.png" data-caption="② ホームダッシュボード（入力速度統計・クイックショートカット・Studio LampKeep案内）">
+                <img src="../assets/img/optimized/lampvoice/screen_01_home.webp" alt="LampVoice ホームダッシュボード" width="960" height="593" decoding="async">
+                <figcaption class="gallery-cap" data-i18n="gal.c2">② ホームダッシュボード＆ショートカット一覧</figcaption>
+            </figure>
+            <figure class="gallery-item" data-full="../assets/img/lampvoice/screen_02_ai_sandbox.png" data-caption="③ ライブ AI プレイグラウンド（Darkテーマ・Local LLM 258ms 言い直し＆フィラー自動整形）">
+                <img src="../assets/img/optimized/lampvoice/screen_02_ai_sandbox.webp" alt="LampVoice ライブAIプレイグラウンド" width="960" height="593" decoding="async">
+                <figcaption class="gallery-cap" data-i18n="gal.c3">③ ライブAIプレイグラウンド（Dark / 258ms）</figcaption>
+            </figure>
+            <figure class="gallery-item" data-full="../assets/img/lampvoice/screen_03_web_search.png" data-caption="④ Ctrl+K 横断検索＆Web検索（ローカルLLMが出典リンク付きで瞬時に要約）">
+                <img src="../assets/img/optimized/lampvoice/screen_03_web_search.webp" alt="LampVoice Ctrl+K Web検索" width="960" height="593" decoding="async">
+                <figcaption class="gallery-cap" data-i18n="gal.c4">④ Ctrl+K 横断検索＆出典付きローカルAI要約</figcaption>
+            </figure>
+            <figure class="gallery-item" data-full="../assets/img/lampvoice/screen_04_free_edition_dark.png" data-caption="⑤ 完全無料エディション＆自動差分アップデート設定（Darkテーマ・課金画面ゼロ）">
+                <img src="../assets/img/optimized/lampvoice/screen_04_free_edition_dark.webp" alt="LampVoice 完全無料エディション Dark" width="960" height="593" decoding="async">
+                <figcaption class="gallery-cap" data-i18n="gal.c5">⑤ 完全無料エディション＆自動更新（Dark）</figcaption>
+            </figure>
+            <figure class="gallery-item" data-full="../assets/img/lampvoice/screen_05_free_edition_light.png" data-caption="⑥ 完全無料エディション＆自動差分アップデート設定（Lightテーマ・日英切替対応）">
+                <img src="../assets/img/optimized/lampvoice/screen_05_free_edition_light.webp" alt="LampVoice 完全無料エディション Light" width="960" height="593" decoding="async">
+                <figcaption class="gallery-cap" data-i18n="gal.c6">⑥ 完全無料エディション＆自動更新（Light）</figcaption>
+            </figure>
+        </div>
+    </section>
+
+    <!-- System Requirements -->
+    <section id="requirements" class="panel-box">
+        <div class="sec-head">
+            <div>
+                <div class="sec-eyebrow">System Requirements &amp; Distribution</div>
+                <h2 class="sec-title" data-i18n="req.heading">動作環境・配布仕様</h2>
+            </div>
+        </div>
+        <div class="specs-grid">
+            <div class="spec-card">
+                <div class="spec-label" data-i18n="req.s1l">対応 OS</div>
+                <div class="spec-val" data-i18n="req.s1v">Windows 11 / Windows 10 (64-bit)</div>
+            </div>
+            <div class="spec-card">
+                <div class="spec-label" data-i18n="req.s2l">GPU / CPU アクセラレーション</div>
+                <div class="spec-val" data-i18n="req.s2v">NVIDIA CUDA (RTX 等) / AMD Radeon・Intel Arc (Vulkan) / CPU (AVX2・AVX512) 自動最適化</div>
+            </div>
+            <div class="spec-card">
+                <div class="spec-label" data-i18n="req.s3l">メモリ (RAM)</div>
+                <div class="spec-val" data-i18n="req.s3v">8 GB 以上（Qwen3-4B 推奨環境：16 GB 以上 / GPU VRAM 6 GB 以上）</div>
+            </div>
+            <div class="spec-card">
+                <div class="spec-label" data-i18n="req.s4l">料金・ライセンス</div>
+                <div class="spec-val" data-i18n="req.s4v">¥0 完全無料フリーウェア（個人・法人・商用利用OK・台数制限なし・登録不要）</div>
+            </div>
+            <div class="spec-card">
+                <div class="spec-label" data-i18n="req.s5l">自動アップデート</div>
+                <div class="spec-val" data-i18n="req.s5v">起動時自動チェック＆SHA-256検証済み軽量差分パッチ（永久無料・オフライン動作対応）</div>
+            </div>
+            <div class="spec-card">
+                <div class="spec-label" data-i18n="req.s6l">公式配布リポジトリ</div>
+                <div class="spec-val">GitHub Releases (<a href="https://github.com/LampKeeper2026/LampVoice-Releases/releases/latest" target="_blank" rel="noopener noreferrer" style="color:#7eeeff;text-decoration:underline;">LampKeeper2026/LampVoice-Releases</a>)</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="panel-box">
+        <div class="sec-head">
+            <div>
+                <div class="sec-eyebrow">FAQ</div>
+                <h2 class="sec-title" data-i18n="faq.heading">よくある質問</h2>
+            </div>
+        </div>
+        <div class="faq-list">
+            <div class="faq-item is-open">
+                <button type="button" class="faq-q" aria-expanded="true">
+                    <span data-i18n="faq.q1">本当に完全無料ですか？後から課金や機能制限が発生しませんか？</span>
+                    <span class="faq-icon" aria-hidden="true">▾</span>
+                </button>
+                <div class="faq-a" data-i18n="faq.a1">
+                    はい、100%完全無料です。文字数制限・試用期限・有料アップグレード画面・アカウント登録は一切ありません。音声認識・AI整形・アプリ別トーン適応・音声編集コマンド・リアルタイム翻訳・音声Web検索・Ctrl+K横断検索・個人辞書・スニペットおよび今後の自動アップデートまで、すべて永久無料でご利用いただけます。
+                </div>
+            </div>
+            <div class="faq-item">
+                <button type="button" class="faq-q" aria-expanded="false">
+                    <span data-i18n="faq.q2">会社・法人・開発業務などの商用利用でも無料で使えますか？</span>
+                    <span class="faq-icon" aria-hidden="true">▾</span>
+                </button>
+                <div class="faq-a" data-i18n="faq.a2">
+                    はい、個人利用だけでなく法人・フリーランス・開発・執筆業務などの商用利用でも完全無料でお使いいただけます。100%ローカル処理（127.0.0.1）のため、機密テキストや音声データが外部クラウドへ送信される心配もありません。
+                </div>
+            </div>
+            <div class="faq-item">
+                <button type="button" class="faq-q" aria-expanded="false">
+                    <span data-i18n="faq.q3">NVIDIA RTX GPU がないノート PC でも動作しますか？</span>
+                    <span class="faq-icon" aria-hidden="true">▾</span>
+                </button>
+                <div class="faq-a" data-i18n="faq.a3">
+                    はい、動作します。LampVoice は NVIDIA CUDA に加え、AMD Radeon・Intel Arc／内蔵GPU（Vulkan）および CPU（AVX2 / AVX512）に自動最適化されます。初回起動時に PC のメモリ・GPU を自動判定し、最適な軽量モデルを提案します。
+                </div>
+            </div>
+            <div class="faq-item">
+                <button type="button" class="faq-q" aria-expanded="false">
+                    <span data-i18n="faq.q4">音声データや入力文章は外部サーバーへ送信されませんか？</span>
+                    <span class="faq-icon" aria-hidden="true">▾</span>
+                </button>
+                <div class="faq-a" data-i18n="faq.a4">
+                    通常の音声入力・AI文章整形・翻訳・辞書・履歴処理はすべて PC 内のローカルループバック（127.0.0.1）で完結し、音声データや入力文章が外部へ送信されることは一切ありません。音声Web検索（Right Alt + G）や Ctrl+K の Web 検索を明示的に実行したときのみ検索クエリを送信し、シークレットモード中は Web 検索自体も完全に遮断されます。
+                </div>
+            </div>
+            <div class="faq-item">
+                <button type="button" class="faq-q" aria-expanded="false">
+                    <span data-i18n="faq.q5">アップデートはどのように行われますか？</span>
+                    <span class="faq-icon" aria-hidden="true">▾</span>
+                </button>
+                <div class="faq-a" data-i18n="faq.a5">
+                    アプリ起動時に公式 GitHub Releases を自動確認し、SHA-256 整合性検証付きの軽量差分パッチで自動アップデートできます（設定で自動更新オフ／手動確認へ切替可能、オフライン環境では通信せずそのまま起動・動作します）。新機能や新AIモデル対応も含め永久無料です。
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Privacy & EULA Summary + Final Download CTA -->
+    <section class="panel-box accent-emerald">
+        <div class="legal-summary">
+            <div>
+                <div class="sec-eyebrow" style="color:var(--emerald);">Privacy &amp; Freeware EULA Summary</div>
+                <h2 class="sec-title" data-i18n="legal.heading">安心のプライバシー設計とフリーウェア規約</h2>
+                <ul>
+                    <li data-i18n="legal.li1"><strong>音声データ送信ゼロ</strong>：録音音声・認識テキスト・個人辞書・履歴は PC 内（127.0.0.1）完結、パスワード欄は自動除外。</li>
+                    <li data-i18n="legal.li2"><strong>個人・商用利用OK（¥0）</strong>：アカウント不要・台数制限なし・広告なし・全機能とアップデート永久無料。</li>
+                    <li data-i18n="legal.li3"><strong>透明なオープンソース準拠</strong>：MIT / Apache-2.0 / BSD 等の商用クリアなコンポーネントで構成（同梱 THIRD_PARTY_LICENSES.txt 記載）。</li>
+                </ul>
+                <div style="margin-top:16px; display:flex; flex-wrap:wrap; gap:10px;">
+                    <a class="btn btn-secondary" href="../lampvoice-privacy.html" data-i18n="legal.readFull">プライバシーポリシー・利用規約 全文を読む ↗</a>
+                    <a class="btn btn-secondary" href="../index.html" data-i18n="legal.portal">Studio LampKeep ポータルへ ↗</a>
+                </div>
+            </div>
+            <div style="background:rgba(4,7,14,0.82); border:1px solid rgba(34,230,255,0.34); border-radius:16px; padding:22px; text-align:center;">
+                <div style="font-size:0.78rem; font-weight:800; color:#6ee7b7; letter-spacing:0.08em; margin-bottom:6px;">FREE DOWNLOAD · v2.3.0</div>
+                <div style="font-size:1.2rem; font-weight:800; margin-bottom:10px;" data-i18n="dlbox.title">今すぐ完全無料で始める</div>
+                <p style="font-size:0.84rem; color:var(--text-muted); margin-bottom:16px;" data-i18n="dlbox.sub">Windows 11 / 10 (64-bit) · 登録不要 · 個人＆商用OK</p>
+                <a class="btn btn-primary" style="width:100%;" href="https://github.com/LampKeeper2026/LampVoice-Releases/releases/latest/download/LampVoice_Setup_v2.3.0.exe" data-i18n="dlbox.cta">LampVoice_Setup_v2.3.0.exe ↓</a>
+                <div style="margin-top:10px; font-size:0.8rem;">
+                    <a href="https://github.com/LampKeeper2026/LampVoice-Releases/releases/latest" target="_blank" rel="noopener noreferrer" style="color:#7eeeff; text-decoration:underline;" data-i18n="dlbox.rel">リリースノートを見る (GitHub) ↗</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div style="margin-bottom: 10px;">
+            <a href="../index.html">Studio LampKeep ポータル</a>
+            <a href="../lampvoice-privacy.html">プライバシーポリシー・規約</a>
+            <a href="https://github.com/LampKeeper2026/LampVoice-Releases/releases/latest" target="_blank" rel="noopener noreferrer">GitHub Releases</a>
+            <a href="https://www.youtube.com/@StudioLampkeep" target="_blank" rel="noopener noreferrer">公式 YouTube (@StudioLampkeep)</a>
+            <a href="mailto:hosokawamamoru.mh@gmail.com">サポートメール</a>
+        </div>
+        <p>&copy; 2026 Studio LampKeep (蒼灯機関). All Rights Reserved.</p>
+    </footer>
+</div>
+
+<!-- Lightbox -->
+<div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="スクリーンショット拡大表示">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="閉じる">✕ 閉じる</button>
+    <img id="lightboxImg" alt="">
+    <div id="lightboxCaption" class="lightbox-caption"></div>
+</div>
+
+<script>
+(function () {
+    "use strict";
+
+    const DEMO = {
+        dictate: {
+            ja: {
+                rawLabel: "マイク発話（そのまま話す）",
+                outLabel: "カーソル位置へ自動挿入",
+                app: "Slack · #product-team",
+                shortcut: "Right Alt",
+                pipeline: "Faster-Whisper GPU + Embedded Local LLM (Qwen3-4B)",
+                raw: "「えーっと、明日の会議なんだけど、3時に、いや4時に変更してください…」",
+                out: "明日の会議は4時に変更してください。",
+                metric: "196ms〜 · RTX / Vulkan / CPU 自動最適化",
+                badge: "0 bytes クラウド送信"
+            },
+            en: {
+                rawLabel: "Voice Input (Speak Naturally)",
+                outLabel: "Inserted at Cursor",
+                app: "Slack · #product-team",
+                shortcut: "Right Alt",
+                pipeline: "Faster-Whisper GPU + Embedded Local LLM (Qwen3-4B)",
+                raw: '"Um, about tomorrow\'s meeting, move it to 3 PM, wait no, 4 PM please..."',
+                out: "Please move tomorrow's meeting to 4:00 PM.",
+                metric: "196ms+ · Auto RTX / Vulkan / CPU",
+                badge: "0 bytes Cloud Upload"
+            }
+        },
+        edit: {
+            ja: {
+                rawLabel: "選択テキストへの音声指示",
+                outLabel: "その場で自動書き換え",
+                app: "Gmail · 取引先への返信",
+                shortcut: "Right Alt + Space",
+                pipeline: "Voice Edit Command · App-Aware Tone",
+                raw: "「選択部分を丁寧なビジネス敬語に直して、箇条書き3点にまとめて」",
+                out: "お世話になっております。ご依頼の件につきまして、以下の3点をご報告いたします。\n・仕様書を更新済みです\n・検証環境への反映は本日17時予定です\n・ご確認のほどよろしくお願いいたします",
+                metric: "240ms · 文脈＆敬語トーン自動最適化",
+                badge: "0 bytes クラウド送信"
+            },
+            en: {
+                rawLabel: "Voice Instruction on Selection",
+                outLabel: "Rewritten In-Place",
+                app: "Gmail · Client Reply",
+                shortcut: "Right Alt + Space",
+                pipeline: "Voice Edit Command · App-Aware Tone",
+                raw: '"Make the selected paragraph polite and split it into 3 bullet points."',
+                out: "Thank you for your note. Here is a quick update:\n• Updated the technical specification\n• Staging rollout scheduled for 5:00 PM today\n• Ready for your review anytime",
+                metric: "240ms · App-Aware Tone Adaptation",
+                badge: "0 bytes Cloud Upload"
+            }
+        },
+        translate: {
+            ja: {
+                rawLabel: "日本語で発話（英語へリアルタイム翻訳）",
+                outLabel: "自然な英語で直接ペースト",
+                app: "VS Code · Pull Request Review",
+                shortcut: "Right Alt + T",
+                pipeline: "Local Neural Translation (JA → EN)",
+                raw: "「この変更すごく良いですね。念のためエッジケースの単体テストだけ追加してもらえますか？」",
+                out: "This change looks great! Could you also add a unit test covering the edge case just to be safe?",
+                metric: "215ms · 完全オフライン翻訳",
+                badge: "0 bytes クラウド送信"
+            },
+            en: {
+                rawLabel: "Speak in English (Translate to Japanese)",
+                outLabel: "Natural Japanese Inserted",
+                app: "Microsoft Teams · Tokyo Sync",
+                shortcut: "Right Alt + T",
+                pipeline: "Local Neural Translation (EN → JA)",
+                raw: '"Thanks for the quick turnaround. Let\'s finalize the release checklist tomorrow morning."',
+                out: "迅速なご対応ありがとうございます。明日の午前中にリリースチェックリストを確定させましょう。",
+                metric: "215ms · 100% Offline Translation",
+                badge: "0 bytes Cloud Upload"
+            }
+        },
+        search: {
+            ja: {
+                rawLabel: "音声で最新情報を質問",
+                outLabel: "出典リンク付きローカルAI要約",
+                app: "LampVoice AI Card · Web Search",
+                shortcut: "Right Alt + G",
+                pipeline: "Opt-In Web Search + Local LLM Synthesis",
+                raw: "「Python の最新リリースと主な改善点を簡潔に教えて」",
+                out: "Python の最新リリースでは実行高速化・型システムの強化・標準ライブラリの改善が進んでいます [1]。\n出典: docs.python.org / wikipedia.org",
+                metric: "APIキー不要 · シークレット時は完全遮断",
+                badge: "ローカルAI要約"
+            },
+            en: {
+                rawLabel: "Ask Live Questions by Voice",
+                outLabel: "Cited Local AI Summary",
+                app: "LampVoice AI Card · Web Search",
+                shortcut: "Right Alt + G",
+                pipeline: "Opt-In Web Search + Local LLM Synthesis",
+                raw: '"Summarize the latest Python release highlights concisely."',
+                out: "The latest Python release delivers faster execution, stronger typing ergonomics, and standard library improvements [1].\nSources: docs.python.org / wikipedia.org",
+                metric: "No API Key Needed · Blocked in Incognito",
+                badge: "Local LLM Summary"
+            }
+        }
+    };
+
+    const I18N = {
+        ja: {
+            "nav.back": "← Studio LampKeep（蒼灯機関）公式ポータル",
+            "nav.pv": "公式PV",
+            "nav.features": "機能",
+            "nav.gallery": "画面ギャラリー",
+            "nav.req": "動作環境",
+            "nav.faq": "FAQ",
+            "nav.privacy": "規約・プライバシー",
+            "nav.download": "無料ダウンロード",
+            "pill.free": "● NEW v2.3.0 完全無料（個人・商用利用OK）",
+            "pill.os": "Windows 11 / 10 (64-bit)",
+            "pill.local": "100% ローカルAI完結・音声送信ゼロ",
+            "pill.update": "アカウント登録不要・自動差分更新 永久無料",
+            "hero.subtitle": "話すだけで、完璧な文章に。完全無料の100%ローカルAI音声入力",
+            "hero.lead": "アカウント登録も月額課金も一切不要。Studio LampKeep（蒼灯機関）が完全無料で公開する Windows 向け次世代ローカルAI音声入力アプリです。Faster-Whisper GPU と内蔵ローカルLLM（Qwen3-4B 等）が、言い淀み・言い直し補正、アプリ別の敬語・トーン調整、音声編集コマンド、リアルタイム翻訳、音声Web検索＆Ctrl+K横断検索まで一瞬で仕上げます。",
+            "hero.ctaDl": "Windows版を無料ダウンロード (v2.3.0) ↓",
+            "hero.ctaPv": "▶ 公式PVを見る",
+            "hero.ctaRel": "GitHub Releases ↗",
+            "hero.meta1": "インストーラー: LampVoice_Setup_v2.3.0.exe (約228MB / SHA-256検証済み)",
+            "hero.meta2": "プライバシーポリシー＆フリーウェア利用規約",
+            "demo.tabDictate": "自動整形ディクテーション",
+            "demo.tabEdit": "音声編集コマンド",
+            "demo.tabTranslate": "リアルタイム翻訳",
+            "demo.tabSearch": "音声Web検索",
+            "trust.price": "完全無料・個人＆法人商用利用OK",
+            "trust.vram": "待機時VRAM消費（自動スリープ解放）",
+            "trust.local": "PC内ローカルAI完結・音声送信ゼロ",
+            "trust.updates": "全機能開放・自動差分更新 永久無料",
+            "pv.heading": "LampVoice v2.3.0 公式プロモーションビデオ",
+            "pv.clickPlay": "クリックして公式PVを再生 (YouTube)",
+            "pv.title": "【公式PV】LampVoice｜完全無料・100%ローカルAI音声入力アプリ",
+            "pv.desc": "Faster-Whisper GPU＋内蔵ローカルLLM (Qwen3-4B) による超高速ディクテーション、音声編集コマンド (Right Alt + Space)、リアルタイム翻訳 (Right Alt + T)、音声Web検索 (Right Alt + G)＆Ctrl+K横断検索まで、v2.3.0 完全無料版の全機能を凝縮した公式トレーラーです。",
+            "pv.watchYt": "▶ YouTube で視聴する ↗",
+            "pv.playlist": "🎙️ LampVoice 再生リスト ↗",
+            "pv.channel": "公式チャンネル (@StudioLampkeep) ↗",
+            "feat.heading": "完全無料・制限ゼロで使える6つのローカルAI機能",
+            "feat.lead": "外部AIアプリの準備も月額APIキーも不要。インストール直後から、仕事・開発・執筆のすべてのWindowsアプリでプライバシーを守りながら最速入力できます。",
+            "f1.title": "内包ローカルAIサーバー (Idle VRAM 0MB)",
+            "f1.desc": "Faster-Whisper GPU と Vulkan 対応 llama.cpp (Qwen3-4B 等) を標準内包。NVIDIA RTX・AMD Radeon・Intel GPU・CPU へ自動最適化し、待機時は自動スリープで VRAM 消費 0MB を実現します。",
+            "f2.title": "アプリ別トーン自動適応＆前後文脈理解",
+            "f2.desc": "Gmail なら丁寧なビジネス敬語、Slack や Discord なら簡潔なチャット文体、VS Code なら技術文脈へ自動最適化。カーソル前後のテキストを安全に読み取り（パスワード欄は完全除外）、自然に繋ぎます。",
+            "f3.title": "音声編集コマンド＆AI回答カード",
+            "f3.desc": "選択テキストに対し「箇条書きにして」「もっと丁寧に」と話すだけでその場書き換え。未選択時は新規ドラフト生成、読み取り専用画面では作業ウィンドウのフォーカスを奪わないAI回答カードを表示します。",
+            "f4.title": "リアルタイム多言語翻訳",
+            "f4.desc": "日本語で話した内容を英語・中国語・韓国語などへ瞬時に自然なトーンでローカル翻訳し、そのままカーソル位置へ貼り付け。オフライン環境でも遅延なく翻訳できます。",
+            "f5.title": "音声Web検索＆Ctrl+K横断検索",
+            "f5.desc": "Right Alt + G で最新情報を音声Web検索し、ローカルAIが出典リンク付きで要約表示。ダッシュボードでは Ctrl+K で履歴・辞書・スニペット・Webを一瞬で横断検索（シークレット時は外部検索を完全遮断）。",
+            "f6.title": "個人辞書・スニペット＆永久無料自動更新",
+            "f6.desc": "専門用語・人名を個人辞書に登録して認識精度を強化し、音声トリガーで定型文を展開するスニペットを搭載。起動時の自動更新＆SHA-256検証済み軽量差分パッチもすべて永久無料です。",
+            "sc.dictate": "音声入力（自動整形）",
+            "sc.edit": "音声編集・作成コマンド",
+            "sc.trans": "リアルタイム翻訳",
+            "sc.web": "音声Web検索＆AI要約",
+            "sc.ctrlk": "履歴・辞書・Web横断検索",
+            "sc.repaste": "直前の入力を再貼り付け",
+            "gal.heading": "LampVoice v2.3.0 実機スクリーンショット・ギャラリー",
+            "gal.hint": "画像をクリックすると高解像度で拡大表示できます",
+            "gal.c1": "① 公式キービジュアル（v2.3.0 Free Edition）",
+            "gal.c2": "② ホームダッシュボード＆ショートカット一覧",
+            "gal.c3": "③ ライブAIプレイグラウンド（Dark / 258ms）",
+            "gal.c4": "④ Ctrl+K 横断検索＆出典付きローカルAI要約",
+            "gal.c5": "⑤ 完全無料エディション＆自動更新（Dark）",
+            "gal.c6": "⑥ 完全無料エディション＆自動更新（Light）",
+            "req.heading": "動作環境・配布仕様",
+            "req.s1l": "対応 OS",
+            "req.s1v": "Windows 11 / Windows 10 (64-bit)",
+            "req.s2l": "GPU / CPU アクセラレーション",
+            "req.s2v": "NVIDIA CUDA (RTX 等) / AMD Radeon・Intel Arc (Vulkan) / CPU (AVX2・AVX512) 自動最適化",
+            "req.s3l": "メモリ (RAM)",
+            "req.s3v": "8 GB 以上（Qwen3-4B 推奨環境：16 GB 以上 / GPU VRAM 6 GB 以上）",
+            "req.s4l": "料金・ライセンス",
+            "req.s4v": "¥0 完全無料フリーウェア（個人・法人・商用利用OK・台数制限なし・登録不要）",
+            "req.s5l": "自動アップデート",
+            "req.s5v": "起動時自動チェック＆SHA-256検証済み軽量差分パッチ（永久無料・オフライン動作対応）",
+            "req.s6l": "公式配布リポジトリ",
+            "faq.heading": "よくある質問",
+            "faq.q1": "本当に完全無料ですか？後から課金や機能制限が発生しませんか？",
+            "faq.a1": "はい、100%完全無料です。文字数制限・試用期限・有料アップグレード画面・アカウント登録は一切ありません。音声認識・AI整形・アプリ別トーン適応・音声編集コマンド・リアルタイム翻訳・音声Web検索・Ctrl+K横断検索・個人辞書・スニペットおよび今後の自動アップデートまで、すべて永久無料でご利用いただけます。",
+            "faq.q2": "会社・法人・開発業務などの商用利用でも無料で使えますか？",
+            "faq.a2": "はい、個人利用だけでなく法人・フリーランス・開発・執筆業務などの商用利用でも完全無料でお使いいただけます。100%ローカル処理（127.0.0.1）のため、機密テキストや音声データが外部クラウドへ送信される心配もありません。",
+            "faq.q3": "NVIDIA RTX GPU がないノート PC でも動作しますか？",
+            "faq.a3": "はい、動作します。LampVoice は NVIDIA CUDA に加え、AMD Radeon・Intel Arc／内蔵GPU（Vulkan）および CPU（AVX2 / AVX512）に自動最適化されます。初回起動時に PC のメモリ・GPU を自動判定し、最適な軽量モデルを提案します。",
+            "faq.q4": "音声データや入力文章は外部サーバーへ送信されませんか？",
+            "faq.a4": "通常の音声入力・AI文章整形・翻訳・辞書・履歴処理はすべて PC 内のローカルループバック（127.0.0.1）で完結し、音声データや入力文章が外部へ送信されることは一切ありません。音声Web検索（Right Alt + G）や Ctrl+K の Web 検索を明示的に実行したときのみ検索クエリを送信し、シークレットモード中は Web 検索自体も完全に遮断されます。",
+            "faq.q5": "アップデートはどのように行われますか？",
+            "faq.a5": "アプリ起動時に公式 GitHub Releases を自動確認し、SHA-256 整合性検証付きの軽量差分パッチで自動アップデートできます（設定で自動更新オフ／手動確認へ切替可能、オフライン環境では通信せずそのまま起動・動作します）。新機能や新AIモデル対応も含め永久無料です。",
+            "legal.heading": "安心のプライバシー設計とフリーウェア規約",
+            "legal.li1": "音声データ送信ゼロ：録音音声・認識テキスト・個人辞書・履歴は PC 内（127.0.0.1）完結、パスワード欄は自動除外。",
+            "legal.li2": "個人・商用利用OK（¥0）：アカウント不要・台数制限なし・広告なし・全機能とアップデート永久無料。",
+            "legal.li3": "透明なオープンソース準拠：MIT / Apache-2.0 / BSD 等の商用クリアなコンポーネントで構成（同梱 THIRD_PARTY_LICENSES.txt 記載）。",
+            "legal.readFull": "プライバシーポリシー・利用規約 全文を読む ↗",
+            "legal.portal": "Studio LampKeep ポータルへ ↗",
+            "dlbox.title": "今すぐ完全無料で始める",
+            "dlbox.sub": "Windows 11 / 10 (64-bit) · 登録不要 · 個人＆商用OK",
+            "dlbox.cta": "LampVoice_Setup_v2.3.0.exe ↓",
+            "dlbox.rel": "リリースノートを見る (GitHub) ↗"
+        },
+        en: {
+            "nav.back": "← Studio LampKeep Official Portal",
+            "nav.pv": "Official PV",
+            "nav.features": "Features",
+            "nav.gallery": "Screenshots",
+            "nav.req": "Requirements",
+            "nav.faq": "FAQ",
+            "nav.privacy": "Privacy & EULA",
+            "nav.download": "Free Download",
+            "pill.free": "● NEW v2.3.0 100% Free (Personal & Commercial OK)",
+            "pill.os": "Windows 11 / 10 (64-bit)",
+            "pill.local": "100% On-Device Local AI · Zero Voice Upload",
+            "pill.update": "No Account Required · Free Auto Delta Updates",
+            "hero.subtitle": "Just Speak. Perfect Writing. 100% Free Local AI Voice Input.",
+            "hero.lead": "No sign-up, no monthly subscription, no paywalls. Released 100% free by Studio LampKeep for Windows 11/10. Bundled Faster-Whisper GPU and embedded local LLM (Qwen3-4B) instantly remove filler words, adapt tone per app, edit text by voice, translate in real time, and run cited Voice Web Searches & Ctrl+K Global Search.",
+            "hero.ctaDl": "Download Free for Windows (v2.3.0) ↓",
+            "hero.ctaPv": "▶ Watch Official PV",
+            "hero.ctaRel": "GitHub Releases ↗",
+            "hero.meta1": "Installer: LampVoice_Setup_v2.3.0.exe (~228 MB / SHA-256 verified)",
+            "hero.meta2": "Privacy Policy & Freeware EULA",
+            "demo.tabDictate": "Smart Dictation",
+            "demo.tabEdit": "Voice Edit Command",
+            "demo.tabTranslate": "Live Translation",
+            "demo.tabSearch": "Voice Web Search",
+            "trust.price": "100% Free · Personal & Commercial OK",
+            "trust.vram": "Idle VRAM Usage (Auto-Sleep Release)",
+            "trust.local": "On-Device Local AI · Zero Voice Upload",
+            "trust.updates": "All Features & Delta Updates Free Forever",
+            "pv.heading": "LampVoice v2.3.0 Official Promotion Video",
+            "pv.clickPlay": "Click to Play Official PV (YouTube)",
+            "pv.title": "[Official PV] LampVoice — 100% Free Local AI Voice Input for Windows",
+            "pv.desc": "Watch the official v2.3.0 showcase featuring Faster-Whisper GPU + Embedded Local LLM (Qwen3-4B) smart dictation, Voice Edit Commands (Right Alt + Space), real-time translation (Right Alt + T), and Voice Web Search (Right Alt + G) + Ctrl+K Global Search.",
+            "pv.watchYt": "▶ Watch on YouTube ↗",
+            "pv.playlist": "🎙️ LampVoice Playlist ↗",
+            "pv.channel": "Official Channel (@StudioLampkeep) ↗",
+            "feat.heading": "Six Uncompromising Local AI Features — 100% Free",
+            "feat.lead": "No external AI servers, no API keys, no sign-up walls. Install once and dictate privately across every Windows app.",
+            "f1.title": "Bundled Local AI Server (Idle VRAM 0MB)",
+            "f1.desc": "Faster-Whisper GPU and Vulkan-ready llama.cpp (Qwen3-4B, etc.) built right in. Automatically optimizes for NVIDIA RTX, AMD Radeon, Intel GPU, or CPU, and auto-sleeps to 0 MB VRAM when idle.",
+            "f2.title": "App-Aware Tone & Cursor Context",
+            "f2.desc": "Adapts to polished business email tone in Gmail, concise chat style in Slack/Discord, and technical context in VS Code. Safely reads surrounding cursor context (password fields strictly excluded).",
+            "f3.title": "Voice Edit Commands & AI Answer Card",
+            "f3.desc": "Select text and speak 'make this concise' or 'turn into bullets' to rewrite in place. With nothing selected, draft new text or get a non-focus-stealing LampVoice AI Answer Card on read-only views.",
+            "f4.title": "Real-Time Multilingual Translation",
+            "f4.desc": "Speak naturally in Japanese or English and paste clean, natural translations straight at your cursor—100% offline with zero cloud latency.",
+            "f5.title": "Voice Web Search & Ctrl+K Global Search",
+            "f5.desc": "Press Right Alt + G to search the web by voice with cited local LLM summaries. Use Ctrl+K inside the Dashboard to search history, dictionary, snippets, and web instantly (strictly blocked in Incognito).",
+            "f6.title": "Custom Dictionary, Snippets & Free Delta Updates",
+            "f6.desc": "Register team terms and names for pinpoint accuracy, expand long templates with voice snippets, and receive SHA-256-verified automatic delta updates forever free.",
+            "sc.dictate": "Smart Voice Dictation",
+            "sc.edit": "Voice Edit / Draft Command",
+            "sc.trans": "Real-Time Translation",
+            "sc.web": "Voice Web Search + AI Summary",
+            "sc.ctrlk": "Global Search (History/Dict/Web)",
+            "sc.repaste": "Re-paste Last Output",
+            "gal.heading": "LampVoice v2.3.0 Real Dashboard Screenshots",
+            "gal.hint": "Click any screenshot to inspect full resolution",
+            "gal.c1": "① Official Key Visual (v2.3.0 Free Edition)",
+            "gal.c2": "② Home Dashboard & Quick Shortcuts",
+            "gal.c3": "③ Live AI Playground (Dark / 258ms)",
+            "gal.c4": "④ Ctrl+K Global Search & Cited Local AI Summary",
+            "gal.c5": "⑤ 100% Free Edition & Auto Updater (Dark)",
+            "gal.c6": "⑥ 100% Free Edition & Auto Updater (Light)",
+            "req.heading": "System Requirements & Distribution",
+            "req.s1l": "Operating System",
+            "req.s1v": "Windows 11 / Windows 10 (64-bit)",
+            "req.s2l": "GPU / CPU Acceleration",
+            "req.s2v": "Auto-optimized for NVIDIA CUDA (RTX), AMD Radeon / Intel Arc (Vulkan), or CPU (AVX2 / AVX512)",
+            "req.s3l": "Memory (RAM)",
+            "req.s3v": "8 GB minimum (16 GB RAM / 6 GB+ VRAM recommended for Qwen3-4B)",
+            "req.s4l": "Price & License",
+            "req.s4v": "¥0 / $0 Freeware (Personal & Commercial Use OK, unlimited devices, no account)",
+            "req.s5l": "Auto Updates",
+            "req.s5v": "Automatic startup check & SHA-256-verified lightweight delta patches (forever free, offline-safe)",
+            "req.s6l": "Official Releases",
+            "faq.heading": "Frequently Asked Questions",
+            "faq.q1": "Is LampVoice really 100% free with zero hidden paywalls?",
+            "faq.a1": "Yes, 100% free forever. There are zero character limits, zero trial timers, zero paywalls, and zero account requirements. Every feature—dictation, AI polishing, voice edit commands, translation, Voice Web Search, Ctrl+K search, dictionary, snippets, and future updates—is permanently unlocked.",
+            "faq.q2": "Can I use LampVoice for work, freelance, or corporate commercial projects?",
+            "faq.a2": "Yes. Both personal and commercial/business use are 100% free. Because dictation runs completely locally on 127.0.0.1, confidential workplace text and voice stay strictly on your machine.",
+            "faq.q3": "Does it run on laptops without an NVIDIA RTX GPU?",
+            "faq.a3": "Yes. LampVoice automatically optimizes for NVIDIA CUDA, AMD Radeon / Intel Arc & integrated GPUs via Vulkan, and AVX2/AVX512 CPUs, recommending lightweight fast models on first launch.",
+            "faq.q4": "Are my voice recordings or typed text ever uploaded to the cloud?",
+            "faq.a4": "Never during dictation, polishing, or translation—everything stays strictly on 127.0.0.1 inside your PC. Only explicit opt-in Web Search queries (Right Alt + G or Ctrl+K Web Search) contact your search provider, and Incognito Mode strictly blocks Web Search and local history logging.",
+            "faq.q5": "How do updates work?",
+            "faq.a5": "LampVoice checks official GitHub Releases on startup and applies SHA-256-verified delta patches automatically (you can toggle auto-update off in Settings, and offline PCs start and run with zero network traffic).",
+            "legal.heading": "Privacy-First Architecture & Freeware Terms",
+            "legal.li1": "Zero Cloud Voice Upload: Audio, transcripts, dictionary, and history stay inside your PC (127.0.0.1); password fields are strictly excluded.",
+            "legal.li2": "Personal & Commercial Use OK (¥0): No login, no device cap, no ads, and forever-free updates.",
+            "legal.li3": "Commercial-Clear Open Source: Built on permissive MIT / Apache-2.0 / BSD components documented in THIRD_PARTY_LICENSES.txt.",
+            "legal.readFull": "Read Full Privacy Policy & EULA ↗",
+            "legal.portal": "Visit Studio LampKeep Portal ↗",
+            "dlbox.title": "Start Using LampVoice Free Today",
+            "dlbox.sub": "Windows 11 / 10 (64-bit) · No Sign-Up · Personal & Commercial OK",
+            "dlbox.cta": "LampVoice_Setup_v2.3.0.exe ↓",
+            "dlbox.rel": "View Release Notes (GitHub) ↗"
+        }
+    };
+
+    let currentLang = "ja";
+    let currentDemo = "dictate";
+
+    function renderDemo() {
+        const d = DEMO[currentDemo][currentLang];
+        document.getElementById("demoRawLabel").textContent = d.rawLabel;
+        document.getElementById("demoOutLabel").textContent = d.outLabel;
+        document.getElementById("demoApp").textContent = d.app;
+        document.getElementById("demoShortcut").textContent = d.shortcut;
+        document.getElementById("demoPipeline").textContent = d.pipeline;
+        document.getElementById("demoRaw").textContent = d.raw;
+        document.getElementById("demoOut").textContent = d.out;
+        document.getElementById("demoMetric").textContent = d.metric;
+        document.getElementById("demoBadge").textContent = d.badge;
+    }
+
+    function applyLang(lang) {
+        currentLang = lang === "en" ? "en" : "ja";
+        document.documentElement.lang = currentLang;
+        document.documentElement.dataset.lang = currentLang;
+        const dict = I18N[currentLang];
+        document.querySelectorAll("[data-i18n]").forEach(el => {
+            const k = el.getAttribute("data-i18n");
+            if (dict[k] !== undefined) el.textContent = dict[k];
+        });
+        document.querySelectorAll("[data-lang-opt]").forEach(opt => {
+            opt.classList.toggle("is-active", opt.dataset.langOpt === currentLang);
+        });
+        renderDemo();
+        try { localStorage.setItem("lampvoice_site_lang", currentLang); } catch (_) {}
+    }
+
+    document.getElementById("langToggle").addEventListener("click", () => {
+        applyLang(currentLang === "ja" ? "en" : "ja");
+    });
+
+    document.querySelectorAll("[data-demo-mode]").forEach(btn => {
+        btn.addEventListener("click", () => {
+            currentDemo = btn.dataset.demoMode;
+            document.querySelectorAll("[data-demo-mode]").forEach(b => {
+                const active = b.dataset.demoMode === currentDemo;
+                b.classList.toggle("is-active", active);
+                b.setAttribute("aria-selected", String(active));
+            });
+            renderDemo();
+        });
+    });
+
+    // Lite YouTube Facade
+    const ytFacade = document.getElementById("lampvoiceYtFacade");
+    if (ytFacade) {
+        ytFacade.addEventListener("click", () => {
+            const id = ytFacade.getAttribute("data-yt-id");
+            const title = ytFacade.getAttribute("data-yt-title") || "LampVoice Official PV";
+            if (!id || id.includes("PENDING")) return;
+            const iframe = document.createElement("iframe");
+            iframe.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0`;
+            iframe.title = title;
+            iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+            iframe.referrerPolicy = "strict-origin-when-cross-origin";
+            iframe.allowFullscreen = true;
+            ytFacade.replaceWith(iframe);
+        }, { once: true });
+    }
+
+    // FAQ Accordion
+    document.querySelectorAll(".faq-q").forEach(btn => {
+        btn.addEventListener("click", () => {
+            const item = btn.closest(".faq-item");
+            const open = item.classList.toggle("is-open");
+            btn.setAttribute("aria-expanded", String(open));
+        });
+    });
+
+    // Lightbox
+    const box = document.getElementById("lightbox");
+    const img = document.getElementById("lightboxImg");
+    const cap = document.getElementById("lightboxCaption");
+    const closeBtn = document.getElementById("lightboxClose");
+    function closeBox() {
+        box.classList.remove("open");
+        img.removeAttribute("src");
+    }
+    document.querySelectorAll(".gallery-item").forEach(item => {
+        item.addEventListener("click", () => {
+            img.src = item.dataset.full;
+            img.alt = item.dataset.caption || "";
+            cap.textContent = item.dataset.caption || "";
+            box.classList.add("open");
+        });
+    });
+    closeBtn.addEventListener("click", closeBox);
+    box.addEventListener("click", e => { if (e.target === box) closeBox(); });
+    document.addEventListener("keydown", e => { if (e.key === "Escape") closeBox(); });
+
+    try {
+        const saved = localStorage.getItem("lampvoice_site_lang");
+        if (saved === "en" || saved === "ja") applyLang(saved);
+        else renderDemo();
+    } catch (_) {
+        renderDemo();
+    }
+})();
+</script>
+</body>
+</html>
