@@ -39,6 +39,7 @@ v2.4.2 では新ショートカット Right Alt + Q による AI 質問・解析
       { text: 'Windows版を無料ダウンロード (v2.4.2)', url: 'https://github.com/LampKeeper2026/LampVoice-Releases/releases/latest/download/LampVoice_Setup_v2.4.2.exe', isExternal: true },
       { text: 'LampVoice 特設公式サイト（SHA-256確認）', url: 'lampvoice/index.html', isExternal: false },
       { text: '公式PV (44秒) を視聴 (YouTube)', url: 'https://www.youtube.com/watch?v=g_JrTTCUU2o', isExternal: true, isSecondary: true },
+      { text: 'English Official PV (44s) (YouTube)', url: 'https://www.youtube.com/watch?v=NcwFhNb160g', isExternal: true, isSecondary: true },
       { text: '日本語30秒ショートを視聴 (YouTube)', url: 'https://www.youtube.com/shorts/DXWtavFuiDM', isExternal: true, isSecondary: true },
       { text: 'English 30s Short (YouTube)', url: 'https://www.youtube.com/shorts/wYc5bQrJb14', isExternal: true, isSecondary: true },
       { text: 'GitHub Releases (更新履歴)', url: 'https://github.com/LampKeeper2026/LampVoice-Releases/releases/latest', isExternal: true, isSecondary: true },

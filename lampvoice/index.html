@@ -96,6 +96,29 @@
         },
         {
           "@type": "VideoObject",
+          "name": "Official PV: LampVoice v2.4.2 | 100% Local AI Voice Input & Q&A for Windows (Free Early Access)",
+          "description": "44-second 100% English Official PV for LampVoice v2.4.2 by Studio LampKeep on Windows 11/10: on-device Faster-Whisper GPU + embedded Qwen3-4B polishing with zero cloud audio uploads, new Right Alt + Q AI Q&A & Analysis Dialog, 4 practical shortcuts, and Limited-Time Free Early Access through December 31, 2026 ($0).",
+          "thumbnailUrl": [
+            "https://studiolampkeep.github.io/LampKeeper2026.github.io/assets/img/optimized/lampvoice/pv_thumb_en.webp",
+            "https://i.ytimg.com/vi/NcwFhNb160g/hqdefault.jpg"
+          ],
+          "uploadDate": "2026-12-06T18:46:00+09:00",
+          "duration": "PT44S",
+          "inLanguage": "en",
+          "contentUrl": "https://www.youtube.com/watch?v=NcwFhNb160g",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/NcwFhNb160g",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Studio LampKeep (蒼灯機関)",
+            "url": "https://studiolampkeep.github.io/LampKeeper2026.github.io/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://studiolampkeep.github.io/LampKeeper2026.github.io/assets/img/brand/logo.png"
+            }
+          }
+        },
+        {
+          "@type": "VideoObject",
           "name": "【期間限定無料】話すだけで自然な文章＆AI解析！PC内完結ローカルAI音声入力『LampVoice』#Shorts",
           "description": "Windows 11/10向けローカルAI音声入力『LampVoice v2.4.2』の日本語30秒紹介ショート。自動整形と新搭載 Right Alt + Q AI 質問・解析 専用ダイアログ、2026年12月31日まで無料アーリーアクセスを紹介。",
           "thumbnailUrl": [
@@ -1228,18 +1251,33 @@
         <div class="sec-head">
             <div>
                 <div class="sec-eyebrow">Official Video Theater · v2.4.2</div>
-                <h2 class="sec-title" data-i18n="pv.heading">LampVoice v2.4.2 公式PV ＆ 日英30秒ショート動画</h2>
+                <h2 class="sec-title" data-i18n="pv.heading">LampVoice v2.4.2 日英公式PV ＆ 30秒ショート動画</h2>
             </div>
         </div>
         <p class="sec-desc" data-i18n="pv.sub">
-            YouTube プライバシー強化モード（youtube-nocookie.com）を採用し、再生ボタンをクリックするまで動画は読み込みません。用途に合わせて公式PV（44秒）・日本語ショート（30秒）・English Short（30s）をご覧いただけます。
+            YouTube プライバシー強化モード（youtube-nocookie.com）を採用し、再生ボタンをクリックするまで動画は読み込みません。右上の JA / EN 切替に連動して日本語公式PV・English Official PV（各44秒）を自動切替するほか、日英30秒ショートもご覧いただけます。
         </p>
 
-        <!-- Hero Official PV (44s) -->
+        <!-- Hero Official PV (44s — Auto-Switches JA/EN by Language Toggle) -->
         <div class="pv-layout">
             <div class="video-frame-wrap">
-                <button type="button" class="yt-facade" id="lampvoicePvFacade" data-yt-id="g_JrTTCUU2o" data-yt-title="【公式PV】LampVoice｜期間限定アーリーアクセス（2026/12/31まで）・PC内完結ローカルAI音声入力" aria-label="LampVoice v2.4.2 公式PV（44秒）を再生">
-                    <img src="../assets/img/optimized/lampvoice/pv_thumb.webp" alt="LampVoice v2.4.2 公式PV サムネイル" decoding="async" width="960" height="540">
+                <button type="button" class="yt-facade" id="lampvoicePvFacade"
+                    data-yt-id="g_JrTTCUU2o"
+                    data-yt-id-ja="g_JrTTCUU2o"
+                    data-yt-id-en="NcwFhNb160g"
+                    data-yt-title="【公式PV】LampVoice｜期間限定アーリーアクセス（2026/12/31まで）・PC内完結ローカルAI音声入力"
+                    data-yt-title-ja="【公式PV】LampVoice｜期間限定アーリーアクセス（2026/12/31まで）・PC内完結ローカルAI音声入力"
+                    data-yt-title-en="Official PV: LampVoice v2.4.2 | 100% Local AI Voice Input & Q&A for Windows (Free Early Access)"
+                    data-aria-ja="LampVoice v2.4.2 公式PV（44秒）を再生"
+                    data-aria-en="Play LampVoice v2.4.2 Official English PV (44s)"
+                    aria-label="LampVoice v2.4.2 公式PV（44秒）を再生">
+                    <img id="lampvoicePvThumb"
+                        src="../assets/img/optimized/lampvoice/pv_thumb.webp"
+                        data-src-ja="../assets/img/optimized/lampvoice/pv_thumb.webp"
+                        data-src-en="../assets/img/optimized/lampvoice/pv_thumb_en.webp"
+                        data-alt-ja="LampVoice v2.4.2 公式PV サムネイル"
+                        data-alt-en="LampVoice v2.4.2 Official English PV Thumbnail"
+                        alt="LampVoice v2.4.2 公式PV サムネイル" decoding="async" width="960" height="540">
                     <div class="yt-facade-overlay">
                         <span class="yt-play-btn" aria-hidden="true">
                             <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><polygon points="8 5 19 12 8 19 8 5"></polygon></svg>
@@ -1249,13 +1287,22 @@
                 </button>
             </div>
             <div class="pv-info">
-                <span class="pv-badge cyan">LAMPVOICE v2.4.2 · OFFICIAL PV (44s)</span>
+                <span class="pv-badge cyan" data-i18n="pv.pvBadge">LAMPVOICE v2.4.2 · OFFICIAL PV (44s)</span>
                 <h3 data-i18n="pv.pvTitle">【公式PV】LampVoice v2.4.2｜期間限定アーリーアクセス（2026/12/31まで）・PC内完結ローカルAI音声入力</h3>
                 <p data-i18n="pv.pvDesc">
                     Faster-Whisper GPU＋内蔵ローカルLLM (Qwen3-4B) による言い淀み・言い直し補正、新搭載の AI 質問・解析 専用ダイアログ（Right Alt + Q）、音声編集・翻訳・音声Web検索、そして 2026年12月31日まで無料で試せるアーリーアクセス版の全体像を実機画面とともに44秒で紹介しています。
                 </p>
                 <div class="pv-actions">
-                    <a class="btn btn-yt" href="https://www.youtube.com/watch?v=g_JrTTCUU2o" target="_blank" rel="noopener noreferrer" data-i18n="pv.watchPv">▶ 公式PV (44秒) を YouTube で視聴 ↗</a>
+                    <a class="btn btn-yt" id="lampvoicePvWatchLink"
+                        href="https://www.youtube.com/watch?v=g_JrTTCUU2o"
+                        data-href-ja="https://www.youtube.com/watch?v=g_JrTTCUU2o"
+                        data-href-en="https://www.youtube.com/watch?v=NcwFhNb160g"
+                        target="_blank" rel="noopener noreferrer" data-i18n="pv.watchPv">▶ 公式PV (44秒) を YouTube で視聴 ↗</a>
+                    <a class="btn btn-secondary" id="lampvoicePvAltLink"
+                        href="https://www.youtube.com/watch?v=NcwFhNb160g"
+                        data-href-ja="https://www.youtube.com/watch?v=NcwFhNb160g"
+                        data-href-en="https://www.youtube.com/watch?v=g_JrTTCUU2o"
+                        target="_blank" rel="noopener noreferrer" data-i18n="pv.watchAltPv">🌐 English Official PV (44s) を YouTube で視聴 ↗</a>
                     <a class="btn btn-secondary" href="https://www.youtube.com/playlist?list=PLC1SS_ldlDGU" target="_blank" rel="noopener noreferrer" data-i18n="pv.playlist">🎙️ LampVoice 再生リスト ↗</a>
                     <a class="btn btn-secondary" href="https://www.youtube.com/@StudioLampkeep" target="_blank" rel="noopener noreferrer" data-i18n="pv.channel">📺 公式チャンネル @StudioLampkeep ↗</a>
                 </div>
@@ -1766,12 +1813,14 @@
             "trust.vram": "待機時VRAM消費（自動スリープ解放）",
             "trust.local": "PC内ローカルAI完結・音声送信ゼロ",
             "trust.updates": "Microsoft Store 審査提出済み (9PGCH9P5Q8Z0)＆自動更新",
-            "pv.heading": "LampVoice v2.4.2 公式PV ＆ 日英30秒ショート動画",
-            "pv.sub": "YouTube プライバシー強化モード（youtube-nocookie.com）を採用し、再生ボタンをクリックするまで動画は読み込みません。用途に合わせて公式PV（44秒）・日本語ショート（30秒）・English Short（30s）をご覧いただけます。",
+            "pv.heading": "LampVoice v2.4.2 日英公式PV ＆ 30秒ショート動画",
+            "pv.sub": "YouTube プライバシー強化モード（youtube-nocookie.com）を採用し、再生ボタンをクリックするまで動画は読み込みません。右上の JA / EN 切替に連動して日本語公式PV・English Official PV（各44秒）を自動切替するほか、日英30秒ショートもご覧いただけます。",
+            "pv.pvBadge": "LAMPVOICE v2.4.2 · OFFICIAL PV (44s)",
             "pv.clickPv": "クリックして公式PVを再生 (44秒 · YouTube)",
             "pv.pvTitle": "【公式PV】LampVoice v2.4.2｜期間限定アーリーアクセス（2026/12/31まで）・PC内完結ローカルAI音声入力",
             "pv.pvDesc": "Faster-Whisper GPU＋内蔵ローカルLLM (Qwen3-4B) による言い淀み・言い直し補正、新搭載の AI 質問・解析 専用ダイアログ（Right Alt + Q）、音声編集・翻訳・音声Web検索、そして 2026年12月31日まで無料で試せるアーリーアクセス版の全体像を実機画面とともに44秒で紹介しています。",
             "pv.watchPv": "▶ 公式PV (44秒) を YouTube で視聴 ↗",
+            "pv.watchAltPv": "🌐 English Official PV (44s) を YouTube で視聴 ↗",
             "pv.playlist": "🎙️ LampVoice 再生リスト ↗",
             "pv.channel": "📺 公式チャンネル @StudioLampkeep ↗",
             "pv.clickJaShort": "クリックして日本語ショートを再生 (30秒)",
@@ -1887,12 +1936,14 @@
             "trust.vram": "Idle VRAM Usage (Auto-Sleep Release)",
             "trust.local": "On-Device Local AI · Zero Voice Upload",
             "trust.updates": "Microsoft Store Submitted (9PGCH9P5Q8Z0) & Delta Updates",
-            "pv.heading": "LampVoice v2.4.2 — Official PV & Dual JA/EN Shorts",
-            "pv.sub": "Powered by YouTube privacy-enhanced embeds (youtube-nocookie.com) that only load when you click play. Watch the 44s Official PV, 30s Japanese Short, or 30s English Short below.",
-            "pv.clickPv": "Click to Play Official PV (44s · YouTube)",
-            "pv.pvTitle": "[Official PV] LampVoice v2.4.2 — On-Device Local AI Voice Input (Free through Dec 31, 2026)",
-            "pv.pvDesc": "A 44-second overview of LampVoice v2.4.2 Early Access showcasing zero-upload Faster-Whisper GPU + local Qwen3-4B dictation, the new Right Alt + Q AI Q&A & Analysis Dialog, voice editing, real-time translation, and live dashboard UI.",
-            "pv.watchPv": "▶ Watch Official PV (44s) ↗",
+            "pv.heading": "LampVoice v2.4.2 — Official EN / JA PVs & 30s Shorts",
+            "pv.sub": "Powered by YouTube privacy-enhanced embeds (youtube-nocookie.com) that only load when you click play. Automatically switches between our 100% English and Japanese 44s Official PVs via the JA / EN toggle, plus both 30s Shorts below.",
+            "pv.pvBadge": "LAMPVOICE v2.4.2 · OFFICIAL ENGLISH PV (44s)",
+            "pv.clickPv": "Click to Play Official English PV (44s · YouTube)",
+            "pv.pvTitle": "Official PV: LampVoice v2.4.2 | 100% Local AI Voice Input & Q&A for Windows (Free Early Access)",
+            "pv.pvDesc": "A 44-second 100% English walkthrough of LampVoice v2.4.2 Early Access featuring real English UI screenshots: zero-upload Faster-Whisper GPU + embedded Qwen3-4B polishing, the new Right Alt + Q AI Q&A & Analysis Dialog, 4 practical shortcuts, and Free Early Access through Dec 31, 2026 ($0).",
+            "pv.watchPv": "▶ Watch Official English PV (44s) ↗",
+            "pv.watchAltPv": "🌐 Watch Japanese Official PV (44s) ↗",
             "pv.playlist": "🎙️ LampVoice Playlist ↗",
             "pv.channel": "📺 Channel @StudioLampkeep ↗",
             "pv.clickJaShort": "Click to Play Japanese Short (30s)",
@@ -2010,6 +2061,32 @@
             if (nextFull) fig.dataset.full = nextFull;
             if (nextCap) fig.dataset.caption = nextCap;
         });
+        const pvFacade = document.getElementById("lampvoicePvFacade");
+        const pvThumb = document.getElementById("lampvoicePvThumb");
+        const pvWatchLink = document.getElementById("lampvoicePvWatchLink");
+        const pvAltLink = document.getElementById("lampvoicePvAltLink");
+        if (pvFacade) {
+            const nextId = currentLang === "en" ? pvFacade.dataset.ytIdEn : pvFacade.dataset.ytIdJa;
+            const nextTitle = currentLang === "en" ? pvFacade.dataset.ytTitleEn : pvFacade.dataset.ytTitleJa;
+            const nextAria = currentLang === "en" ? pvFacade.dataset.ariaEn : pvFacade.dataset.ariaJa;
+            if (nextId) pvFacade.setAttribute("data-yt-id", nextId);
+            if (nextTitle) pvFacade.setAttribute("data-yt-title", nextTitle);
+            if (nextAria) pvFacade.setAttribute("aria-label", nextAria);
+        }
+        if (pvThumb) {
+            const nextThumbSrc = currentLang === "en" ? pvThumb.dataset.srcEn : pvThumb.dataset.srcJa;
+            const nextThumbAlt = currentLang === "en" ? pvThumb.dataset.altEn : pvThumb.dataset.altJa;
+            if (nextThumbSrc) pvThumb.src = nextThumbSrc;
+            if (nextThumbAlt) pvThumb.alt = nextThumbAlt;
+        }
+        if (pvWatchLink) {
+            const nextHref = currentLang === "en" ? pvWatchLink.dataset.hrefEn : pvWatchLink.dataset.hrefJa;
+            if (nextHref) pvWatchLink.href = nextHref;
+        }
+        if (pvAltLink) {
+            const nextAltHref = currentLang === "en" ? pvAltLink.dataset.hrefEn : pvAltLink.dataset.hrefJa;
+            if (nextAltHref) pvAltLink.href = nextAltHref;
+        }
         renderDemo();
         try { localStorage.setItem("lampvoice_site_lang", currentLang); } catch (_) {}
     }

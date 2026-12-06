@@ -16,7 +16,7 @@ Studio LampKeep（蒼灯機関）の公式ポータルサイトです。GitHub P
    - **公式インストーラー**: [LampVoice_Setup_v2.4.2.exe](https://github.com/LampKeeper2026/LampVoice-Releases/releases/latest/download/LampVoice_Setup_v2.4.2.exe)（約227MB / SHA-256: `8a97a14e782048080515c4d271727785bda17c0e6b4deb3635db234a3fd82f77`）
    - **GitHub Releases**: [https://github.com/LampKeeper2026/LampVoice-Releases/releases/latest](https://github.com/LampKeeper2026/LampVoice-Releases/releases/latest)
    - **個別特設ページ**: [https://studiolampkeep.github.io/LampKeeper2026.github.io/lampvoice/](https://studiolampkeep.github.io/LampKeeper2026.github.io/lampvoice/)
-   - **公式動画 (YouTube)**: [公式PV (44秒)](https://www.youtube.com/watch?v=g_JrTTCUU2o) / [日本語30秒ショート](https://www.youtube.com/shorts/DXWtavFuiDM) / [English 30s Short](https://www.youtube.com/shorts/wYc5bQrJb14) / [@StudioLampkeep](https://www.youtube.com/@StudioLampkeep)
+   - **公式動画 (YouTube)**: [公式PV (44秒)](https://www.youtube.com/watch?v=g_JrTTCUU2o) / [English Official PV (44s)](https://www.youtube.com/watch?v=NcwFhNb160g) / [日本語30秒ショート](https://www.youtube.com/shorts/DXWtavFuiDM) / [English 30s Short](https://www.youtube.com/shorts/wYc5bQrJb14) / [@StudioLampkeep](https://www.youtube.com/@StudioLampkeep)
    - **ポリシー・規約**: [lampvoice-privacy.html](lampvoice-privacy.html)
 
 2. **LampDrop：混沌迷宮の蒼き灯火 (LampDrop: Chaos Labyrinth)** — `v1.0.72` (Google Play 公開中)
