@@ -38,8 +38,8 @@ v2.3.1 ではデュアルレイヤー・ショートカット取りこぼし対�
     links: [
       { text: 'Windows版を無料ダウンロード (v2.3.1)', url: 'https://github.com/LampKeeper2026/LampVoice-Releases/releases/latest/download/LampVoice_Setup_v2.3.1.exe', isExternal: true },
       { text: 'LampVoice 特設公式サイト（SHA-256確認）', url: 'lampvoice/index.html', isExternal: false },
-      { text: '公式PVを視聴 (YouTube)', url: 'https://www.youtube.com/watch?v=m2CF12iArV0', isExternal: true, isSecondary: true },
-      { text: '30秒紹介ショート (YouTube)', url: 'https://www.youtube.com/shorts/VaOWjQL32ug', isExternal: true, isSecondary: true },
+      { text: '30秒紹介ショートを視聴 (YouTube)', url: 'https://www.youtube.com/shorts/VaOWjQL32ug', isExternal: true, isSecondary: true },
+      { text: '公式 YouTube (@StudioLampkeep)', url: 'https://www.youtube.com/@StudioLampkeep', isExternal: true, isSecondary: true },
       { text: 'GitHub Releases (更新履歴)', url: 'https://github.com/LampKeeper2026/LampVoice-Releases/releases/latest', isExternal: true, isSecondary: true },
       { text: 'プライバシーポリシー・利用規約', url: 'lampvoice-privacy.html', isExternal: false, isSecondary: true }
     ]

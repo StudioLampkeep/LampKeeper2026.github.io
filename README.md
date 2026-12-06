@@ -16,7 +16,7 @@ Studio LampKeep（蒼灯機関）の公式ポータルサイトです。GitHub P
    - **公式インストーラー**: [LampVoice_Setup_v2.3.1.exe](https://github.com/LampKeeper2026/LampVoice-Releases/releases/latest/download/LampVoice_Setup_v2.3.1.exe)
    - **GitHub Releases**: [https://github.com/LampKeeper2026/LampVoice-Releases/releases/latest](https://github.com/LampKeeper2026/LampVoice-Releases/releases/latest)
    - **個別特設ページ**: [https://studiolampkeep.github.io/LampKeeper2026.github.io/lampvoice/](https://studiolampkeep.github.io/LampKeeper2026.github.io/lampvoice/)
-   - **公式動画 (YouTube)**: [公式PV](https://www.youtube.com/watch?v=m2CF12iArV0) / [30秒紹介ショート](https://www.youtube.com/shorts/VaOWjQL32ug)
+   - **公式動画 (YouTube)**: [30秒紹介ショート](https://www.youtube.com/shorts/VaOWjQL32ug) / [@StudioLampkeep](https://www.youtube.com/@StudioLampkeep)
    - **ポリシー・規約**: [lampvoice-privacy.html](lampvoice-privacy.html)
 
 2. **LampDrop：混沌迷宮の蒼き灯火 (LampDrop: Chaos Labyrinth)** — `v1.0.72` (Google Play 公開中)
