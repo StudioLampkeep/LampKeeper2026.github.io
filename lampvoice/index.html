@@ -926,12 +926,19 @@
             margin-bottom: 8px;
         }
         .verify-code-meta {
-            font-size: 0.72rem;
+            font-size: 0.76rem;
             font-weight: 700;
             color: #7eeeff;
-            text-transform: uppercase;
-            letter-spacing: 0.06em;
-            margin-bottom: 4px;
+            letter-spacing: 0.03em;
+            margin-bottom: 5px;
+        }
+        .verify-grid-codes {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px;
+        }
+        @media (max-width: 900px) {
+            .verify-grid-codes { grid-template-columns: 1fr; }
         }
         .verify-code-val {
             flex: 1;
@@ -1076,30 +1083,6 @@
                     <span data-i18n="hero.meta1">インストーラー: LampVoice_Setup_v2.3.1.exe (約223MB / SHA-256検証済み)</span>
                     <a href="../lampvoice-privacy.html" data-i18n="hero.meta2">プライバシーポリシー＆アーリーアクセス利用規約</a>
                 </div>
-
-                <!-- Windows SmartScreen & SHA-256 Verification Reassurance Card -->
-                <div class="verify-card" id="smartscreenVerifyCard">
-                    <div class="verify-head">
-                        <div class="verify-title" data-i18n="verify.title">🛡 安心インストールガイド（SmartScreen 警告・SHA-256 検証）</div>
-                        <span class="verify-badge" data-i18n="verify.badge">公式 SHA-256 公開済み</span>
-                    </div>
-                    <p class="verify-steps" data-i18n="verify.steps">
-                        個人スタジオ配布の未署名インストーラーのため、初回実行時に Windows Defender SmartScreen の青い画面「Windows によって PC が保護されました」が表示される場合があります。①「詳細情報」をクリック → ②「実行」をクリックしてインストールを開始してください。
-                    </p>
-                    <div class="verify-code-meta" data-i18n="verify.hashLabel">LampVoice_Setup_v2.3.1.exe 公式 SHA-256 チェックサム</div>
-                    <div class="verify-code-row">
-                        <code class="verify-code-val" id="setupSha256Val">bc7dbe8432ffffba97bd778cee0d0f00b14344be2edd5b3bd24447b6c6959076</code>
-                        <button type="button" class="btn-copy-mini" data-copy-el="setupSha256Val" data-i18n="verify.copyBtn">コピー</button>
-                    </div>
-                    <div class="verify-code-meta" data-i18n="verify.psLabel">PowerShell 整合性チェックコマンド</div>
-                    <div class="verify-code-row">
-                        <code class="verify-code-val" id="setupPsCmd">Get-FileHash .\LampVoice_Setup_v2.3.1.exe -Algorithm SHA256</code>
-                        <button type="button" class="btn-copy-mini" data-copy-el="setupPsCmd" data-i18n="verify.copyBtn">コピー</button>
-                    </div>
-                    <div class="verify-store-note" data-i18n="verify.storeNote">
-                        📦 現在 Microsoft Store での公式配信（MSIX）も準備中です。ストア公開後は SmartScreen 警告なしでワンクリック導入・自動更新に対応します。
-                    </div>
-                </div>
             </div>
 
             <!-- Interactive 4-Mode Live Dictation Demo -->
@@ -1138,6 +1121,36 @@
                     <span id="demoMetric">196ms〜 · RTX / Vulkan / CPU 自動最適化</span>
                     <span class="demo-local" id="demoBadge">0 bytes クラウド送信</span>
                 </div>
+            </div>
+        </div>
+
+        <!-- Windows SmartScreen & SHA-256 Verification Reassurance Card (Full-Width) -->
+        <div class="verify-card" id="smartscreenVerifyCard">
+            <div class="verify-head">
+                <div class="verify-title" data-i18n="verify.title">🛡 安心インストールガイド（SmartScreen 警告・SHA-256 検証）</div>
+                <span class="verify-badge" data-i18n="verify.badge">公式 SHA-256 公開済み</span>
+            </div>
+            <p class="verify-steps" data-i18n="verify.steps">
+                個人スタジオ配布の未署名インストーラーのため、初回実行時に Windows Defender SmartScreen の青い画面「Windows によって PC が保護されました」が表示される場合があります。①「詳細情報」をクリック → ②「実行」をクリックしてインストールを開始してください。
+            </p>
+            <div class="verify-grid-codes">
+                <div>
+                    <div class="verify-code-meta" data-i18n="verify.hashLabel">LampVoice_Setup_v2.3.1.exe 公式 SHA-256 チェックサム</div>
+                    <div class="verify-code-row">
+                        <code class="verify-code-val" id="setupSha256Val">bc7dbe8432ffffba97bd778cee0d0f00b14344be2edd5b3bd24447b6c6959076</code>
+                        <button type="button" class="btn-copy-mini" data-copy-el="setupSha256Val" data-i18n="verify.copyBtn">コピー</button>
+                    </div>
+                </div>
+                <div>
+                    <div class="verify-code-meta" data-i18n="verify.psLabel">PowerShell 整合性チェックコマンド</div>
+                    <div class="verify-code-row">
+                        <code class="verify-code-val" id="setupPsCmd">Get-FileHash .\LampVoice_Setup_v2.3.1.exe -Algorithm SHA256</code>
+                        <button type="button" class="btn-copy-mini" data-copy-el="setupPsCmd" data-i18n="verify.copyBtn">コピー</button>
+                    </div>
+                </div>
+            </div>
+            <div class="verify-store-note" data-i18n="verify.storeNote">
+                📦 現在 Microsoft Store での公式配信（MSIX）も準備中です。ストア公開後は SmartScreen 警告なしでワンクリック導入・自動更新に対応します。
             </div>
         </div>
 
