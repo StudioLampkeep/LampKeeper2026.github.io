@@ -11,12 +11,12 @@ Studio LampKeep（蒼灯機関）の公式ポータルサイトです。GitHub P
 ## 🌟 公開中タイトル (Released)
 
 1. **LampVoice｜期間限定アーリーアクセス・100%ローカルAI音声入力（2026年12月31日まで無料）** — `v2.4.2` (Windows 11 / 10 64-bit)
-   - **ジャンル**: PC内完結ローカルAI音声入力ユーティリティ（アカウント登録不要・音声データ送信ゼロ・Microsoft Store MSIX 準備中）
-   - **特徴**: WASAPI 優先・CUDA `float16` 対応の Faster-Whisper GPU＋内蔵ローカルLLM (Qwen3-4B等 / llama.cpp) による高精度日本語音声認識＆AI自動整形・待機時VRAM 0MB、外部ゼロロック適用による確実な自動再起動アップデート、デュアルレイヤー高信頼ショートカット、無音の起動時右下ロゴMV、音声編集コマンド (`Right Alt + Space`)、リアルタイム翻訳 (`Right Alt + T`)、音声Web検索 (`Right Alt + G`)＆`Ctrl+K`横断検索。
-   - **公式インストーラー**: [LampVoice_Setup_v2.4.2.exe](https://github.com/LampKeeper2026/LampVoice-Releases/releases/latest/download/LampVoice_Setup_v2.4.2.exe)
+   - **ジャンル**: PC内完結ローカルAI音声入力ユーティリティ（アカウント登録不要・音声データ送信ゼロ・Microsoft Store MSIX 審査提出済み・公開準備中 / Store ID `9PGCH9P5Q8Z0`）
+   - **特徴**: 新搭載 **AI 質問・解析 専用ダイアログ (`Right Alt + Q`)**（選択コード・文章のローカルLLM解析・Markdown/コード表示・マルチターン対話・元のアプリへ直接挿入）に加え、WASAPI 優先・CUDA `float16` 対応の Faster-Whisper GPU＋内蔵ローカルLLM (Qwen3-4B等 / llama.cpp) による高精度日本語音声認識＆AI自動整形・待機時VRAM 0MB、外部ゼロロック適用による確実な自動再起動アップデート、デュアルレイヤー高信頼ショートカット、音声編集コマンド (`Right Alt + Space`)、リアルタイム翻訳 (`Right Alt + T`)、音声Web検索 (`Right Alt + G`)＆`Ctrl+K`横断検索。
+   - **公式インストーラー**: [LampVoice_Setup_v2.4.2.exe](https://github.com/LampKeeper2026/LampVoice-Releases/releases/latest/download/LampVoice_Setup_v2.4.2.exe)（約227MB / SHA-256: `8a97a14e782048080515c4d271727785bda17c0e6b4deb3635db234a3fd82f77`）
    - **GitHub Releases**: [https://github.com/LampKeeper2026/LampVoice-Releases/releases/latest](https://github.com/LampKeeper2026/LampVoice-Releases/releases/latest)
    - **個別特設ページ**: [https://studiolampkeep.github.io/LampKeeper2026.github.io/lampvoice/](https://studiolampkeep.github.io/LampKeeper2026.github.io/lampvoice/)
-   - **公式動画 (YouTube)**: [30秒紹介ショート](https://www.youtube.com/shorts/VaOWjQL32ug) / [@StudioLampkeep](https://www.youtube.com/@StudioLampkeep)
+   - **公式動画 (YouTube)**: [公式PV (44秒)](https://www.youtube.com/watch?v=g_JrTTCUU2o) / [日本語30秒ショート](https://www.youtube.com/shorts/DXWtavFuiDM) / [English 30s Short](https://www.youtube.com/shorts/wYc5bQrJb14) / [@StudioLampkeep](https://www.youtube.com/@StudioLampkeep)
    - **ポリシー・規約**: [lampvoice-privacy.html](lampvoice-privacy.html)
 
 2. **LampDrop：混沌迷宮の蒼き灯火 (LampDrop: Chaos Labyrinth)** — `v1.0.72` (Google Play 公開中)

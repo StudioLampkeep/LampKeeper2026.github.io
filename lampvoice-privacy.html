@@ -285,7 +285,7 @@
 
         <h2>2. アプリケーション内での 100% ローカル処理</h2>
         <ul>
-            <li>マイクからの音声入力、Faster-Whisper によるローカル音声認識、内蔵ローカル LLM（Vulkan / CUDA / CPU 対応 llama.cpp）による文章整形・音声編集コマンド・リアルタイム翻訳、カーソル前後文脈の読み取り（パスワード入力欄は技術的に完全除外）、個人辞書、音声スニペット、および入力履歴データベース（SQLite）は、すべてお客様の PC 内部（<code>127.0.0.1</code>）で処理されます。</li>
+            <li>マイクからの音声入力、Faster-Whisper によるローカル音声認識、内蔵ローカル LLM（Vulkan / CUDA / CPU 対応 llama.cpp）による文章整形・<strong>AI 質問・解析 専用ダイアログ（<code>Right Alt + Q</code>）</strong>・音声編集コマンド・リアルタイム翻訳、カーソル前後文脈の読み取り（パスワード入力欄は技術的に完全除外）、個人辞書、音声スニペット、および入力履歴データベース（SQLite）は、すべてお客様の PC 内部（<code>127.0.0.1</code>）で処理されます。</li>
             <li><strong>シークレットモード（Incognito Mode）</strong>を有効にしている間は、入力履歴はローカル PC 内ディスクにも一切保存されず、外部 Web 検索も技術的に完全遮断されます。</li>
             <li><strong>アーリーアクセス期限の整合性保護</strong>：利用期限（2026年12月31日 23:59:59 JST）を適切に判定するため、端末ローカルに署名付きタイムスタンプ（<code>%LOCALAPPDATA%</code>・<code>%APPDATA%</code>・<code>HKCU</code> レジストリ）を保存し、オンライン時のみ公開 HTTP 応答ヘッダの <code>Date</code> 情報を用いて時刻検証を行う場合があります（音声・テキスト・個人情報は一切送信しません）。</li>
         </ul>
@@ -293,8 +293,8 @@
         <h2>3. オプトイン機能および任意の外部通信について</h2>
         <p>通常の音声入力・文章整形・翻訳では外部通信を行いません。以下の利用者が明示的に選択・操作する機能およびアップデート確認に限り、必要最小限の通信が発生します。</p>
         <ul>
-            <li><strong>オプトイン Web 検索機能（設定でオフ可能・シークレットモード時は完全遮断）</strong>：利用者が音声 Web 検索（<code>Right Alt + G</code>）、検索意図を含む音声コマンド、またはダッシュボードの <code>Ctrl+K</code> Web 検索を実行した場合のみ、検索クエリを設定済みの検索プロバイダ（自動モードでは Wikipedia / Google News RSS / DuckDuckGo、または任意設定の Brave Search API / Tavily / SearXNG）へ送信します。検索結果の要約は PC 内のローカル LLM で生成します。</li>
-            <li><strong>公式自動アップデート確認・差分取得</strong>：スタンドアロン版では起動時の自動確認または「今すぐアップデートを確認」実行時に、GitHub Releases（<code>LampKeeper2026/LampVoice-Releases</code>）から公開マニフェストおよび SHA-256 検証済み差分パッケージを取得します（音声・履歴・個人情報は一切送信しません。アーリーアクセス期間終了後も最新版へのアップデート確認・適用に対応します）。Microsoft Store（MSIX）版では Microsoft Store が更新を管理します。</li>
+            <li><strong>オプトイン Web 検索機能（設定でオフ可能・シークレットモード時は完全遮断）</strong>：利用者が音声 Web 検索（<code>Right Alt + G</code>）、AI 質問・解析ダイアログ内の「Web検索併用」トグル、検索意図を含む音声コマンド、またはダッシュボードの <code>Ctrl+K</code> Web 検索を明示的に実行した場合のみ、検索クエリを設定済みの検索プロバイダ（自動モードでは Wikipedia / Google News RSS / DuckDuckGo、または任意設定の Brave Search API / Tavily / SearXNG）へ送信します。検索結果の要約は PC 内のローカル LLM で生成します。</li>
+            <li><strong>公式自動アップデート確認・差分取得</strong>：スタンドアロン版では起動時の自動確認または「今すぐアップデートを確認」実行時に、GitHub Releases（<code>LampKeeper2026/LampVoice-Releases</code>）から公開マニフェストおよび SHA-256 検証済み差分パッケージを取得します（音声・履歴・個人情報は一切送信しません。アーリーアクセス期間終了後も最新版へのアップデート確認・適用に対応します）。Microsoft Store（MSIX・Store ID <code>9PGCH9P5Q8Z0</code>、審査提出済み・公開準備中）版では Microsoft Store が更新を管理します。</li>
             <li><strong>オープンソース AI モデルのダウンロード</strong>：利用者がモデル管理画面からダウンロードを選択した場合に限り、Hugging Face 等の公開リポジトリからモデルファイルを取得します。</li>
             <li><strong>任意設定の外部 LLM エンドポイント</strong>：詳細設定で利用者ご自身が Ollama や OpenAI 互換サーバー URL を指定した場合に限り、指定先へ通信します。</li>
         </ul>
@@ -338,7 +338,7 @@
 
         <h2>2. 100% Local On-Device Processing</h2>
         <ul>
-            <li>All voice capture, Faster-Whisper transcription, bundled local LLM (llama.cpp with Vulkan / CUDA / CPU) text polishing, voice edit commands, real-time translation, surrounding cursor context reading (password fields are strictly excluded), personal dictionary, voice snippets, and SQLite dictation history execute exclusively inside your local PC (<code>127.0.0.1</code>).</li>
+            <li>All voice capture, Faster-Whisper transcription, bundled local LLM (llama.cpp with Vulkan / CUDA / CPU) text polishing, the dedicated <strong>AI Q&amp;A &amp; Analysis Dialog (<code>Right Alt + Q</code>)</strong>, voice edit commands, real-time translation, surrounding cursor context reading (password fields are strictly excluded), personal dictionary, voice snippets, and SQLite dictation history execute exclusively inside your local PC (<code>127.0.0.1</code>).</li>
             <li>While <strong>Incognito Mode</strong> is enabled, transcripts are never written to local disk and external Web Search is strictly blocked.</li>
             <li><strong>Early Access Window Integrity</strong>: To accurately enforce the Early Access evaluation period (through December 31, 2026 23:59:59 JST), LampVoice stores signed local high-water timestamps in <code>%LOCALAPPDATA%</code>, <code>%APPDATA%</code>, and <code>HKCU</code> Registry, and when online may inspect public HTTPS response <code>Date</code> headers without transmitting any voice, text, or personal data.</li>
         </ul>
@@ -346,8 +346,8 @@
         <h2>3. Optional &amp; Opt-In Network Requests</h2>
         <p>Standard dictation and polishing perform zero network traffic. Network requests occur only for explicit user-controlled features and update checks:</p>
         <ul>
-            <li><strong>Opt-In Web Search (Toggleable &amp; Blocked in Incognito)</strong>: Only when you explicitly invoke Voice Web Search (<code>Right Alt + G</code>), a search-intent voice command, or Dashboard <code>Ctrl+K</code> Web Search is the query sent to your configured search provider (Wikipedia / Google News RSS / DuckDuckGo in Auto mode, or optional Brave / Tavily / SearXNG). Answer synthesis runs locally on your PC.</li>
-            <li><strong>Automatic Delta Updates</strong>: Standalone builds fetch public release manifests and SHA-256-verified delta patches exclusively from GitHub Releases (<code>LampKeeper2026/LampVoice-Releases</code>) with zero voice, transcript, or personal data transmitted. Update checks remain active even after the Early Access window ends so you can transition smoothly to newer releases. Microsoft Store (MSIX) builds receive updates automatically via Microsoft Store.</li>
+            <li><strong>Opt-In Web Search (Toggleable &amp; Blocked in Incognito)</strong>: Only when you explicitly invoke Voice Web Search (<code>Right Alt + G</code>), enable the optional "With Web Search" toggle in the AI Q&amp;A Dialog, issue a search-intent voice command, or run Dashboard <code>Ctrl+K</code> Web Search is the query sent to your configured search provider (Wikipedia / Google News RSS / DuckDuckGo in Auto mode, or optional Brave / Tavily / SearXNG). Answer synthesis runs locally on your PC.</li>
+            <li><strong>Automatic Delta Updates</strong>: Standalone builds fetch public release manifests and SHA-256-verified delta patches exclusively from GitHub Releases (<code>LampKeeper2026/LampVoice-Releases</code>) with zero voice, transcript, or personal data transmitted. Update checks remain active even after the Early Access window ends so you can transition smoothly to newer releases. Microsoft Store (MSIX, Store ID <code>9PGCH9P5Q8Z0</code>, submitted for review &amp; preparing for publication) builds receive updates automatically via Microsoft Store.</li>
             <li><strong>Open-Source AI Model Downloads</strong>: Downloading optional Whisper or Qwen3 GGUF models connects directly to Hugging Face only when initiated by you.</li>
             <li><strong>Custom External LLM Endpoints</strong>: Only contacted if you manually enter an Ollama or OpenAI-compatible URL in Advanced Settings.</li>
         </ul>

@@ -13,33 +13,34 @@ const APP_DATA = {
       { label: '提供形態・無料期間', value: '期間限定アーリーアクセス ¥0（2026年12月31日 23:59 JST まで無料・アカウント登録不要）' },
       { label: 'ローカルAIエンジン', value: 'Faster-Whisper GPU ＋ 内蔵ローカルLLM (Qwen3-4B 等 / llama.cpp) 標準内包' },
       { label: 'GPU / CPU対応', value: 'NVIDIA CUDA (RTX)・AMD Radeon / Intel Arc (Vulkan)・CPU 自動最適化＆待機時VRAM 0MB' },
-      { label: '主要ショートカット', value: 'Right Alt (音声入力) / Right Alt+Space (音声編集) / Right Alt+T (翻訳) / Right Alt+G (Web検索) / Ctrl+K (横断検索)' },
-      { label: 'プライバシー＆配布', value: '音声データ外部送信ゼロ (127.0.0.1完結・シークレット遮断) / SHA-256検証済み差分更新・Microsoft Store (MSIX) 準備中' }
+      { label: '主要ショートカット', value: 'Right Alt (音声入力) / Right Alt+Q (AI質問・解析) / Right Alt+Space (音声編集) / Right Alt+T (翻訳) / Right Alt+G (Web検索) / Ctrl+K (横断検索)' },
+      { label: 'プライバシー＆配布', value: '音声送信ゼロ (127.0.0.1完結・シークレット遮断) / Microsoft Store 審査提出済み・公開準備中 (Store ID: 9PGCH9P5Q8Z0) / SHA-256検証済み直接インストーラー (約227MB)' }
     ],
-    description: `毎日の入力作業を支える、PC内完結のWindows向けローカルAI音声入力ユーティリティです。現バージョン（v2.4.2）は Studio LampKeep（蒼灯機関）の期間限定アーリーアクセスとして、2026年12月31日までアカウント登録・課金不要で無料体験いただけます。
+    description: `毎日の入力作業と思考を支える、PC内完結のWindows向けローカルAI音声入力ユーティリティです。現バージョン（v2.4.2）は Studio LampKeep（蒼灯機関）の期間限定アーリーアクセスとして、2026年12月31日までアカウント登録・課金不要で無料体験いただけます。
 Faster-Whisper GPU と内蔵ローカルLLM（Qwen3-4B 等）を標準内包し、言い淀み・言い直し補正、アプリ別の敬語・トーン適応、選択テキストの音声編集コマンド（Right Alt + Space）、リアルタイム翻訳（Right Alt + T）、音声Web検索（Right Alt + G）＆ Ctrl+K 横断検索まで PC 内で完結。
-v2.4.2 では新ショートカット Right Alt + Q による AI 質問・解析モード＆専用ダイアログ（選択テキスト解析・Markdown／コード表示・フォローアップ対話・元のアプリへ挿入・任意Web検索併用）を新搭載し、WASAPI 優先・CUDA float16 対応の日本語音声認識や確実な自動アップデートとあわせて日常の思考・開発作業をさらに加速します。`,
+v2.4.2 では新ショートカット Right Alt + Q による AI 質問・解析 専用ダイアログ（任意アプリの選択テキスト自動取り込み・Markdown／コード表示・マルチターン追加質問・元のアプリへ直接挿入・任意Web検索併用）を新搭載しました。Microsoft Store（Store ID: 9PGCH9P5Q8Z0）へ審査提出済み・公開準備中の間も、SHA-256検証済みインストーラーからすぐにお試しいただけます。`,
     features: [
-      '期間限定アーリーアクセス ¥0（2026年12月31日まで無料）：アカウント登録不要で音声認識・AI整形・翻訳・編集・Web検索の全機能を制限なく体験可能',
+      '【NEW】AI 質問・解析 専用ダイアログ (Right Alt + Q)：選択中のコードや文章をローカルLLM（Qwen3-4B）で即時解析し、Markdown／コード表示・追加質問・ワンクリックで元のアプリへ挿入',
+      '期間限定アーリーアクセス ¥0（2026年12月31日まで無料）：アカウント登録不要で音声認識・AI整形・AI質問・翻訳・編集・Web検索の全機能を制限なく体験可能',
       '日本語音声認識＆ローカルAI整形の大幅精度向上：WASAPI 優先・CUDA float16・音韻誤認識修正・数字スペース最適化・文脈混入防止＆待機時VRAM 0MB自動スリープ',
       'デュアルレイヤー高信頼ホットキー：WH_KEYBOARD_LL＋Raw Input連動でスリープ復帰後や高負荷時のショートカット取りこぼしを根本解消',
-      'アプリ別トーン自動適応＆前後文脈理解：Gmail敬語／Slack簡潔トーン／VS Code技術文脈へ自動最適化（パスワード欄は完全除外）',
-      '音声編集コマンド (Right Alt + Space) ＆ リアルタイム翻訳 (Right Alt + T) ＆ 音声Web検索 (Right Alt + G)：シークレット時は外部検索を完全遮断',
-      '外部ゼロロック適用による確実な自動再起動アップデート・無音の起動時右下ロゴMV（設定オン/オフ可）・Microsoft Store (MSIX) 公式配信準備中'
+      'アプリ別トーン自動適応＆音声編集・翻訳・検索：Gmail敬語／Slack簡潔／VS Code技術文脈、Right Alt+Space編集、Right Alt+T翻訳、Right Alt+G Web検索＆Ctrl+K横断検索',
+      'Microsoft Store 審査提出済み・公開準備中（Store ID: 9PGCH9P5Q8Z0）＆ SHA-256検証済み直接インストーラー（約227MB）・外部ゼロロック自動再起動アップデート'
     ],
     gallery: [
       { src: 'assets/img/optimized/lampvoice/feature_graphic.webp', thumb: 'assets/img/optimized/lampvoice/feature_graphic_thumb.webp', caption: '公式キービジュアル：LampVoice v2.4.2（期間限定アーリーアクセス・2026/12/31まで無料）' },
-      { src: 'assets/img/optimized/lampvoice/screen_01_home.webp', thumb: 'assets/img/optimized/lampvoice/screen_01_home_thumb.webp', caption: '① ホームダッシュボード：入力統計・クイックショートカット・アーリーアクセス案内' },
-      { src: 'assets/img/optimized/lampvoice/screen_02_ai_sandbox.webp', thumb: 'assets/img/optimized/lampvoice/screen_02_ai_sandbox_thumb.webp', caption: '② ライブ AI プレイグラウンド：言い直し・フィラー自動整形（Local LLM 258ms）' },
-      { src: 'assets/img/optimized/lampvoice/screen_03_web_search.webp', thumb: 'assets/img/optimized/lampvoice/screen_03_web_search_thumb.webp', caption: '③ Ctrl+K 横断検索＆音声Web検索：出典リンク付きローカルLLM要約' },
-      { src: 'assets/img/optimized/lampvoice/screen_04_early_access_dark.webp', thumb: 'assets/img/optimized/lampvoice/screen_04_early_access_dark_thumb.webp', caption: '④ 期間限定アーリーアクセス＆自動差分アップデートセンター（Darkテーマ）' },
-      { src: 'assets/img/optimized/lampvoice/screen_05_startup_mv_settings.webp', thumb: 'assets/img/optimized/lampvoice/screen_05_startup_mv_settings_thumb.webp', caption: '⑤ 一般設定：起動時ロゴMV（無音）右下表示トグル＆プレビュー機能' }
+      { src: 'assets/img/optimized/lampvoice/screen_02_ai_ask_dialog.webp', thumb: 'assets/img/optimized/lampvoice/screen_02_ai_ask_dialog_thumb.webp', caption: '① 【NEW】AI 質問・解析 専用ダイアログ（Right Alt + Q・VS Code選択コードのローカル解析＆元のアプリへ挿入）' },
+      { src: 'assets/img/optimized/lampvoice/screen_01_home.webp', thumb: 'assets/img/optimized/lampvoice/screen_01_home_thumb.webp', caption: '② ホームダッシュボード：入力統計・Right Alt + Q 含むクイックショートカット・90日アクティビティ' },
+      { src: 'assets/img/optimized/lampvoice/screen_03_ai_playground.webp', thumb: 'assets/img/optimized/lampvoice/screen_03_ai_playground_thumb.webp', caption: '③ ライブ AI プレイグラウンド＆ローカルモデル管理（Whisper large-v3-turbo ＋ Qwen3-4B AI質問・解析）' },
+      { src: 'assets/img/optimized/lampvoice/screen_04_global_search.webp', thumb: 'assets/img/optimized/lampvoice/screen_04_global_search_thumb.webp', caption: '④ Ctrl+K 横断検索パレット：AI質問履歴・音声入力履歴・個人辞書・Web検索を一瞬で横断' },
+      { src: 'assets/img/optimized/lampvoice/screen_05_settings_store.webp', thumb: 'assets/img/optimized/lampvoice/screen_05_settings_store_thumb.webp', caption: '⑤ 設定：期間限定アーリーアクセス＆Microsoft Store 管理（Store ID: 9PGCH9P5Q8Z0・Darkテーマ）' }
     ],
     links: [
       { text: 'Windows版を無料ダウンロード (v2.4.2)', url: 'https://github.com/LampKeeper2026/LampVoice-Releases/releases/latest/download/LampVoice_Setup_v2.4.2.exe', isExternal: true },
       { text: 'LampVoice 特設公式サイト（SHA-256確認）', url: 'lampvoice/index.html', isExternal: false },
-      { text: '30秒紹介ショートを視聴 (YouTube)', url: 'https://www.youtube.com/shorts/VaOWjQL32ug', isExternal: true, isSecondary: true },
-      { text: '公式 YouTube (@StudioLampkeep)', url: 'https://www.youtube.com/@StudioLampkeep', isExternal: true, isSecondary: true },
+      { text: '公式PV (44秒) を視聴 (YouTube)', url: 'https://www.youtube.com/watch?v=g_JrTTCUU2o', isExternal: true, isSecondary: true },
+      { text: '日本語30秒ショートを視聴 (YouTube)', url: 'https://www.youtube.com/shorts/DXWtavFuiDM', isExternal: true, isSecondary: true },
+      { text: 'English 30s Short (YouTube)', url: 'https://www.youtube.com/shorts/wYc5bQrJb14', isExternal: true, isSecondary: true },
       { text: 'GitHub Releases (更新履歴)', url: 'https://github.com/LampKeeper2026/LampVoice-Releases/releases/latest', isExternal: true, isSecondary: true },
       { text: 'プライバシーポリシー・利用規約', url: 'lampvoice-privacy.html', isExternal: false, isSecondary: true }
     ]
