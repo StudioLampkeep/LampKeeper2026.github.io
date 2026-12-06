@@ -133,6 +133,45 @@ v2.4.2 では新ショートカット Right Alt + Q による AI 質問・解析
     ]
   },
 
+  bussekai: {
+    title: '仏世界周遊記 (Bussekai Shuyuki)',
+    subtitle: '― 水彩星霧×16bitドット絵の古代和風アクション（Coming Soon / 先行テスト v1.1.0） ―',
+    category: '日本画・水彩パララックス × 16bitドット絵 2D横スクロールアクション',
+    specs: [
+      { label: 'ステータス', value: '✦ Coming Soon（Google Play 近日配信予定 / クローズドテスト v1.1.0）' },
+      { label: '対応環境・操作', value: 'Android 7.0+ (API 24–36) / マルチタッチ＆Bluetooth/USBゲームパッド（割当変更対応）' },
+      { label: 'ステージ・構造', value: '全5幕（煉獄・修羅・餓鬼・天界・極楽本殿）・上下28タイル立体マルチ階層ワールド＋ステージ選択' },
+      { label: 'アクション・覚醒', value: '気功弾・星蓮貫通波・護法童子召喚・蓮華二段跳・星影疾駆・星蓮結界・羽衣滑空・大星蓮覚醒' },
+      { label: '物語・結末', value: '全11章の絵巻ストーリー演出・5大ボス決戦・浄玻璃の鏡の審判による3種マルチエンディング' },
+      { label: 'サウンド・料金', value: '全12曲和風ステレオBGM / 基本無料（任意リワード広告＋買い切り広告非表示 ¥480）' }
+    ],
+    description: `日本画・水彩星霧パララックス背景と、手応えある16bitドット絵アクションが融合した完全オリジナル古代和風ファンタジー。
+額に星印を宿す異能の旅人「蓮（れん）」とともに、上下28タイルに広がる全5幕の六道世界（煉獄の河原・修羅の星回廊・餓鬼の枯野・天界の星海・彼岸の極楽本殿）を巡ります。
+道中での慈悲と業の選択が刻まれ、火車鬼・阿修羅将・餓鬼王黒飢羅・雷鳴天・閻魔大王との決戦ののち「浄玻璃の鏡」が3つの結末を映し出します。`,
+    features: [
+      '日本画水彩×16bitドット絵（384×216）ハイブリッド描画＆4種シェーダー（クリア／和紙絵巻／CRT／ブラウン管CRT）リアルタイム切替',
+      '全5幕・上下28タイルの立体マルチ階層ワールド：高空の五重塔ルートから深き三途の川潜水・地下石窟まで自在に探索',
+      '法力覚醒＆統一「霊力」アクション：星蓮貫通波・蓮華二段跳・星影疾駆・星蓮結界・羽衣滑空・護法童子召喚・大星蓮覚醒',
+      '全11章の絵巻ストーリー演出＆5大ボス多段階バトル＆浄玻璃の鏡のカルマ審判（3種マルチエンディング＋図鑑）',
+      '全12曲シームレス和風ステレオBGM・マルチタッチ＆自動切替Bluetooth/USBゲームパッド（ボタン割当変更対応）'
+    ],
+    gallery: [
+      { src: 'assets/img/bussekai/feature_ja.webp', thumb: 'assets/img/bussekai/feature_ja_thumb.webp', caption: '公式キービジュアル：仏世界周遊記 (Bussekai Shuyuki) — Coming Soon' },
+      { src: 'assets/img/bussekai/screen_01.webp', thumb: 'assets/img/bussekai/screen_01_thumb.webp', caption: '① 日本画・水彩星霧パララックス×16bitの古代和風ファンタジー世界' },
+      { src: 'assets/img/bussekai/screen_02.webp', thumb: 'assets/img/bussekai/screen_02_thumb.webp', caption: '② 気功弾・星蓮貫通波・河原と深淵潜水アクション' },
+      { src: 'assets/img/bussekai/screen_03.webp', thumb: 'assets/img/bussekai/screen_03_thumb.webp', caption: '③ 護法童子召喚の浄化と多段階ボス決戦（火車鬼）' },
+      { src: 'assets/img/bussekai/screen_04.webp', thumb: 'assets/img/bussekai/screen_04_thumb.webp', caption: '④ 星辰きらめく修羅の星回廊・星影疾駆・阿修羅将' },
+      { src: 'assets/img/bussekai/screen_05.webp', thumb: 'assets/img/bussekai/screen_05_thumb.webp', caption: '⑤ 浄玻璃の鏡の大審判と3つのマルチエンディング' }
+    ],
+    links: [
+      { text: '特設 Coming Soon ページを見る', url: 'bussekai/index.html', isExternal: false },
+      { text: '公式ロングPVを観る (YouTube)', url: 'https://www.youtube.com/watch?v=1xaa5GLI7KM', isExternal: true, isSecondary: true },
+      { text: '公式ショートPVを観る (#Shorts)', url: 'https://www.youtube.com/shorts/BWJ5P1H6v8s', isExternal: true, isSecondary: true },
+      { text: '仏世界周遊記 再生リスト', url: 'https://www.youtube.com/playlist?list=PLXRntyIF5fWk', isExternal: true, isSecondary: true },
+      { text: 'プライバシーポリシー', url: 'bussekai-privacy.html', isExternal: false, isSecondary: true }
+    ]
+  },
+
   pochackslash: {
     title: 'Prince of Chaos: Hack & Slash',
     subtitle: '― 紅蓮の王都ナギと深淵リフト（Android クローズドテスト v1.0.0） ―',
