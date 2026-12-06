@@ -165,8 +165,8 @@ v2.4.2 では新ショートカット Right Alt + Q による AI 質問・解析
     ],
     links: [
       { text: '特設 Coming Soon ページを見る', url: 'bussekai/index.html', isExternal: false },
-      { text: '公式ロングPVを観る (YouTube)', url: 'https://www.youtube.com/watch?v=1xaa5GLI7KM', isExternal: true, isSecondary: true },
-      { text: '公式ショートPVを観る (#Shorts)', url: 'https://www.youtube.com/shorts/BWJ5P1H6v8s', isExternal: true, isSecondary: true },
+      { text: '公式ロングPVを観る (YouTube)', url: 'https://www.youtube.com/watch?v=j972Ar3hKSw', isExternal: true, isSecondary: true },
+      { text: '公式ショートPVを観る (#Shorts)', url: 'https://www.youtube.com/shorts/sY-kpDl_PBI', isExternal: true, isSecondary: true },
       { text: '仏世界周遊記 再生リスト', url: 'https://www.youtube.com/playlist?list=PLXRntyIF5fWk', isExternal: true, isSecondary: true },
       { text: 'プライバシーポリシー', url: 'bussekai-privacy.html', isExternal: false, isSecondary: true }
     ]
