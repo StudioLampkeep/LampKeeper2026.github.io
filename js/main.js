@@ -6,29 +6,29 @@
 const APP_DATA = {
   lampvoice: {
     title: 'LampVoice｜100%ローカルAI音声入力',
-    subtitle: 'LampVoice v2.3.1 (期間限定アーリーアクセス — 2026年12月31日まで無料 · Windows 11/10)',
+    subtitle: 'LampVoice v2.3.2 (期間限定アーリーアクセス — 2026年12月31日まで無料 · Windows 11/10)',
     category: '期間限定アーリーアクセス・100%ローカルAI音声入力 × Faster-Whisper GPU × 内蔵ローカルLLM',
     specs: [
-      { label: '最新バージョン / 対応OS', value: 'v2.3.1 / Windows 11・Windows 10 (64-bit)' },
+      { label: '最新バージョン / 対応OS', value: 'v2.3.2 / Windows 11・Windows 10 (64-bit)' },
       { label: '提供形態・無料期間', value: '期間限定アーリーアクセス ¥0（2026年12月31日 23:59 JST まで無料・アカウント登録不要）' },
       { label: 'ローカルAIエンジン', value: 'Faster-Whisper GPU ＋ 内蔵ローカルLLM (Qwen3-4B 等 / llama.cpp) 標準内包' },
       { label: 'GPU / CPU対応', value: 'NVIDIA CUDA (RTX)・AMD Radeon / Intel Arc (Vulkan)・CPU 自動最適化＆待機時VRAM 0MB' },
       { label: '主要ショートカット', value: 'Right Alt (音声入力) / Right Alt+Space (音声編集) / Right Alt+T (翻訳) / Right Alt+G (Web検索) / Ctrl+K (横断検索)' },
       { label: 'プライバシー＆配布', value: '音声データ外部送信ゼロ (127.0.0.1完結・シークレット遮断) / SHA-256検証済み差分更新・Microsoft Store (MSIX) 準備中' }
     ],
-    description: `毎日の入力作業を支える、PC内完結のWindows向けローカルAI音声入力ユーティリティです。現バージョン（v2.3.1）は Studio LampKeep（蒼灯機関）の期間限定アーリーアクセスとして、2026年12月31日までアカウント登録・課金不要で無料体験いただけます。
+    description: `毎日の入力作業を支える、PC内完結のWindows向けローカルAI音声入力ユーティリティです。現バージョン（v2.3.2）は Studio LampKeep（蒼灯機関）の期間限定アーリーアクセスとして、2026年12月31日までアカウント登録・課金不要で無料体験いただけます。
 Faster-Whisper GPU と内蔵ローカルLLM（Qwen3-4B 等）を標準内包し、言い淀み・言い直し補正、アプリ別の敬語・トーン適応、選択テキストの音声編集コマンド（Right Alt + Space）、リアルタイム翻訳（Right Alt + T）、音声Web検索（Right Alt + G）＆ Ctrl+K 横断検索まで PC 内で完結。
-v2.3.1 ではデュアルレイヤー・ショートカット取りこぼし対策、起動時の無音右下ロゴMV（設定切替・プレビュー対応）、Microsoft Store (MSIX) 公式配信への対応準備を盛り込みました。`,
+v2.3.2 では WASAPI 優先・CUDA float16 対応・日本語アンカー・穏やかな VAD による日本語音声認識とローカル AI 整形精度（数字スペース・辞書誤置換・音韻誤認識修正・文脈混入防止）の大幅改善に加え、外部ゼロロック適用によるアップデート後の確実な自動再起動を実現しました。`,
     features: [
       '期間限定アーリーアクセス ¥0（2026年12月31日まで無料）：アカウント登録不要で音声認識・AI整形・翻訳・編集・Web検索の全機能を制限なく体験可能',
-      '100% PC内ローカル完結（音声データ送信ゼロ）：Faster-Whisper GPU＋内蔵ローカルLLM (Qwen3-4B) で素早く自動整形＆無操作時は待機時VRAM 0MBへ自動スリープ',
+      '日本語音声認識＆ローカルAI整形の大幅精度向上：WASAPI 優先・CUDA float16・音韻誤認識修正・数字スペース最適化・文脈混入防止＆待機時VRAM 0MB自動スリープ',
       'デュアルレイヤー高信頼ホットキー：WH_KEYBOARD_LL＋Raw Input連動でスリープ復帰後や高負荷時のショートカット取りこぼしを根本解消',
       'アプリ別トーン自動適応＆前後文脈理解：Gmail敬語／Slack簡潔トーン／VS Code技術文脈へ自動最適化（パスワード欄は完全除外）',
       '音声編集コマンド (Right Alt + Space) ＆ リアルタイム翻訳 (Right Alt + T) ＆ 音声Web検索 (Right Alt + G)：シークレット時は外部検索を完全遮断',
-      '無音の起動時右下ロゴMV（設定オン/オフ可）・SHA-256検証済み自動差分更新・Microsoft Store (MSIX) 公式配信準備中'
+      '外部ゼロロック適用による確実な自動再起動アップデート・無音の起動時右下ロゴMV（設定オン/オフ可）・Microsoft Store (MSIX) 公式配信準備中'
     ],
     gallery: [
-      { src: 'assets/img/optimized/lampvoice/feature_graphic.webp', thumb: 'assets/img/optimized/lampvoice/feature_graphic_thumb.webp', caption: '公式キービジュアル：LampVoice v2.3.1（期間限定アーリーアクセス・2026/12/31まで無料）' },
+      { src: 'assets/img/optimized/lampvoice/feature_graphic.webp', thumb: 'assets/img/optimized/lampvoice/feature_graphic_thumb.webp', caption: '公式キービジュアル：LampVoice v2.3.2（期間限定アーリーアクセス・2026/12/31まで無料）' },
       { src: 'assets/img/optimized/lampvoice/screen_01_home.webp', thumb: 'assets/img/optimized/lampvoice/screen_01_home_thumb.webp', caption: '① ホームダッシュボード：入力統計・クイックショートカット・アーリーアクセス案内' },
       { src: 'assets/img/optimized/lampvoice/screen_02_ai_sandbox.webp', thumb: 'assets/img/optimized/lampvoice/screen_02_ai_sandbox_thumb.webp', caption: '② ライブ AI プレイグラウンド：言い直し・フィラー自動整形（Local LLM 258ms）' },
       { src: 'assets/img/optimized/lampvoice/screen_03_web_search.webp', thumb: 'assets/img/optimized/lampvoice/screen_03_web_search_thumb.webp', caption: '③ Ctrl+K 横断検索＆音声Web検索：出典リンク付きローカルLLM要約' },
@@ -36,7 +36,7 @@ v2.3.1 ではデュアルレイヤー・ショートカット取りこぼし対�
       { src: 'assets/img/optimized/lampvoice/screen_05_startup_mv_settings.webp', thumb: 'assets/img/optimized/lampvoice/screen_05_startup_mv_settings_thumb.webp', caption: '⑤ 一般設定：起動時ロゴMV（無音）右下表示トグル＆プレビュー機能' }
     ],
     links: [
-      { text: 'Windows版を無料ダウンロード (v2.3.1)', url: 'https://github.com/LampKeeper2026/LampVoice-Releases/releases/latest/download/LampVoice_Setup_v2.3.1.exe', isExternal: true },
+      { text: 'Windows版を無料ダウンロード (v2.3.2)', url: 'https://github.com/LampKeeper2026/LampVoice-Releases/releases/latest/download/LampVoice_Setup_v2.3.2.exe', isExternal: true },
       { text: 'LampVoice 特設公式サイト（SHA-256確認）', url: 'lampvoice/index.html', isExternal: false },
       { text: '30秒紹介ショートを視聴 (YouTube)', url: 'https://www.youtube.com/shorts/VaOWjQL32ug', isExternal: true, isSecondary: true },
       { text: '公式 YouTube (@StudioLampkeep)', url: 'https://www.youtube.com/@StudioLampkeep', isExternal: true, isSecondary: true },
