@@ -294,7 +294,7 @@
         <p>通常の音声入力・文章整形・翻訳では外部通信を行いません。以下の利用者が明示的に選択・操作する機能およびアップデート確認に限り、必要最小限の通信が発生します。</p>
         <ul>
             <li><strong>オプトイン Web 検索機能（設定でオフ可能・シークレットモード時は完全遮断）</strong>：利用者が音声 Web 検索（<code>Right Alt + G</code>）、AI 質問・解析ダイアログ内の「Web検索併用」トグル、検索意図を含む音声コマンド、またはダッシュボードの <code>Ctrl+K</code> Web 検索を明示的に実行した場合のみ、検索クエリを設定済みの検索プロバイダ（自動モードでは Wikipedia / Google News RSS / DuckDuckGo、または任意設定の Brave Search API / Tavily / SearXNG）へ送信します。検索結果の要約は PC 内のローカル LLM で生成します。</li>
-            <li><strong>公式自動アップデート確認・差分取得</strong>：スタンドアロン版では起動時の自動確認または「今すぐアップデートを確認」実行時に、GitHub Releases（<code>LampKeeper2026/LampVoice-Releases</code>）から公開マニフェストおよび SHA-256 検証済み差分パッケージを取得します（音声・履歴・個人情報は一切送信しません。体験版の上限到達後も最新版へのアップデート確認・適用に対応します）。Microsoft Store（MSIX：無料／体験版 <code>9PGCH9P5Q8Z0</code>、買い切り有料版 <code>LampVoice Pro</code> <code>9PD4P5TJWDNK</code>、審査・公開準備中）版では Microsoft Store が更新を管理します。</li>
+            <li><strong>公式アップデート配信</strong>：Microsoft Store（MSIX：無料／体験版 <code>9PGCH9P5Q8Z0</code> 公開中、買い切り有料版 <code>LampVoice Pro</code> <code>9PD4P5TJWDNK</code>）を通じて公式署名パッケージと自動アップデートが提供されます（アップデート確認時に音声・履歴・個人情報は一切送信しません。体験版の上限到達後も最新版の取得・適用に対応します）。</li>
             <li><strong>オープンソース AI モデルのダウンロード</strong>：利用者がモデル管理画面からダウンロードを選択した場合に限り、Hugging Face 等の公開リポジトリからモデルファイルを取得します。</li>
             <li><strong>任意設定の外部 LLM エンドポイント</strong>：詳細設定で利用者ご自身が Ollama や OpenAI 互換サーバー URL を指定した場合に限り、指定先へ通信します。</li>
         </ul>
@@ -347,7 +347,7 @@
         <p>Standard dictation and polishing perform zero network traffic. Network requests occur only for explicit user-controlled features and update checks:</p>
         <ul>
             <li><strong>Opt-In Web Search (Toggleable &amp; Blocked in Incognito)</strong>: Only when you explicitly invoke Voice Web Search (<code>Right Alt + G</code>), enable the optional "With Web Search" toggle in the AI Q&amp;A Dialog, issue a search-intent voice command, or run Dashboard <code>Ctrl+K</code> Web Search is the query sent to your configured search provider (Wikipedia / Google News RSS / DuckDuckGo in Auto mode, or optional Brave / Tavily / SearXNG). Answer synthesis runs locally on your PC.</li>
-            <li><strong>Automatic Delta Updates</strong>: Standalone builds fetch public release manifests and SHA-256-verified delta patches exclusively from GitHub Releases (<code>LampKeeper2026/LampVoice-Releases</code>) with zero voice, transcript, or personal data transmitted. Update checks remain active even if the weekly trial cap is reached. Microsoft Store (MSIX: Free/Trial <code>9PGCH9P5Q8Z0</code> and Paid One-Time <code>LampVoice Pro</code> <code>9PD4P5TJWDNK</code>, preparing for publication) builds receive updates automatically via Microsoft Store.</li>
+            <li><strong>Official Store Updates</strong>: Official signed packages and automatic updates are delivered directly via Microsoft Store (MSIX: Free/Trial <code>9PGCH9P5Q8Z0</code> now live, and Paid One-Time <code>LampVoice Pro</code> <code>9PD4P5TJWDNK</code>), transmitting zero voice, transcript, or personal data. Updates remain supported even if the weekly trial cap is reached.</li>
             <li><strong>Open-Source AI Model Downloads</strong>: Downloading optional Whisper or Qwen3 GGUF models connects directly to Hugging Face only when initiated by you.</li>
             <li><strong>Custom External LLM Endpoints</strong>: Only contacted if you manually enter an Ollama or OpenAI-compatible URL in Advanced Settings.</li>
         </ul>
@@ -364,7 +364,7 @@
         <h2>5. Limited-Time Early Access EULA Summary</h2>
         <ol>
             <li><strong>Early Access (Unlimited through Dec 31, 2026), Post-2026 Trial (50/week) &amp; LampVoice Pro (¥1,980 One-Time)</strong>: Studio LampKeep grants you a non-exclusive, non-transferable, royalty-free (¥0) license to install and use LampVoice with unlimited usage through <strong>December 31, 2026 at 23:59:59 JST</strong>. Starting <strong>January 1, 2027 (00:00 JST)</strong>, Free LampVoice automatically transitions to Free Trial mode (50 uses per week, resetting Monday 00:00 JST; local history, dictionary, snippets, settings, and updates remain accessible even when the weekly limit is reached). Unlimited ongoing usage is available via the one-time purchase edition <strong>LampVoice Pro (¥1,980, no subscription, Microsoft Store ID: <code>9PD4P5TJWDNK</code>)</strong>, which automatically migrates local settings and history on first launch.</li>
-            <li><strong>Restrictions</strong>: Except as permitted by permissive open-source licenses listed in <code>THIRD_PARTY_LICENSES.txt</code>, you may not repackage, resell, modify and redistribute, or mirror the official installer/binaries (linking directly to the official Studio LampKeep page or GitHub Releases is warmly encouraged), tamper with or bypass the Early Access expiration guard, reverse engineer the compiled binaries, or strip copyright attributions.</li>
+            <li><strong>Restrictions</strong>: Except as permitted by permissive open-source licenses listed in <code>THIRD_PARTY_LICENSES.txt</code>, you may not repackage, resell, modify and redistribute, or mirror the official installer/binaries (linking directly to the official Studio LampKeep page or Microsoft Store listing is warmly encouraged), tamper with or bypass the Early Access expiration guard, reverse engineer the compiled binaries, or strip copyright attributions.</li>
             <li><strong>Non-Life-Critical Disclaimer</strong>: LampVoice and its GPU acceleration runtimes (CUDA / Vulkan) are not certified for life-support, medical, nuclear, aviation, or other mission-critical high-risk environments.</li>
             <li><strong>Open-Source Attributions</strong>: LampVoice includes permissive open-source components (MIT, Apache-2.0, BSD-3-Clause, MPL-2.0, PSF). See <code>THIRD_PARTY_LICENSES.txt</code> included with the installation.</li>
             <li><strong>AS-IS &amp; Governing Law</strong>: Provided during Early Access "AS-IS" without warranties of any kind. Governed by the laws of Japan.</li>
@@ -383,7 +383,7 @@
         <div style="margin-bottom: 10px;">
             <a href="lampvoice/index.html">LampVoice 特設ページ</a>
             <a href="index.html">Studio LampKeep ポータル</a>
-            <a href="https://github.com/LampKeeper2026/LampVoice-Releases/releases/latest" target="_blank" rel="noopener noreferrer">GitHub Releases</a>
+            <a href="https://apps.microsoft.com/detail/9PGCH9P5Q8Z0" target="_blank" rel="noopener noreferrer">Microsoft Store</a>
             <a href="https://www.youtube.com/@StudioLampkeep" target="_blank" rel="noopener noreferrer">公式 YouTube</a>
         </div>
         <p>&copy; 2026 Studio LampKeep (蒼灯機関). All Rights Reserved.</p>

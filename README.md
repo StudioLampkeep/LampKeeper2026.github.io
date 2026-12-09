@@ -10,11 +10,11 @@ Studio LampKeep（蒼灯機関）の公式ポータルサイトです。GitHub P
 
 ## 🌟 公開中タイトル (Released)
 
-1. **LampVoice｜期間限定アーリーアクセス・100%ローカルAI音声入力（2026年12月31日まで無料）** — `v2.4.2` (Windows 11 / 10 64-bit)
-   - **ジャンル**: PC内完結ローカルAI音声入力ユーティリティ（アカウント登録不要・音声データ送信ゼロ・Microsoft Store MSIX 審査提出済み・公開準備中 / Store ID `9PGCH9P5Q8Z0`）
-   - **特徴**: 新搭載 **AI 質問・解析 専用ダイアログ (`Right Alt + Q`)**（選択コード・文章のローカルLLM解析・Markdown/コード表示・マルチターン対話・元のアプリへ直接挿入）に加え、WASAPI 優先・CUDA `float16` 対応の Faster-Whisper GPU＋内蔵ローカルLLM (Qwen3-4B等 / llama.cpp) による高精度日本語音声認識＆AI自動整形・待機時VRAM 0MB、外部ゼロロック適用による確実な自動再起動アップデート、デュアルレイヤー高信頼ショートカット、音声編集コマンド (`Right Alt + Space`)、リアルタイム翻訳 (`Right Alt + T`)、音声Web検索 (`Right Alt + G`)＆`Ctrl+K`横断検索。
-   - **公式インストーラー**: [LampVoice_Setup_v2.4.2.exe](https://github.com/LampKeeper2026/LampVoice-Releases/releases/latest/download/LampVoice_Setup_v2.4.2.exe)（約227MB / SHA-256: `8a97a14e782048080515c4d271727785bda17c0e6b4deb3635db234a3fd82f77`）
-   - **GitHub Releases**: [https://github.com/LampKeeper2026/LampVoice-Releases/releases/latest](https://github.com/LampKeeper2026/LampVoice-Releases/releases/latest)
+1. **LampVoice - ローカルAI音声入力（Microsoft Store 公開中・2026年12月31日まで無制限）** — `v2.5.0` (Windows 11 / 10 64-bit)
+   - **ジャンル**: PC内完結ローカルAI音声入力ユーティリティ（アカウント登録不要・音声データ送信ゼロ・Microsoft Store 公式 MSIX 公開中 / Store ID `9PGCH9P5Q8Z0`）
+   - **特徴**: トレイ常駐ショートカット無反応根治、**AI 質問・解析 専用ダイアログ (`Right Alt + Q`)**（選択コード・文章のローカルLLM解析・Markdown/コード表示・マルチターン対話・元のアプリへ直接挿入）、WASAPI 優先・CUDA `float16` 対応の Faster-Whisper GPU＋内蔵ローカルLLM (Qwen3-4B等 / llama.cpp) による高精度日本語音声認識＆AI自動整形・待機時VRAM 0MB、音声編集コマンド (`Right Alt + Space`)、リアルタイム翻訳 (`Right Alt + T`)、音声Web検索 (`Right Alt + G`)＆`Ctrl+K`横断検索。
+   - **Microsoft Store（無料・体験版）**: [https://apps.microsoft.com/detail/9PGCH9P5Q8Z0](https://apps.microsoft.com/detail/9PGCH9P5Q8Z0)（Store Protocol: `ms-windows-store://pdp/?productid=9PGCH9P5Q8Z0`）
+   - **Microsoft Store（買い切り版 LampVoice Pro ¥1,980）**: [https://apps.microsoft.com/detail/9PD4P5TJWDNK](https://apps.microsoft.com/detail/9PD4P5TJWDNK)
    - **個別特設ページ**: [https://studiolampkeep.github.io/LampKeeper2026.github.io/lampvoice/](https://studiolampkeep.github.io/LampKeeper2026.github.io/lampvoice/)
    - **公式動画 (YouTube)**: [公式PV (44秒)](https://www.youtube.com/watch?v=g_JrTTCUU2o) / [English Official PV (44s)](https://www.youtube.com/watch?v=NcwFhNb160g) / [日本語30秒ショート](https://www.youtube.com/shorts/DXWtavFuiDM) / [English 30s Short](https://www.youtube.com/shorts/wYc5bQrJb14) / [@StudioLampkeep](https://www.youtube.com/@StudioLampkeep)
    - **ポリシー・規約**: [lampvoice-privacy.html](lampvoice-privacy.html)
@@ -57,7 +57,7 @@ Studio LampKeep（蒼灯機関）の公式ポータルサイトです。GitHub P
 .
 ├── index.html                  # 総合ポータルトップページ
 ├── lampvoice/                  # LampVoice 特設公式サイト
-│   └── index.html              # LampVoice v2.4.2 紹介ページ（日英切替・SmartScreen/SHA-256確認・公式PV/ショート・ギャラリー）
+│   └── index.html              # LampVoice v2.5.0 紹介ページ（Microsoft Store 公開中・日英切替・エディション比較・公式PV/ショート・ギャラリー）
 ├── lampvoice-privacy.html      # LampVoice プライバシーポリシー＆アーリーアクセス利用規約（日英併記）
 ├── lampdrop/                   # LampDrop 特設公式サイト一式
 │   ├── index.html              # LampDrop 特設サイトトップ

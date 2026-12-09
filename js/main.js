@@ -10,11 +10,11 @@ const APP_DATA = {
     category: '期間限定アーリーアクセス・100%ローカルAI音声入力 × Faster-Whisper GPU × 内蔵ローカルLLM',
     specs: [
       { label: '最新バージョン / 対応OS', value: 'v2.5.0 / Windows 11・Windows 10 (64-bit)' },
-      { label: '提供形態・エディション', value: '無料／体験版（〜2026/12/31 無制限 → 2027/1/1〜 週50回・Store ID: 9PGCH9P5Q8Z0） / 買い切り版 LampVoice Pro（¥1,980・回数無制限・Store ID: 9PD4P5TJWDNK）' },
+      { label: '提供形態・エディション', value: '無料／体験版（Microsoft Store 公開中 · 〜2026/12/31 無制限 → 2027/1/1〜 週50回・Store ID: 9PGCH9P5Q8Z0） / 買い切り版 LampVoice Pro（¥1,980・回数無制限・Store ID: 9PD4P5TJWDNK）' },
       { label: 'ローカルAIエンジン', value: 'Faster-Whisper GPU ＋ 内蔵ローカルLLM (Qwen3-4B 等 / llama.cpp) 標準内包' },
       { label: 'GPU / CPU対応', value: 'NVIDIA CUDA (RTX)・AMD Radeon / Intel Arc (Vulkan)・CPU 自動最適化＆待機時VRAM 0MB' },
       { label: '主要ショートカット', value: 'Right Alt (音声入力) / Right Alt+Q (AI質問・解析) / Right Alt+Space (音声編集) / Right Alt+T (翻訳) / Right Alt+G (Web検索) / Ctrl+K (横断検索)' },
-      { label: 'プライバシー＆配布', value: '音声送信ゼロ (127.0.0.1完結・シークレット遮断) / Microsoft Store 2エディション準備中 (9PGCH9P5Q8Z0 & 9PD4P5TJWDNK) / SHA-256検証済み直接インストーラー (約227MB)' }
+      { label: 'プライバシー＆配布', value: '音声送信ゼロ (127.0.0.1完結・シークレット遮断) / Microsoft Store 公式 MSIX 公開中 (Store ID: 9PGCH9P5Q8Z0 · SmartScreen 警告なし・Store 自動アップデート)' }
     ],
     description: `毎日の入力作業と思考を支える、PC内完結のWindows向けローカルAI音声入力ユーティリティです。現バージョン（v2.5.0）は 2026年12月31日までアカウント登録・課金不要で全機能・回数無制限でお試しいただけ、2027年1月1日以降は体験版（週50回・毎週月曜0時リセット）へ自動移行します。回数制限なく継続利用したい方向けに、買い切り有料版『LampVoice Pro』（¥1,980・サブスクなし・Microsoft Store ID: 9PD4P5TJWDNK・設定＆履歴の自動引き継ぎ対応）もご用意しています。
 Faster-Whisper GPU と内蔵ローカルLLM（Qwen3-4B 等）を標準内包し、言い淀み・言い直し補正、AI 質問・解析 専用ダイアログ（Right Alt + Q）、音声編集コマンド（Right Alt + Space）、リアルタイム翻訳（Right Alt + T）、音声Web検索（Right Alt + G）＆ Ctrl+K 横断検索まで PC 内で完結。
@@ -25,7 +25,7 @@ v2.5.0 ではトレイ常駐中のショートカット無反応バグを根治�
       '買い切り有料版『LampVoice Pro』（¥1,980・回数無制限・サブスクなし）：Microsoft Store（9PD4P5TJWDNK）独立パッケージで初回起動時に設定・履歴を自動引き継ぎ',
       'AI 質問・解析 専用ダイアログ (Right Alt + Q)：選択中のコードや文章をローカルLLM（Qwen3-4B）で即時解析し、Markdown／コード表示・追加質問・ワンクリックで元のアプリへ挿入',
       '日本語音声認識＆ローカルAI整形の高精度処理：WASAPI 優先・CUDA float16・音韻誤認識修正・数字スペース最適化・文脈混入防止＆待機時VRAM 0MB自動スリープ',
-      '3層バイナリ保護＆Microsoft Store 2エディション準備中（9PGCH9P5Q8Z0 / 9PD4P5TJWDNK）＆ SHA-256検証済み直接インストーラー（約227MB）・外部ゼロロック自動再起動アップデート'
+      '3層バイナリ保護＆Microsoft Store 公式 MSIX 公開中（9PGCH9P5Q8Z0 / 買い切り Pro 9PD4P5TJWDNK）：Microsoft 公式署名・SmartScreen 警告なし・Microsoft Store 自動アップデート対応'
     ],
     gallery: [
       { src: 'assets/img/optimized/lampvoice/feature_graphic.webp', thumb: 'assets/img/optimized/lampvoice/feature_graphic_thumb.webp', caption: '公式キービジュアル：LampVoice v2.5.0（2026/12/31まで無制限 / Pro買い切り ¥1,980）' },
@@ -36,13 +36,13 @@ v2.5.0 ではトレイ常駐中のショートカット無反応バグを根治�
       { src: 'assets/img/optimized/lampvoice/screen_05_settings_store.webp', thumb: 'assets/img/optimized/lampvoice/screen_05_settings_store_thumb.webp', caption: '⑤ 設定：期間限定アーリーアクセス＆Microsoft Store 管理（Store ID: 9PGCH9P5Q8Z0 / Pro 9PD4P5TJWDNK）' }
     ],
     links: [
-      { text: 'Windows版を無料ダウンロード (v2.5.0)', url: 'https://github.com/LampKeeper2026/LampVoice-Releases/releases/latest/download/LampVoice_Setup_v2.5.0.exe', isExternal: true },
-      { text: 'LampVoice 特設公式サイト（SHA-256・エディション比較）', url: 'lampvoice/index.html', isExternal: false },
+      { text: 'Microsoft Store で無料入手 (v2.5.0)', url: 'https://apps.microsoft.com/detail/9PGCH9P5Q8Z0', isExternal: true },
+      { text: 'LampVoice 特設公式サイト（エディション比較・機能詳細）', url: 'lampvoice/index.html', isExternal: false },
       { text: '公式PV (44秒) を視聴 (YouTube)', url: 'https://www.youtube.com/watch?v=g_JrTTCUU2o', isExternal: true, isSecondary: true },
       { text: 'English Official PV (44s) (YouTube)', url: 'https://www.youtube.com/watch?v=NcwFhNb160g', isExternal: true, isSecondary: true },
       { text: '日本語30秒ショートを視聴 (YouTube)', url: 'https://www.youtube.com/shorts/DXWtavFuiDM', isExternal: true, isSecondary: true },
       { text: 'English 30s Short (YouTube)', url: 'https://www.youtube.com/shorts/wYc5bQrJb14', isExternal: true, isSecondary: true },
-      { text: 'GitHub Releases (更新履歴)', url: 'https://github.com/LampKeeper2026/LampVoice-Releases/releases/latest', isExternal: true, isSecondary: true },
+      { text: 'Microsoft Store 製品ページ (9PGCH9P5Q8Z0)', url: 'https://apps.microsoft.com/detail/9PGCH9P5Q8Z0', isExternal: true, isSecondary: true },
       { text: 'プライバシーポリシー・利用規約', url: 'lampvoice-privacy.html', isExternal: false, isSecondary: true }
     ]
   },
