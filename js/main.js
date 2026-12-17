@@ -135,38 +135,44 @@ v2.5.0 ではトレイ常駐中のショートカット無反応バグを根治�
 
   bussekai: {
     title: '仏世界周遊記 (Bussekai Shuyuki)',
-    subtitle: '― 水彩星霧×16bitドット絵の古代和風アクション（Coming Soon / 先行テスト v1.1.0） ―',
-    category: '日本画・水彩パララックス × 16bitドット絵 2D横スクロールアクション',
+    subtitle: '― 和風3D/HD-2D×16bitアクション（Google Play クローズドテスト v2.4.1 配信中） ―',
+    category: '日本画パララックス × 3D/HD-2D × 16bitドット絵 横スクロールアクション',
     specs: [
-      { label: 'ステータス', value: '✦ Coming Soon（Google Play 近日配信予定 / クローズドテスト v1.1.0）' },
-      { label: '対応環境・操作', value: 'Android 7.0+ (API 24–36) / マルチタッチ＆Bluetooth/USBゲームパッド（割当変更対応）' },
-      { label: 'ステージ・構造', value: '全5幕（煉獄・修羅・餓鬼・天界・極楽本殿）・上下28タイル立体マルチ階層ワールド＋ステージ選択' },
-      { label: 'アクション・覚醒', value: '気功弾・星蓮貫通波・護法童子召喚・蓮華二段跳・星影疾駆・星蓮結界・羽衣滑空・大星蓮覚醒' },
-      { label: '物語・結末', value: '全11章の絵巻ストーリー演出・5大ボス決戦・浄玻璃の鏡の審判による3種マルチエンディング' },
-      { label: 'サウンド・料金', value: '全12曲和風ステレオBGM / 基本無料（任意リワード広告＋買い切り広告非表示 ¥480）' }
+      { label: '最新バージョン / 状態', value: '✦ v2.4.1（Google Play クローズドテスト配信中 / 近日正式公開予定）' },
+      { label: '主人公・揺れ物理', value: '皇子・蓮（直線貫通）＆ 巫女・桜花（微追尾霊符＆弾消し神楽浄化波）— v2.4.1 巫女3D刷新＆髪・衣装・装備の2次バネ揺れ物理' },
+      { label: 'ステージ・マップ', value: '全61幕（本編21幕：表10・裏10・高天原 ＋ 修行堂専用40幕）＆和風絵巻ワールドマップ・水中探索・ひび割れ破壊壁' },
+      { label: '戦闘・体力・ボス', value: '初期5ハート(1/4刻みダメージ)・4属性相性・ボス前衛波状戦＆和風漫画調吹き出し台詞・形態変化・全16ボス「プロマイドカード」' },
+      { label: 'エンドコンテンツ', value: '修行堂（全国47県托鉢・273札所・千日回峰1000日・大仏建立10工程）＋キャラ別スマホ壁紙8枚＋星宿菩提樹(11ノード)＆ボスラッシュ' },
+      { label: '協力プレイ・料金', value: 'Bluetooth 2人同時協力（5分無料）／買い切り完全版 ¥450（広告完全削除＋2P協力無制限）・オフライン＆ゲームパッド対応' }
     ],
-    description: `日本画・水彩星霧パララックス背景と、手応えある16bitドット絵アクションが融合した完全オリジナル古代和風ファンタジー。
-額に星印を宿す異能の旅人「蓮（れん）」とともに、上下28タイルに広がる全5幕の六道世界（煉獄の河原・修羅の星回廊・餓鬼の枯野・天界の星海・彼岸の極楽本殿）を巡ります。
-道中での慈悲と業の選択が刻まれ、火車鬼・阿修羅将・餓鬼王黒飢羅・雷鳴天・閻魔大王との決戦ののち「浄玻璃の鏡」が3つの結末を映し出します。`,
+    description: `日本画・水彩パララックスと3D/HD-2D演出、手応えある16bitアクションが融合した完全オリジナル和風ファンタジー。
+最新 v2.4.1 では、巫女「桜花」3Dモデルの全面ブラッシュアップと皇子・巫女の髪・リボン・袖・袴・装備のリアルタイム揺れ物理を実装！さらに v2.4系でスマホ向けアイコンHUD、左1/3アニメ調キャラが喜ぶ山庵ショップ＆お地蔵様、初期5ハート(1/4刻み)ダメージ、和風漫画調ボス吹き出し、全34種3Dモデルの陰影強化、全16ボス「プロマイドカード」＆キャラ別スマホ壁紙8枚まで拡充しています。`,
     features: [
-      '日本画水彩×16bitドット絵（384×216）ハイブリッド描画＆4種シェーダー（クリア／和紙絵巻／CRT／ブラウン管CRT）リアルタイム切替',
-      '全5幕・上下28タイルの立体マルチ階層ワールド：高空の五重塔ルートから深き三途の川潜水・地下石窟まで自在に探索',
-      '法力覚醒＆統一「霊力」アクション：星蓮貫通波・蓮華二段跳・星影疾駆・星蓮結界・羽衣滑空・護法童子召喚・大星蓮覚醒',
-      '全11章の絵巻ストーリー演出＆5大ボス多段階バトル＆浄玻璃の鏡のカルマ審判（3種マルチエンディング＋図鑑）',
-      '全12曲シームレス和風ステレオBGM・マルチタッチ＆自動切替Bluetooth/USBゲームパッド（ボタン割当変更対応）'
+      '【v2.4.1】巫女3Dモデル刷新＆皇子・巫女の髪・リボン・振袖/狩衣・袴・装備が走行・ジャンプ・着地・攻撃に連動する2次バネ揺れ物理',
+      '【v2.4刷新UI】左1/3アニメ調キャラ誇示演出の山庵ショップ＆お地蔵様、スマホで見やすいアイコン中心の上部HUD、初期5ハート(1/4刻み)ダメージ',
+      '【全61幕＆ギミック】本編21幕＋修行堂専用40幕の足場最適化、水中アクション＆水棲妖怪、ひび割れ破壊壁、ボス前衛波状戦＆和風漫画調ボス吹き出し',
+      '【やり込み＆収集】4大修行堂（全国47県・273札所・千日回峰・大仏10工程）、キャラ別スマホ壁紙8枚、全16ボス「プロマイドカード」（銀箔1♥以内／金箔無傷）、星宿菩提樹＆ボスラッシュ',
+      '【2P協力＆快適操作】近距離Bluetooth 2人同時協力プレイ（5分無料／¥450完全版で広告削除＆2P無制限）、4種画面フィルタ＆ゲームパッド割当変更対応'
     ],
     gallery: [
-      { src: 'assets/img/bussekai/feature_ja.webp', thumb: 'assets/img/bussekai/feature_ja_thumb.webp', caption: '公式キービジュアル：仏世界周遊記 (Bussekai Shuyuki) — Coming Soon' },
-      { src: 'assets/img/bussekai/screen_01.webp', thumb: 'assets/img/bussekai/screen_01_thumb.webp', caption: '① 日本画・水彩星霧パララックス×16bitの古代和風ファンタジー世界' },
-      { src: 'assets/img/bussekai/screen_02.webp', thumb: 'assets/img/bussekai/screen_02_thumb.webp', caption: '② 気功弾・星蓮貫通波・河原と深淵潜水アクション' },
-      { src: 'assets/img/bussekai/screen_03.webp', thumb: 'assets/img/bussekai/screen_03_thumb.webp', caption: '③ 護法童子召喚の浄化と多段階ボス決戦（火車鬼）' },
-      { src: 'assets/img/bussekai/screen_04.webp', thumb: 'assets/img/bussekai/screen_04_thumb.webp', caption: '④ 星辰きらめく修羅の星回廊・星影疾駆・阿修羅将' },
-      { src: 'assets/img/bussekai/screen_05.webp', thumb: 'assets/img/bussekai/screen_05_thumb.webp', caption: '⑤ 浄玻璃の鏡の大審判と3つのマルチエンディング' }
+      { src: 'assets/img/bussekai/feature_ja.webp', thumb: 'assets/img/bussekai/feature_ja_thumb.webp', caption: '公式キービジュアル：仏世界周遊記 (v2.4.1)' },
+      { src: 'assets/img/bussekai/v24_shop_miko.webp', thumb: 'assets/img/bussekai/v24_shop_miko_thumb.webp', caption: '【v2.4実機】山庵ショップ：左1/3アニメ調 巫女「桜花」誇示演出＆拡大アイコン・右ペイン説明' },
+      { src: 'assets/img/bussekai/v24_jizo_miko.webp', thumb: 'assets/img/bussekai/v24_jizo_miko_thumb.webp', caption: '【v2.4実機】お地蔵様：巫女「桜花」星蓮結界の喜び演出＆初期5ハート(1/4刻み)新アイコンHUD' },
+      { src: 'assets/img/bussekai/v24_jizo_prince.webp', thumb: 'assets/img/bussekai/v24_jizo_prince_thumb.webp', caption: '【v2.4実機】お地蔵様：皇子「蓮」仏縁大吉の喜び演出＆スマホ最適化上部HUD' },
+      { src: 'assets/img/bussekai/v24_hud_boss_bubble.webp', thumb: 'assets/img/bussekai/v24_hud_boss_bubble_thumb.webp', caption: '【v2.4実機】新アイコンHUD・5ハート(1/4刻み)メーター＆和風漫画調のボス吹き出し台詞' },
+      { src: 'assets/img/bussekai/screen_01.webp', thumb: 'assets/img/bussekai/screen_01_thumb.webp', caption: '① 和風キービジュアル＆皇子「蓮」・巫女「桜花」' },
+      { src: 'assets/img/bussekai/screen_02.webp', thumb: 'assets/img/bussekai/screen_02_thumb.webp', caption: '② 巫女「桜花」参戦・4属性相性＆不滅の番人「金剛鉄衛」' },
+      { src: 'assets/img/bussekai/screen_03.webp', thumb: 'assets/img/bussekai/screen_03_thumb.webp', caption: '③ 現在地が一目瞭然！全21幕の和風絵巻ワールドマップ' },
+      { src: 'assets/img/bussekai/screen_04.webp', thumb: 'assets/img/bussekai/screen_04_thumb.webp', caption: '④ 激闘中に発動する「ボス形態変化」決戦（阿修羅将）' },
+      { src: 'assets/img/bussekai/screen_05.webp', thumb: 'assets/img/bussekai/screen_05_thumb.webp', caption: '⑤ 極みエンドコンテンツ：専用40幕・273札所・千日回峰・全国47県・大仏建立10工程' },
+      { src: 'assets/img/bussekai/screen_06.webp', thumb: 'assets/img/bussekai/screen_06_thumb.webp', caption: '⑥ 護法童子召喚の浄化＆火車鬼戦アクション' },
+      { src: 'assets/img/bussekai/screen_07.webp', thumb: 'assets/img/bussekai/screen_07_thumb.webp', caption: '⑦ 浄玻璃の鏡と高天原が開く全4種のマルチエンディング' }
     ],
     links: [
-      { text: '特設 Coming Soon ページを見る', url: 'bussekai/index.html', isExternal: false },
-      { text: '公式ロングPVを観る (YouTube)', url: 'https://www.youtube.com/watch?v=j972Ar3hKSw', isExternal: true, isSecondary: true },
-      { text: '公式ショートPVを観る (#Shorts)', url: 'https://www.youtube.com/shorts/sY-kpDl_PBI', isExternal: true, isSecondary: true },
+      { text: '公式特設サイト (v2.4.1) を見る', url: 'bussekai/index.html', isExternal: false },
+      { text: 'Google Play ストア掲載ページ', url: 'https://play.google.com/store/apps/details?id=com.lampkeep.bussekai', isExternal: true, isSecondary: true },
+      { text: '公式ロングPVを観る (YouTube)', url: 'https://www.youtube.com/watch?v=1xaa5GLI7KM', isExternal: true, isSecondary: true },
+      { text: '公式ショートPVを観る (#Shorts)', url: 'https://www.youtube.com/shorts/BWJ5P1H6v8s', isExternal: true, isSecondary: true },
       { text: '仏世界周遊記 再生リスト', url: 'https://www.youtube.com/playlist?list=PLXRntyIF5fWk', isExternal: true, isSecondary: true },
       { text: 'プライバシーポリシー', url: 'bussekai-privacy.html', isExternal: false, isSecondary: true }
     ]
