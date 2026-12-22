@@ -177,44 +177,44 @@ v2.5.0 ではトレイ常駐中のショートカット無反応バグを根治�
 
   bussekai: {
     title: '仏世界周遊記 (Bussekai Shuyuki)',
-    subtitle: '― 和風2.5D/3D仏教ファンタジーアクション（Google Play クローズドテスト v2.4.11 配信中・12言語） ―',
-    category: '日本画パララックス × 2.5D/3D × 揺れ物理 横スクロールアクション',
+    subtitle: '― 和風3D/2.5D PBR仏教ファンタジーアクション（Google Play クローズドテスト v2.5.4 配信中・12言語） ―',
+    category: '五重塔・日本画パララックス × 立体3D PBR × 神渦浄化アクション',
     specs: [
-      { label: '最新バージョン / 状態', value: '✦ v2.4.11（Google Play クローズドテスト配信中 / 12言語OS自動判別 / 近日正式公開予定）' },
-      { label: '主人公・アクション', value: '皇子・蓮（直線貫通）＆ 巫女・桜花（追尾霊符＆神楽浄化波）— 初期2段ジャンプ・4属性相性・髪/衣装の2次バネ揺れ物理' },
-      { label: 'ステージ・祠・ショップ', value: '全61幕（本編21幕＋修行堂専用40幕）・3段階の「祠」（小祠・霊祠・大祠）・規模の変わる和風ショップ＆おみくじ・水中探索・破壊壁' },
-      { label: '戦闘・難易度・復帰', value: '初期5ハート(1/4刻み)・防御2倍「初級」＆腕前自動昇格/緩和・落下時「光輪」無敵浮遊復帰・親衛隊編隊戦＆和風漫画調ボス吹き出し' },
-      { label: 'エンドコンテンツ', value: '修行堂（全国47県托鉢・273札所・千日回峰1000日・大仏建立10工程）＋キャラ別スマホ壁紙8枚＋全16ボス「プロマイドカード」' },
+      { label: '最新バージョン / 状態', value: '✦ v2.5.4（Google Play クローズドテスト配信中 / 12言語OS自動判別 / 近日正式公開予定）' },
+      { label: '主人公・新システム', value: '渦皇子・蓮（神渦貫通・浄化型）＆ 渦巫女・桜花（神渦追尾・弾浄化型）— 立体「不浄核」破壊＆リアルタイム神渦浄化・初期2段ジャンプ・4属性・3D揺れ物理' },
+      { label: '学問帳・遊び方ガイド', value: '仏教世界学問帳（全24項目辞典＆星蛍が貰える15問四択クイズ「仏道問答」・各幕ひとくち講座）＋ポーズ画面の4タブ「遊び方ガイド（強化・低下・操作・HUD図鑑）」' },
+      { label: '3D PBR・戦闘・水中', value: '五重塔遠景・風化石材＆3D苔/蔦・橋脚・立体回転寛永通宝・ボーダーレスHUD・難易度別ボス攻撃パターン・水中酸素ゲージ＆警告チャイム' },
+      { label: 'エンドコンテンツ・収集', value: '全61幕（本編21幕＋修行堂専用40幕：全国47県・273札所・千日回峰1000日・大仏10工程）＋壁紙8枚＋全16種高精細3Dボスブロマイド' },
       { label: '協力プレイ・料金', value: 'Bluetooth 2人同時協力（5分無料）／買い切り完全版 ¥450（広告完全削除＋2P協力無制限）・オフライン＆ゲームパッド対応' }
     ],
-    description: `日本画・水彩パララックスと2.5D/3D演出、手応えある横スクロール操作が融合した完全オリジナル和風ファンタジー。
-最新 v2.4.11 では、防御2倍「初級」と段階的な自動難易度昇格＆苦戦時の自動緩和、第2幕などの落下時に画面中央で「光輪」に包まれて無敵浮遊復帰できる安全機構、初期2段ジャンプ、3段階の「祠（ほこら）」、小店・中店・大店の和風ショップ＆おみくじ、親衛隊編隊戦、12言語OS自動判別まで大幅進化しています。`,
+    description: `高精細な五重塔・日本画パララックス背景とリアルタイム3D PBR演出が融合した完全オリジナル和風仏教アクション。
+最新 v2.5.4 では、道中の立体結晶「不浄核」を砕き敵の不浄弾を吸収して世界の浄化度をリアルタイムに高める「神渦浄化」システム、全24辞典＆15問の四択クイズ「仏道問答」を収録した「仏教世界学問帳」、ポーズメニューの4タブ「遊び方ガイド（強化・低下・操作・HUD図鑑）」＆シンプル丸ボタン、全16種の高精細3Dボスブロマイド、難易度別ボス攻撃パターンや水中酸素ゲージまで大幅に進化しています。`,
     features: [
-      '【v2.4.11 快適進化】防御2倍「初級」＆自動難易度昇格/緩和、落下時「光輪」無敵浮遊復帰、12言語OS自動判別、描画品質設定＆画面揺れ軽減',
-      '【祠＆ショップ＆2段ジャンプ】初期2段ジャンプ標準搭載、3段階の「祠」（小祠・霊祠・大祠＆2段ジャンプ高度強化）、小店・中店・大店の和風ショップ＆おみくじ・アニメ調キャラ演出',
-      '【全61幕＆迫力ボス戦】本編21幕＋修行堂専用40幕、水中アクション＆ひび割れ破壊壁、ボス親衛隊編隊戦＆和風漫画調ボス吹き出し、全34モデル陰影強化＆3D揺れ物理',
-      '【やり込み＆収集】4大修行堂（全国47県・273札所・千日回峰・大仏10工程）、キャラ別スマホ壁紙8枚、全16ボス「プロマイドカード」（銀箔1♥以内／金箔無傷）、星宿菩提樹＆ボスラッシュ',
-      '【2P協力＆オフライン】1人プレイ完全オフライン＋近距離Bluetooth 2人同時協力プレイ（5分無料／¥450完全版で広告削除＆2P無制限）、ゲームパッド割当変更対応'
+      '【v2.5.4 最新】ポーズ画面の4タブ「遊び方ガイド（強化・低下・操作・HUD図鑑）」＆シンプル丸ボタン、不浄核耐久強化、第2・第3幕ボス挙動＆奈落スクロール最適化',
+      '【神渦浄化＆立体3D PBR刷新】立体不浄核の破壊＆敵弾吸収によるリアルタイム浄化演出、五重塔遠景・3D苔/蔦・橋脚・立体回転寛永通宝・見やすいボーダーレスHUD',
+      '【新搭載「仏教世界学問帳」】5カテゴリ全24項目の仏教用語辞典と、初正解で星蛍を獲得できる15問の四択クイズ「仏道問答」、各幕の「仏教ひとくち講座」を収録',
+      '【全61幕・難易度別ボス＆水中戦】本編21幕＋修行堂40幕、初級/中級/上級で変化するボス攻撃、全16種高精細3Dボスブロマイド、水中酸素ゲージ＆4属性ギミック、3段階の祠＆和風ショップ',
+      '【安心設計・12言語＆2P協力】防御2倍「初級」＆自動難易度昇格/緩和、落下時「光輪」無敵復帰、12言語OS自動判別、Bluetooth 2人同時協力（5分無料／¥450完全版で広告削除＆2P無制限）'
     ],
     gallery: [
-      { src: 'assets/img/bussekai/feature_ja.webp', thumb: 'assets/img/bussekai/feature_ja_thumb.webp', caption: '公式キービジュアル：仏世界周遊記 (v2.4.11)' },
-      { src: 'assets/img/bussekai/v24_shop_miko.webp', thumb: 'assets/img/bussekai/v24_shop_miko_thumb.webp', caption: '【v2.4実機】山庵ショップ：左1/3アニメ調 巫女「桜花」誇示演出＆拡大アイコン・右ペイン説明' },
-      { src: 'assets/img/bussekai/v24_jizo_miko.webp', thumb: 'assets/img/bussekai/v24_jizo_miko_thumb.webp', caption: '【v2.4実機】お地蔵様：巫女「桜花」星蓮結界の喜び演出＆初期5ハート(1/4刻み)新アイコンHUD' },
-      { src: 'assets/img/bussekai/v24_jizo_prince.webp', thumb: 'assets/img/bussekai/v24_jizo_prince_thumb.webp', caption: '【v2.4実機】お地蔵様：皇子「蓮」仏縁大吉の喜び演出＆スマホ最適化上部HUD' },
-      { src: 'assets/img/bussekai/v24_hud_boss_bubble.webp', thumb: 'assets/img/bussekai/v24_hud_boss_bubble_thumb.webp', caption: '【v2.4実機】新アイコンHUD・5ハート(1/4刻み)メーター＆和風漫画調のボス吹き出し台詞' },
-      { src: 'assets/img/bussekai/screen_01.webp', thumb: 'assets/img/bussekai/screen_01_thumb.webp', caption: '① 和風キービジュアル＆皇子「蓮」・巫女「桜花」' },
-      { src: 'assets/img/bussekai/screen_02.webp', thumb: 'assets/img/bussekai/screen_02_thumb.webp', caption: '② 巫女「桜花」参戦・4属性相性＆不滅の番人「金剛鉄衛」' },
-      { src: 'assets/img/bussekai/screen_03.webp', thumb: 'assets/img/bussekai/screen_03_thumb.webp', caption: '③ 現在地が一目瞭然！全21幕の和風絵巻ワールドマップ' },
-      { src: 'assets/img/bussekai/screen_04.webp', thumb: 'assets/img/bussekai/screen_04_thumb.webp', caption: '④ 激闘中に発動する「ボス形態変化」決戦（阿修羅将）' },
-      { src: 'assets/img/bussekai/screen_05.webp', thumb: 'assets/img/bussekai/screen_05_thumb.webp', caption: '⑤ 極みエンドコンテンツ：専用40幕・273札所・千日回峰・全国47県・大仏建立10工程' },
-      { src: 'assets/img/bussekai/screen_06.webp', thumb: 'assets/img/bussekai/screen_06_thumb.webp', caption: '⑥ 護法童子召喚の浄化＆火車鬼戦アクション' },
-      { src: 'assets/img/bussekai/screen_07.webp', thumb: 'assets/img/bussekai/screen_07_thumb.webp', caption: '⑦ 浄玻璃の鏡と高天原が開く全4種のマルチエンディング' }
+      { src: 'assets/img/bussekai/feature_ja.webp', thumb: 'assets/img/bussekai/feature_ja_thumb.webp', caption: '公式キービジュアル：仏世界周遊記 (v2.5.4)' },
+      { src: 'assets/img/bussekai/v25_pbr_stage1.webp', thumb: 'assets/img/bussekai/v25_pbr_stage1_thumb.webp', caption: '【v2.5.4 実機】立体3D PBR刷新：五重塔・3D苔石壁・朱塗り橋脚・ボーダーレス浄化HUD＆シンプル丸ボタン' },
+      { src: 'assets/img/bussekai/v25_impurity_core.webp', thumb: 'assets/img/bussekai/v25_impurity_core_thumb.webp', caption: '【v2.5.4 実機】立体結晶「不浄核」・急襲「業火の火車鬼」＆水中アクション（酸素ゲージ・3D蛟・河童・宝箱）' },
+      { src: 'assets/img/bussekai/v25_study_glossary.webp', thumb: 'assets/img/bussekai/v25_study_glossary_thumb.webp', caption: '【v2.5.4 実機】新搭載「仏教世界学問帳」：5カテゴリ全24項目の仏教用語辞典（梵語由来＆本作リンク付き）' },
+      { src: 'assets/img/bussekai/v25_study_quiz.webp', thumb: 'assets/img/bussekai/v25_study_quiz_thumb.webp', caption: '【v2.5.4 実機】四択クイズ「仏道問答」（全15問）：初正解ごとに星蛍+1を獲得！' },
+      { src: 'assets/img/bussekai/v25_guide_hud.webp', thumb: 'assets/img/bussekai/v25_guide_hud_thumb.webp', caption: '【v2.5.4 実機】4タブ「遊び方ガイド（強化・低下・操作・HUD図鑑）」：すべてのアイコンと仕様を一目で確認' },
+      { src: 'assets/img/bussekai/v25_boss_bromides.webp', thumb: 'assets/img/bussekai/v25_boss_bromides_thumb.webp', caption: '【v2.5 新収録】全16種 高精細3Dボスブロマイド：被ダメ1♥以内で銀箔・無傷撃破で金箔解放！' },
+      { src: 'assets/img/bussekai/v25_title.webp', thumb: 'assets/img/bussekai/v25_title_thumb.webp', caption: '【v2.5.4 実機】タイトル画面：渦皇子・蓮＆渦巫女・桜花切替、2P同時プレイ、学問帳＆難易度設定' },
+      { src: 'assets/img/bussekai/v24_shop_miko.webp', thumb: 'assets/img/bussekai/v24_shop_miko_thumb.webp', caption: '【実機】山庵ショップ：左1/3アニメ調 巫女「桜花」誇示演出＆拡大アイコン・おみくじ' },
+      { src: 'assets/img/bussekai/v24_hud_boss_bubble.webp', thumb: 'assets/img/bussekai/v24_hud_boss_bubble_thumb.webp', caption: '【実機】和風漫画調のボス吹き出し台詞＆5ハート(1/4刻み)決戦' },
+      { src: 'assets/img/bussekai/screen_03.webp', thumb: 'assets/img/bussekai/screen_03_thumb.webp', caption: '本編21幕 和風絵巻ワールドマップ（表10界・裏10界・最終第11幕「高天原」）' },
+      { src: 'assets/img/bussekai/screen_05.webp', thumb: 'assets/img/bussekai/screen_05_thumb.webp', caption: '極みエンドコンテンツ「修行堂」：専用40幕・273札所・千日回峰・全国47県・大仏建立10工程' }
     ],
     links: [
-      { text: '公式特設サイト (v2.4.11) を見る', url: 'bussekai/index.html', isExternal: false },
+      { text: '公式特設サイト (v2.5.4) を見る', url: 'bussekai/index.html', isExternal: false },
       { text: 'Google Play ストア掲載ページ', url: 'https://play.google.com/store/apps/details?id=com.lampkeep.bussekai', isExternal: true, isSecondary: true },
-      { text: '公式ロングPV v2.4 を観る (YouTube)', url: 'https://www.youtube.com/watch?v=UShrGxgcQi0', isExternal: true, isSecondary: true },
-      { text: '公式ショートPV v2.4 を観る (#Shorts)', url: 'https://www.youtube.com/shorts/EGMWs1-Heyk', isExternal: true, isSecondary: true },
+      { text: '公式ロングPV v2.5 を観る (YouTube)', url: 'https://www.youtube.com/watch?v=jlowTYE9a8c', isExternal: true, isSecondary: true },
+      { text: '公式ショートPV v2.5 を観る (#Shorts)', url: 'https://www.youtube.com/shorts/IuhKrWktuJM', isExternal: true, isSecondary: true },
       { text: '仏世界周遊記 再生リスト', url: 'https://www.youtube.com/playlist?list=PLXRntyIF5fWk', isExternal: true, isSecondary: true },
       { text: 'プライバシーポリシー', url: 'bussekai-privacy.html', isExternal: false, isSecondary: true }
     ]
