@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Studio LampKeep (蒼灯機関) - 公式Webサイト | インディーゲーム＆アプリ開発</title>
 
-  <meta name="description" content="Studio LampKeep (蒼灯機関) の公式ポータルサイト。期間限定アーリーアクセス公開中のWindows向けローカルAI音声入力『LampVoice』・『LampDrop：混沌迷宮の蒼き灯火』・『源氏物語＆青空文庫AI朗読』に加え、Coming Soon新作『仏世界周遊記』や開発中・先行テスト中の『Prince of Chaos: Hack & Slash』『パパの駐車道場』『Prince of Chaos』をご紹介しています。">
-  <meta name="keywords" content="Studio LampKeep, 蒼灯機関, 仏世界周遊記, Bussekai Shuyuki, LampVoice, ローカルAI音声入力, LampDrop, 源氏物語＆青空文庫AI朗読, Prince of Chaos Hack and Slash, パパの駐車道場, Prince of Chaos, インディーゲーム, Windowsアプリ, Androidアプリ">
+  <meta name="description" content="Studio LampKeep (蒼灯機関) の公式ポータルサイト。Microsoft Store 公開中の Windows 向けタスクバー時計『Taskbar Smart Clock』（全28種・GPU VRAM監視・鳩＆からくり時計）・ローカルAI音声入力『LampVoice』・『LampDrop：混沌迷宮の蒼き灯火』・『源氏物語＆青空文庫AI朗読』に加え、Coming Soon新作『仏世界周遊記』や開発中・先行テスト中のタイトルをご紹介しています。">
+  <meta name="keywords" content="Studio LampKeep, 蒼灯機関, Taskbar Smart Clock, タスクバー時計, VRAM監視, 鳩時計, からくり時計, 仏世界周遊記, Bussekai Shuyuki, LampVoice, ローカルAI音声入力, LampDrop, 源氏物語＆青空文庫AI朗読, Prince of Chaos Hack and Slash, パパの駐車道場, Prince of Chaos, インディーゲーム, Windowsアプリ, Androidアプリ">
 
   <!-- OGP & Canonical -->
   <link rel="canonical" href="https://studiolampkeep.github.io/LampKeeper2026.github.io/">
@@ -32,6 +32,7 @@
           "https://www.youtube.com/@StudioLampkeep",
           "https://www.youtube.com/channel/UC94IVnhW44LmIG2r6elk6pg",
           "https://github.com/StudioLampkeep",
+          "https://apps.microsoft.com/detail/9P5S5MQSX4DQ",
           "https://apps.microsoft.com/detail/9PGCH9P5Q8Z0"
         ]
       },
@@ -42,6 +43,26 @@
           {
             "@type": "ListItem",
             "position": 1,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "Taskbar Smart Clock",
+              "softwareVersion": "1.0.1",
+              "operatingSystem": "Windows 11, Windows 10 (64-bit)",
+              "applicationCategory": "UtilitiesApplication",
+              "url": "https://studiolampkeep.github.io/LampKeeper2026.github.io/taskbar-smart-clock/",
+              "downloadUrl": "https://apps.microsoft.com/detail/9P5S5MQSX4DQ",
+              "offers": {
+                "@type": "Offer",
+                "name": "Taskbar Smart Clock (7-Day Free Trial + One-Time Purchase — Store ID: 9P5S5MQSX4DQ)",
+                "price": "120",
+                "priceCurrency": "JPY",
+                "description": "7-day full-feature free trial, followed by a single one-time purchase (¥120 / $0.99, no subscription)."
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
             "item": {
               "@type": "SoftwareApplication",
               "name": "LampVoice",
@@ -71,7 +92,7 @@
           },
           {
             "@type": "ListItem",
-            "position": 2,
+            "position": 3,
             "item": {
               "@type": "VideoGame",
               "name": "LampDrop：混沌迷宮の蒼き灯火",
@@ -81,7 +102,7 @@
           },
           {
             "@type": "ListItem",
-            "position": 3,
+            "position": 4,
             "item": {
               "@type": "SoftwareApplication",
               "name": "源氏物語＆青空文庫AI朗読",
@@ -181,7 +202,7 @@
 
             <div class="hero-stats-bar">
               <div class="stat-item">
-                <div class="stat-number accent-live">3</div>
+                <div class="stat-number accent-live">4</div>
                 <div class="stat-label">Released Apps</div>
               </div>
               <div class="stat-item">
@@ -231,10 +252,15 @@
           </div>
         </div>
 
-        <!-- Quick Jump Lineup Strip (All 7 Titles at a Glance) -->
-        <div class="hero-lineup-strip" aria-label="全7タイトル クイックアクセス">
-          <span class="lineup-strip-label">ALL 7 TITLES</span>
+        <!-- Quick Jump Lineup Strip (All 8 Titles at a Glance) -->
+        <div class="hero-lineup-strip" aria-label="全8タイトル クイックアクセス">
+          <span class="lineup-strip-label">ALL 8 TITLES</span>
           <div class="lineup-chips">
+            <a href="#work-taskbar-smart-clock" class="lineup-chip">
+              <img src="assets/img/optimized/taskbar-smart-clock/icon.webp" alt="" width="24" height="24" decoding="async">
+              <span class="chip-dot live" title="公開中"></span>
+              <span>Taskbar Smart Clock</span>
+            </a>
             <a href="#work-lampvoice" class="lineup-chip">
               <img src="assets/img/optimized/lampvoice/icon.webp" alt="" width="24" height="24" decoding="async">
               <span class="chip-dot live" title="公開中"></span>
@@ -295,10 +321,10 @@
         <!-- Filter Bar with Accurate Counts -->
         <div class="filter-bar" role="tablist" aria-label="作品カテゴリー絞り込み">
           <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">
-            すべて <span class="filter-count">7</span>
+            すべて <span class="filter-count">8</span>
           </button>
           <button class="filter-btn" data-filter="released" role="tab" aria-selected="false">
-            ● 公開中 <span class="filter-count">3</span>
+            ● 公開中 <span class="filter-count">4</span>
           </button>
           <button class="filter-btn" data-filter="wip" role="tab" aria-selected="false">
             🚧 開発中・テスト中 <span class="filter-count">4</span>
@@ -307,7 +333,7 @@
             ゲーム <span class="filter-count">5</span>
           </button>
           <button class="filter-btn" data-filter="app" role="tab" aria-selected="false">
-            ツール・AI <span class="filter-count">3</span>
+            ツール・AI <span class="filter-count">4</span>
           </button>
         </div>
 
@@ -317,6 +343,81 @@
           <div class="works-group-label live" data-group="released">
             <span>✦ 公開中タイトル — LIVE ON WINDOWS &amp; GOOGLE PLAY</span>
           </div>
+
+          <!-- Project 0: Taskbar Smart Clock (Released - Windows Microsoft Store) -->
+          <article id="work-taskbar-smart-clock" class="work-card theme-cyan reveal" data-category="app released">
+            <div class="work-visual">
+              <div class="work-visual-top">
+                <div class="work-visual-badges">
+                  <span class="badge-tag status-live">● Microsoft Store 公開中 (v1.0.1)</span>
+                  <span class="badge-tag platform-windows">Windows 11/10</span>
+                  <span class="badge-tag">7日間無料試用 / 買い切り ¥120</span>
+                </div>
+                <button class="work-zoom-btn" data-open-modal="taskbarsmartclock" aria-label="Taskbar Smart Clock の詳細・ギャラリーを開く">
+                  ⤢ 拡大
+                </button>
+              </div>
+              <div class="work-stage" data-open-modal="taskbarsmartclock">
+                <img src="assets/img/optimized/taskbar-smart-clock/feature_graphic.webp" alt="Taskbar Smart Clock｜Windows 11/10 タスクバー時計オーバーレイ 全28種・GPU VRAM監視・鳩＆からくり時計" class="work-visual-main" loading="lazy" decoding="async">
+              </div>
+              <div class="work-visual-thumbs" aria-label="Taskbar Smart Clock スクリーンショット切替">
+                <img src="assets/img/optimized/taskbar-smart-clock/feature_graphic_thumb.webp" alt="公式キービジュアル" data-src="assets/img/optimized/taskbar-smart-clock/feature_graphic.webp" class="active" loading="lazy" decoding="async" width="68" height="44">
+                <img src="assets/img/optimized/taskbar-smart-clock/screen_01_all28_thumb.webp" alt="全28種ウォッチフェイス一覧" data-src="assets/img/optimized/taskbar-smart-clock/screen_01_all28.webp" loading="lazy" decoding="async" width="68" height="44">
+                <img src="assets/img/optimized/taskbar-smart-clock/screen_06_real_taskbar_thumb.webp" alt="Windows 11 左縦タスクバー実機装着" data-src="assets/img/optimized/taskbar-smart-clock/screen_06_real_taskbar.webp" loading="lazy" decoding="async" width="68" height="44">
+                <img src="assets/img/optimized/taskbar-smart-clock/screen_02_cuckoo_karakuri_thumb.webp" alt="鳩時計・からくり時計" data-src="assets/img/optimized/taskbar-smart-clock/screen_02_cuckoo_karakuri.webp" loading="lazy" decoding="async" width="68" height="44">
+                <img src="assets/img/optimized/taskbar-smart-clock/screen_03_tactical_vram_thumb.webp" alt="タクティカル計器＆GPU VRAM監視" data-src="assets/img/optimized/taskbar-smart-clock/screen_03_tactical_vram.webp" loading="lazy" decoding="async" width="68" height="44">
+                <img src="assets/img/optimized/taskbar-smart-clock/screen_07_settings_gallery_thumb.webp" alt="ライブ設定ギャラリー＆ロゴスプラッシュ" data-src="assets/img/optimized/taskbar-smart-clock/screen_07_settings_gallery.webp" loading="lazy" decoding="async" width="68" height="44">
+              </div>
+            </div>
+
+            <div class="work-info">
+              <div>
+                <div class="work-category cyan">✦ Windows 11/10 タスクバー時計オーバーレイ × 全28種フェイス × GPU VRAM監視 × 鳩＆からくり時計</div>
+                <div class="work-title-group">
+                  <img src="assets/img/optimized/taskbar-smart-clock/icon.webp" alt="Taskbar Smart Clock Icon" class="work-app-icon" loading="lazy" decoding="async" width="48" height="48">
+                  <h3 class="work-title">Taskbar Smart Clock</h3>
+                </div>
+                <p class="work-subtitle">― 7日間すべての機能を無料試用 / 買い切り ¥120 ($0.99) · Microsoft Store 公式公開中 ―</p>
+                <p class="work-description">
+                  Windows 11 / 10 のタスクバー標準時計にそのまま重ねて表示できる軽量常駐デスクトップアプリ。
+                  シンプル時刻・秒表示・和暦（令和）・日めくりカレンダーから、円形ゲージ付きタクティカル計器、<strong>管理者権限＆外部ツール不要のリアルタイム GPU VRAM / CPU / RAM 監視</strong>、小鳩が飛び出す<strong>『鳩時計』</strong>、観音扉と歯車が動く<strong>『からくり時計・24時間天体儀』</strong>まで、全28種（7カテゴリ）をライブサムネイル付きギャラリーからワンクリックで切り替えられます。
+                </p>
+
+                <ul class="work-features">
+                  <li>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span><strong>全28種（7カテゴリ）＆ 鳩時計・からくり時計アニメーション</strong>：シンプル・和暦・日めくり・タクティカル・アナログ・7セグ液晶・世界時計・鳩時計（木小屋／振り子）・からくり舞台＆24時間天体儀を収録（任意の時報サウンド対応・既定OFF）</span>
+                  </li>
+                  <li>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span><strong>管理者権限不要の GPU VRAM 監視 ＆ タスクバー背景色自動ブレンド</strong>：NVIDIA / AMD / Intel の専用 VRAM 使用率（% / GB）をリアルタイム表示。縦・横・ダーク／ライト・高 DPI・フルスクリーン自動非表示・通知センター起動に完全対応</span>
+                  </li>
+                  <li>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span><strong>7日間無料試用 → 買い切り ¥120（広告・追跡ゼロ）</strong>：Microsoft Store 公式 MSIX（<code>9P5S5MQSX4DQ</code>）で安全に導入でき、v1.0.1 では Studio LampKeep 公式起動スプラッシュも搭載</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="work-footer">
+                <a href="https://apps.microsoft.com/detail/9P5S5MQSX4DQ" target="_blank" rel="noopener noreferrer" class="btn-card-action btn-card-primary">
+                  Microsoft Store で試す (7日無料) ↗
+                </a>
+                <a href="taskbar-smart-clock/index.html" class="btn-card-action btn-card-secondary">
+                  特設公式サイト ↗
+                </a>
+                <a href="https://www.youtube.com/shorts/ycLk16GjI_o" target="_blank" rel="noopener noreferrer" class="btn-card-action btn-card-youtube">
+                  ▶ 24秒ショート動画 ↗
+                </a>
+                <button class="btn-card-action btn-card-secondary" data-open-modal="taskbarsmartclock">
+                  詳細・ギャラリー
+                </button>
+                <a href="taskbar-smart-clock-privacy.html" class="btn-card-ghost">
+                  プライバシー・規約
+                </a>
+              </div>
+            </div>
+          </article>
 
           <!-- Project 1: LampVoice (Released - Windows Early Access) -->
           <article id="work-lampvoice" class="work-card theme-cyan reveal" data-category="app released">
@@ -884,6 +985,30 @@
         <div class="videos-grid">
           <article class="video-showcase-card featured reveal">
             <div class="video-frame-wrap">
+              <button class="yt-facade" type="button" data-yt-id="ycLk16GjI_o" data-yt-title="【Windows 11/10】タスクバー時計をスマートウォッチ化！全28種・GPU VRAM監視・鳩＆からくり時計『Taskbar Smart Clock』#Shorts" aria-label="動画を再生：Taskbar Smart Clock 公式24秒ショート動画">
+                <img src="assets/img/optimized/taskbar-smart-clock/short_thumb.webp" alt="Taskbar Smart Clock 公式ショート動画 サムネイル" loading="lazy" decoding="async" width="960" height="540">
+                <div class="yt-facade-overlay">
+                  <span class="yt-play-btn" aria-hidden="true">
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><polygon points="8 5 19 12 8 19 8 5"></polygon></svg>
+                  </span>
+                  <span class="yt-play-hint">クリックして再生 (24秒ショート)</span>
+                </div>
+              </button>
+            </div>
+            <div class="video-showcase-body">
+              <span class="video-badge cyan">NEW · TASKBAR SMART CLOCK OFFICIAL SHORT (24s)</span>
+              <h3>【公式ショート】Taskbar Smart Clock｜全28種・GPU VRAM監視・鳩＆からくり時計</h3>
+              <p>Windows 11/10 タスクバー標準時計をスマートウォッチ化する最新アプリ『Taskbar Smart Clock』の24秒紹介ショート。実機タスクバー装着例、GPU VRAMリアルタイム計器、小鳩が飛び出す鳩時計＆観音扉が開くからくり時計をオリジナル時報SE付きで紹介！</p>
+              <div class="video-card-actions">
+                <a href="taskbar-smart-clock/index.html" class="btn-card-action btn-card-primary">特設サイトを見る ↗</a>
+                <a href="https://apps.microsoft.com/detail/9P5S5MQSX4DQ" target="_blank" rel="noopener noreferrer" class="btn-card-action btn-card-secondary">Microsoft Store ↗</a>
+                <a href="https://www.youtube.com/shorts/ycLk16GjI_o" target="_blank" rel="noopener noreferrer" class="btn-card-action btn-card-youtube">▶ YouTube Shorts ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="video-showcase-card featured reveal">
+            <div class="video-frame-wrap">
               <button class="yt-facade" type="button" data-yt-id="UShrGxgcQi0" data-yt-title="【公式PV v2.4】仏世界周遊記｜全61幕×3段階の祠×和風ショップ＆12言語・2P協力" aria-label="動画を再生：【公式PV v2.4】仏世界周遊記">
                 <img src="assets/img/bussekai/pv_thumb.webp?v=4" alt="仏世界周遊記 公式PV v2.4 サムネイル" loading="lazy" decoding="async" width="960" height="540">
                 <div class="yt-facade-overlay">
@@ -1128,6 +1253,9 @@
           <a href="https://www.youtube.com/@StudioLampkeep" target="_blank" rel="noopener noreferrer" class="btn-youtube-accent">
             <span>▶</span> Studio LampKeep 公式YouTubeチャンネル (@StudioLampkeep) ↗
           </a>
+          <a href="https://www.youtube.com/playlist?list=PLR0M4sX2K2U8" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+            <span>⌚</span> Taskbar Smart Clock 再生リスト ↗
+          </a>
           <a href="https://www.youtube.com/playlist?list=PLXRntyIF5fWk" target="_blank" rel="noopener noreferrer" class="btn-secondary">
             <span>🪷</span> 仏世界周遊記 再生リスト ↗
           </a>
@@ -1215,6 +1343,22 @@
         </div>
 
         <div class="policy-cards">
+          <!-- Policy: Taskbar Smart Clock -->
+          <div class="policy-card reveal">
+            <div class="policy-card-top">
+              <span class="policy-badge live">● Microsoft Store 公開中 / Windows 11・10</span>
+              <h3>Taskbar Smart Clock (v1.0.1)</h3>
+              <p>
+                Windows 11/10 タスクバー時計オーバーレイアプリ『Taskbar Smart Clock』（7日間無料試用・買い切り ¥120 / Store ID: <code>9P5S5MQSX4DQ</code>）のプライバシーポリシーおよび利用規約（広告なし・個人情報非収集・100%ローカル処理）を明記しています。
+              </p>
+            </div>
+            <div class="policy-links-row">
+              <a href="taskbar-smart-clock-privacy.html" class="policy-link-btn">プライバシー・規約 ↗</a>
+              <a href="taskbar-smart-clock/index.html" class="policy-link-pill accent">特設サイト ↗</a>
+              <a href="https://apps.microsoft.com/detail/9P5S5MQSX4DQ" target="_blank" rel="noopener noreferrer" class="policy-link-pill">Microsoft Store ↗</a>
+            </div>
+          </div>
+
           <!-- Policy 0: LampVoice -->
           <div class="policy-card reveal">
             <div class="policy-card-top">
@@ -1361,6 +1505,7 @@
 
         <ul class="footer-links">
           <li><a href="#works">Works</a></li>
+          <li><a href="taskbar-smart-clock/index.html">Taskbar Smart Clock</a></li>
           <li><a href="lampvoice/index.html">LampVoice</a></li>
           <li><a href="bussekai/index.html">仏世界周遊記</a></li>
           <li><a href="#wip-projects">In Dev</a></li>
@@ -1414,6 +1559,6 @@
     </a>
   </nav>
 
-  <script src="js/main.js?v=4.0" defer></script>
+  <script src="js/main.js?v=4.1" defer></script>
 </body>
 </html>

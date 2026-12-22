@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>プライバシーポリシー・利用規約 (Privacy Policy &amp; Terms) - Taskbar Smart Clock | Studio LampKeep</title>
+    <meta name="description" content="Studio LampKeep（蒼灯機関）が提供する Windows 11/10 向けタスクバー時計オーバーレイアプリ『Taskbar Smart Clock』（Microsoft Store ID: 9P5S5MQSX4DQ）の公式プライバシーポリシーおよび利用規約（日本語 / English）。広告なし・個人情報収集なし・外部データ送信なし。">
+    <link rel="canonical" href="https://studiolampkeep.github.io/LampKeeper2026.github.io/taskbar-smart-clock-privacy.html">
+    <link rel="icon" type="image/png" href="assets/img/taskbar-smart-clock/icon.png">
+    <link rel="apple-touch-icon" href="assets/img/taskbar-smart-clock/icon.png">
+    <meta name="theme-color" content="#04070e">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-abyss: #04070e;
+            --card-bg: rgba(11, 18, 32, 0.92);
+            --card-border: rgba(34, 230, 255, 0.34);
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --lamp-cyan: #22e6ff;
+            --lamp-sky: #38bdf8;
+            --lamp-violet: #a855f7;
+            --lamp-emerald: #34d399;
+            --brass-gold: #e5c158;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            background-color: var(--bg-abyss);
+            background-image:
+                radial-gradient(circle at 18% 0%, rgba(34, 230, 255, 0.14) 0%, transparent 52%),
+                radial-gradient(circle at 86% 26%, rgba(168, 85, 247, 0.11) 0%, transparent 48%),
+                radial-gradient(circle at 22% 88%, rgba(52, 211, 153, 0.08) 0%, transparent 50%);
+            color: var(--text-main);
+            font-family: 'Inter', 'Noto Sans JP', -apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif;
+            line-height: 1.82;
+            padding: 40px 20px 64px;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 20px;
+            padding: 48px 44px;
+            box-shadow: 0 24px 56px rgba(0, 0, 0, 0.82), 0 0 36px rgba(34, 230, 255, 0.10);
+            backdrop-filter: blur(14px);
+            position: relative;
+            overflow: hidden;
+        }
+        .container::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; height: 4px;
+            background: linear-gradient(90deg, var(--lamp-cyan), var(--lamp-sky), var(--lamp-violet), var(--brass-gold));
+        }
+        .top-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 24px;
+        }
+        .nav-links {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+        .nav-back {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            color: var(--lamp-cyan);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 700;
+            transition: transform 0.2s ease, color 0.2s ease;
+        }
+        .nav-back:hover { color: #ffffff; transform: translateX(-2px); }
+        .lang-tabs { display: inline-flex; gap: 8px; }
+        .lang-tab {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(34, 230, 255, 0.34);
+            color: var(--text-muted);
+            padding: 6px 14px;
+            border-radius: 999px;
+            font-size: 0.82rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+        .lang-tab.active, .lang-tab:hover {
+            background: rgba(34, 230, 255, 0.2);
+            border-color: var(--lamp-cyan);
+            color: #ffffff;
+        }
+        .header {
+            border-bottom: 1px solid rgba(34, 230, 255, 0.20);
+            padding-bottom: 24px;
+            margin-bottom: 28px;
+        }
+        .title-row {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 12px;
+            flex-wrap: wrap;
+        }
+        .title-row > div { flex: 1; min-width: 240px; }
+        .app-icon {
+            width: 56px;
+            height: 56px;
+            border-radius: 14px;
+            border: 1.5px solid rgba(34, 230, 255, 0.5);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.55);
+            flex-shrink: 0;
+        }
+        h1 { font-size: clamp(1.45rem, 3vw, 1.95rem); line-height: 1.3; color: #ffffff; }
+        .meta-line { color: var(--text-muted); font-size: 0.88rem; }
+        .guarantee-box {
+            background: rgba(16, 185, 129, 0.12);
+            border: 1px solid rgba(52, 211, 153, 0.48);
+            border-radius: 14px;
+            padding: 18px 20px;
+            margin-bottom: 28px;
+            font-size: 0.94rem;
+            color: #e2e8f0;
+        }
+        .guarantee-box strong { color: #6ee7b7; }
+        h2 {
+            font-size: 1.18rem;
+            color: var(--lamp-cyan);
+            margin: 28px 0 12px;
+            padding-left: 12px;
+            border-left: 3px solid var(--lamp-cyan);
+        }
+        p { margin-bottom: 14px; color: #cbd5e1; font-size: 0.95rem; }
+        ul, ol { margin: 0 0 16px 22px; color: #cbd5e1; font-size: 0.94rem; }
+        li { margin-bottom: 8px; }
+        code {
+            background: rgba(34, 230, 255, 0.12);
+            border: 1px solid rgba(34, 230, 255, 0.24);
+            color: #7eeeff;
+            padding: 1px 6px;
+            border-radius: 5px;
+            font-size: 0.88em;
+        }
+        a { color: #7eeeff; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .section-divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(34, 230, 255, 0.36), transparent);
+            margin: 36px 0 28px;
+        }
+        .lang-panel { display: none; }
+        .lang-panel.active { display: block; }
+        footer {
+            margin-top: 40px;
+            padding-top: 22px;
+            border-top: 1px solid rgba(255, 255, 255, 0.10);
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.85rem;
+        }
+        footer a { margin: 0 10px; }
+        @media (max-width: 640px) {
+            body { padding: 20px 12px 48px; }
+            .container { padding: 28px 20px; }
+        }
+    </style>
+</head>
+<body>
+<main class="container">
+    <div class="top-bar">
+        <div class="nav-links">
+            <a href="taskbar-smart-clock/index.html" class="nav-back">&larr; Taskbar Smart Clock 特設ページへ戻る</a>
+            <a href="index.html" class="nav-back" style="color: var(--brass-gold);">Studio LampKeep ポータル</a>
+        </div>
+        <div class="lang-tabs" role="tablist" aria-label="Language Switcher">
+            <button type="button" class="lang-tab active" data-lang-btn="ja" role="tab" aria-selected="true">日本語</button>
+            <button type="button" class="lang-tab" data-lang-btn="en" role="tab" aria-selected="false">English</button>
+        </div>
+    </div>
+
+    <div class="header">
+        <div class="title-row">
+            <img src="assets/img/taskbar-smart-clock/icon.png" alt="Taskbar Smart Clock Icon" class="app-icon" width="56" height="56">
+            <div>
+                <h1>Taskbar Smart Clock プライバシーポリシー ＆ 利用規約</h1>
+                <p class="meta-line">Taskbar Smart Clock (Microsoft Store ID: 9P5S5MQSX4DQ / PFN: StudioLampkeep.TaskbarSmartClock_vjah6eqmn20ag) · Studio LampKeep (蒼灯機関) · 最終改定: 2026年12月</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Japanese Panel -->
+    <div class="lang-panel active" data-lang-panel="ja">
+        <div class="guarantee-box">
+            <strong>【最重要原則】個人情報・システム情報の収集、外部サーバー送信、広告表示は一切ありません</strong><br>
+            『Taskbar Smart Clock』は、Windows 11 / 10 のタスクバー標準時計上にウォッチフェイスを重ねて表示する 100% ローカル完結のデスクトップユーティリティです。アプリの設定データや CPU / RAM / GPU VRAM / ネットワーク速度 / バッテリー状態はすべてお客様の PC 内部のみで処理・表示され、Studio LampKeep や第三者のサーバーへ送信・保存されることは一切ありません。
+        </div>
+
+        <h2>1. 個人情報の非収集</h2>
+        <p>Studio LampKeep（蒼灯機関、以下「当社」）は、『Taskbar Smart Clock』（以下「本アプリ」）において、氏名、メールアドレス、住所、IP アドレス、端末識別子、操作ログ、使用統計（テレメトリ）、クラッシュレポート等の個人データおよび利用データを一切収集しません。また、本アプリ内に広告 SDK・アナリティクス SDK・トラッキング機能は一切組み込まれていません。</p>
+
+        <h2>2. PC 内部のみで完結するデータ処理</h2>
+        <ul>
+            <li><strong>設定データのローカル保存</strong>：選択したウォッチフェイス、アクセントカラー、背景ブレンド設定、位置・サイズ微調整、鳩時計・からくり時計の演出タイミングおよびサウンド ON/OFF 等の設定は、お客様の PC 内のローカル設定ファイル（<code>%LocalAppData%\TaskbarSmartClock\settings.json</code>）にのみ保存されます。</li>
+            <li><strong>ハードウェア計測情報のローカル表示</strong>：CPU 使用率、メモリ（RAM）使用率、GPU 専用 VRAM 使用量（PDH パフォーマンスカウンターおよび 64-bit レジストリ参照による読み取り専用取得）、ネットワーク送受信速度、バッテリー残量は、タスクバー時計およびホバーツールチップへのリアルタイム表示のためだけにメモリ上で参照され、ディスク保存や外部送信は一切行いません。</li>
+            <li><strong>タスクバー周辺の背景色サンプリング</strong>：タスクバーに自然に溶け込む色調を自動算出する目的で、タスクバー時計近傍の数ピクセルの背景色のみをローカルで読み取ります。画面のスクリーンショット保存や外部送信、デスクトップ上の他アプリの内容解析は一切行いません。</li>
+            <li><strong>Windows 自動起動（任意）</strong>：利用者が設定画面から「Windows 起動時に自動起動する」を有効にした場合のみ、OS 標準のスタートアップ登録を行います（いつでも設定画面から解除可能です）。</li>
+        </ul>
+
+        <h2>3. Microsoft Store によるライセンス・試用・購入処理</h2>
+        <p>本アプリは Microsoft Store（製品 ID: <code>9P5S5MQSX4DQ</code>）を通じて配布され、7 日間の無料試用および一回購入（買い切り）ライセンスの判定に Windows 標準の <code>Windows.Services.Store.StoreContext</code> API を使用します。決済情報・アカウント情報・購入履歴の管理はすべて Microsoft Corporation により処理され、当社がお客様のクレジットカード情報や Microsoft アカウント情報を受け取ることはありません。詳細は <a href="https://privacy.microsoft.com/" target="_blank" rel="noopener noreferrer">Microsoft プライバシー ステートメント</a> をご確認ください。</p>
+
+        <h2>4. 本公式サイトにおける情報の取り扱い</h2>
+        <ul>
+            <li>本公式サイトは静的な紹介ページであり、会員登録フォーム・追跡型広告タグ・トラッキング Cookie は設置していません。</li>
+            <li>日本語 / English の表示言語設定のみブラウザの <code>localStorage</code> に保存されます。埋め込み YouTube 動画はプライバシー強化モード（<code>youtube-nocookie.com</code>）を使用し、再生ボタンをクリックするまで読み込まれません。</li>
+            <li>サポート窓口（<a href="mailto:hosokawamamoru.mh@gmail.com">hosokawamamoru.mh@gmail.com</a>）へ直接メールでお問い合わせいただいた場合は、ご返信およびサポート対応の目的にのみ使用します。</li>
+        </ul>
+
+        <div class="section-divider"></div>
+
+        <h2>5. 利用規約（EULA）概要</h2>
+        <ol>
+            <li><strong>使用許諾と無料試用</strong>：Microsoft Store の標準ライセンス条件に基づき、7 日間の無料試用期間中は全機能をお試しいただけます。試用終了後も継続利用される場合は、Microsoft Store にて一回購入（買い切り）を行っていただくことで、同一 Microsoft アカウントに紐づく対応 Windows PC で継続利用できます。</li>
+            <li><strong>禁止事項</strong>：本アプリの無断再配布、改変配布、商用再販、ライセンス判定機構の回避・改ざん、リバースエンジニアリングおよび著作権表示の削除を禁止します。</li>
+            <li><strong>免責事項・準拠法</strong>：本アプリは現状有姿（AS-IS）で提供され、すべてのハードウェア構成・OS アップデート・サードパーティ製タスクバー改造ツールとの完全な互換性や、システム監視数値の絶対的精度を保証するものではありません。本規約は日本法に準拠します。</li>
+        </ol>
+
+        <h2>6. お問い合わせ窓口</h2>
+        <p>
+            <strong>Studio LampKeep（蒼灯機関）サポート・プライバシー窓口</strong><br>
+            Email: <a href="mailto:hosokawamamoru.mh@gmail.com">hosokawamamoru.mh@gmail.com</a><br>
+            Official Portal: <a href="https://studiolampkeep.github.io/LampKeeper2026.github.io/">https://studiolampkeep.github.io/LampKeeper2026.github.io/</a><br>
+            Microsoft Store: <a href="https://apps.microsoft.com/detail/9P5S5MQSX4DQ" target="_blank" rel="noopener noreferrer">https://apps.microsoft.com/detail/9P5S5MQSX4DQ</a><br>
+            Official YouTube: <a href="https://www.youtube.com/@StudioLampkeep" target="_blank" rel="noopener noreferrer">https://www.youtube.com/@StudioLampkeep</a>
+        </p>
+    </div>
+
+    <!-- English Panel -->
+    <div class="lang-panel" data-lang-panel="en">
+        <div class="guarantee-box">
+            <strong>Core Guarantee: Zero Personal Data Collection, Zero External Uploads, Zero Ads</strong><br>
+            <strong>Taskbar Smart Clock</strong> is a 100% local Windows 11/10 desktop utility that overlays customizable watch faces onto the native taskbar clock. All user preferences and real-time CPU, RAM, GPU VRAM, network speed, and battery readings remain strictly on your PC and are never transmitted to Studio LampKeep or any third-party server.
+        </div>
+
+        <h2>1. No Personal Data Collected</h2>
+        <p>Studio LampKeep ("Publisher") does not collect names, email addresses, IP addresses, device identifiers, usage telemetry, analytics, or crash logs through Taskbar Smart Clock ("the App"). The App contains zero advertising SDKs, zero third-party analytics, and zero background tracking.</p>
+
+        <h2>2. Strictly Local On-Device Processing</h2>
+        <ul>
+            <li><strong>Local Preferences Storage</strong>: Selected watch face, accent colors, background blending, offset/size adjustments, cuckoo/karakuri animation schedules, and audio preferences are stored solely in your local user folder (<code>%LocalAppData%\TaskbarSmartClock\settings.json</code>).</li>
+            <li><strong>Read-Only Local Hardware Telemetry</strong>: CPU, RAM, dedicated GPU VRAM (via standard Windows PDH performance counters and read-only 64-bit registry metadata), network throughput, and battery status are read locally in memory solely to render gauges and hover tooltips. No metrics are logged to disk or sent over the network.</li>
+            <li><strong>Taskbar Background Color Sampling</strong>: To blend smoothly with dark, light, or accented taskbars, the App samples only a few pixels immediately adjacent to the taskbar clock locally in memory. No screenshots are saved, inspected for content, or transmitted.</li>
+            <li><strong>Optional Startup Registration</strong>: Auto-start with Windows is registered only when explicitly enabled in Settings and can be disabled anytime.</li>
+        </ul>
+
+        <h2>3. Microsoft Store Licensing &amp; Free Trial</h2>
+        <p>Taskbar Smart Clock is distributed via Microsoft Store (Product ID: <code>9P5S5MQSX4DQ</code>) and uses the standard Windows <code>Windows.Services.Store.StoreContext</code> API to verify your 7-day free trial and one-time purchase entitlement. All billing and Microsoft account details are handled exclusively by Microsoft Corporation. Please refer to the <a href="https://privacy.microsoft.com/" target="_blank" rel="noopener noreferrer">Microsoft Privacy Statement</a>.</p>
+
+        <h2>4. Official Website Practices</h2>
+        <ul>
+            <li>This static website has no login forms, no ad trackers, and no third-party tracking cookies.</li>
+            <li>Only browser <code>localStorage</code> is used to remember your Japanese / English language selection. Embedded YouTube videos use privacy-enhanced mode (<code>youtube-nocookie.com</code>) and do not load until clicked.</li>
+            <li>Emails sent to <a href="mailto:hosokawamamoru.mh@gmail.com">hosokawamamoru.mh@gmail.com</a> are used strictly to respond to your support inquiry.</li>
+        </ul>
+
+        <div class="section-divider"></div>
+
+        <h2>5. Terms of Use (EULA Summary)</h2>
+        <ol>
+            <li><strong>License &amp; 7-Day Free Trial</strong>: Subject to the Microsoft Store standard application license terms, all features are unlocked free for 7 days. Continued use after the trial requires a single one-time purchase via Microsoft Store.</li>
+            <li><strong>Restrictions</strong>: Unauthorized redistribution, resale, modification, tampering with Store trial/license verification, reverse engineering, or removal of copyright notices is prohibited.</li>
+            <li><strong>Disclaimer &amp; Governing Law</strong>: Provided "AS-IS" without warranties regarding compatibility with third-party taskbar-modification tools or absolute precision of hardware telemetry readings. Governed by the laws of Japan.</li>
+        </ol>
+
+        <h2>6. Contact</h2>
+        <p>
+            <strong>Studio LampKeep Support &amp; Privacy</strong><br>
+            Email: <a href="mailto:hosokawamamoru.mh@gmail.com">hosokawamamoru.mh@gmail.com</a><br>
+            Official Portal: <a href="https://studiolampkeep.github.io/LampKeeper2026.github.io/">https://studiolampkeep.github.io/LampKeeper2026.github.io/</a><br>
+            Microsoft Store: <a href="https://apps.microsoft.com/detail/9P5S5MQSX4DQ" target="_blank" rel="noopener noreferrer">https://apps.microsoft.com/detail/9P5S5MQSX4DQ</a><br>
+            Official YouTube: <a href="https://www.youtube.com/@StudioLampkeep" target="_blank" rel="noopener noreferrer">https://www.youtube.com/@StudioLampkeep</a>
+        </p>
+    </div>
+
+    <footer>
+        <div style="margin-bottom: 10px;">
+            <a href="taskbar-smart-clock/index.html">Taskbar Smart Clock 特設ページ</a>
+            <a href="index.html">Studio LampKeep ポータル</a>
+            <a href="https://apps.microsoft.com/detail/9P5S5MQSX4DQ" target="_blank" rel="noopener noreferrer">Microsoft Store</a>
+            <a href="https://www.youtube.com/@StudioLampkeep" target="_blank" rel="noopener noreferrer">公式 YouTube</a>
+        </div>
+        <p>&copy; 2026 Studio LampKeep (蒼灯機関). All Rights Reserved.</p>
+    </footer>
+</main>
+
+<script>
+(function () {
+    const btns = document.querySelectorAll('[data-lang-btn]');
+    const panels = document.querySelectorAll('[data-lang-panel]');
+    function setLang(lang) {
+        btns.forEach(b => {
+            const on = b.dataset.langBtn === lang;
+            b.classList.toggle('active', on);
+            b.setAttribute('aria-selected', String(on));
+        });
+        panels.forEach(p => p.classList.toggle('active', p.dataset.langPanel === lang));
+        document.documentElement.lang = lang;
+        try { localStorage.setItem('tsc_site_lang', lang); } catch (_) {}
+    }
+    btns.forEach(b => b.addEventListener('click', () => setLang(b.dataset.langBtn)));
+    try {
+        const saved = localStorage.getItem('tsc_site_lang');
+        if (saved === 'en' || saved === 'ja') setLang(saved);
+    } catch (_) {}
+})();
+</script>
+</body>
+</html>

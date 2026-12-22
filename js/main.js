@@ -4,6 +4,48 @@
  */
 
 const APP_DATA = {
+  taskbarsmartclock: {
+    title: 'Taskbar Smart Clock｜Windows 11/10 タスクバー時計オーバーレイ',
+    subtitle: 'Taskbar Smart Clock v1.0.1（7日間無料試用 / 買い切り ¥120 · Microsoft Store 公開中）',
+    category: '全28種ウォッチフェイス × GPU VRAM監視 × 鳩時計＆からくり時計',
+    specs: [
+      { label: '最新バージョン / 対応OS', value: 'v1.0.1 / Windows 11・Windows 10 (64-bit)' },
+      { label: '料金・配布ストア', value: '7日間 全機能無料試用 → 一回購入（買い切り ¥120 / $0.99・サブスクなし / Microsoft Store ID: 9P5S5MQSX4DQ）' },
+      { label: '収録ウォッチフェイス', value: '全28種（7カテゴリ：シンプル4・年月日/和暦/カレンダー6・タクティカル計器6・鳩＆からくり4・計測/世界時計2・アナログ/レトロ6）' },
+      { label: 'システム＆VRAM監視', value: 'CPU / RAM / GPU 専用 VRAM（NVIDIA / AMD / Intel・PDH取得・管理者権限不要）/ 通信速度 / バッテリー' },
+      { label: 'タスクバー＆表示対応', value: '下・上・左縦・右縦タスクバー・背景色自動ブレンド・マルチモニター・PerMonitorV2高DPI・フルスクリーン自動非表示' },
+      { label: 'プライバシー＆安心設計', value: '広告ゼロ・トラッキングゼロ・外部送信ゼロ・UAC管理者権限不要・100%ローカル完結' }
+    ],
+    description: `Windows 11 / Windows 10 のタスクバー標準時計にそのままオーバーラップして、お好みのウォッチフェイスを表示する軽量常駐デスクトップアプリです。
+シンプルな時刻・秒表示・西暦／和暦（令和）・日めくりカレンダーから、円形ゲージ付きタクティカル計器、管理者権限不要のリアルタイム GPU VRAM / CPU / RAM モニター、11都市対応の世界時計、小鳩が飛び出す「鳩時計」、観音扉と歯車が動く「からくり時計・24時間天体儀」まで、全28種をライブサムネイル付きギャラリーからワンクリックで切り替えられます。
+最初の一週間（7日間）はすべての機能を無料でお試しいただけ、継続利用時も買い切り ¥120（$0.99）で安心です。`,
+    features: [
+      '全28種（7カテゴリ）のウォッチフェイスをライブサムネイル付き設定ギャラリー＆リアルタイム拡大プレビューからワンクリック切替',
+      '管理者権限・外部ツール不要のリアルタイム GPU VRAM 監視（% / GB）：NVIDIA / AMD / Intel 対応で生成AI・3Dゲーム中も安心',
+      '鳩時計＆からくり時計の本格アニメーション（毎正時・毎時30分・毎分デモ・手動テスト・任意の時報サウンドは既定OFF）',
+      'タスクバー周辺の背景色を自動サンプリングしてダーク／ライト／アクセントカラーに自然にブレンド（縦・横・マルチモニター・高DPI対応）',
+      '左クリックで Windows 標準の通知センター＆カレンダーを起動（クリック透過切替可）、フルスクリーン自動非表示、詳細ホバーツールチップ',
+      'v1.0.1 で Studio LampKeep 公式起動ロゴスプラッシュを搭載（クリックで即スキップ・設定でOFF可）・広告＆外部送信ゼロ'
+    ],
+    gallery: [
+      { src: 'assets/img/optimized/taskbar-smart-clock/feature_graphic.webp', thumb: 'assets/img/optimized/taskbar-smart-clock/feature_graphic_thumb.webp', caption: '公式キービジュアル：Taskbar Smart Clock（全28種・GPU VRAM監視・鳩＆からくり時計）' },
+      { src: 'assets/img/optimized/taskbar-smart-clock/screen_01_all28.webp', thumb: 'assets/img/optimized/taskbar-smart-clock/screen_01_all28_thumb.webp', caption: '① 全28種（7カテゴリ）ウォッチフェイス一覧' },
+      { src: 'assets/img/optimized/taskbar-smart-clock/screen_06_real_taskbar.webp', thumb: 'assets/img/optimized/taskbar-smart-clock/screen_06_real_taskbar_thumb.webp', caption: '② Windows 11 左縦タスクバー実機装着例（日めくりカレンダー）' },
+      { src: 'assets/img/optimized/taskbar-smart-clock/screen_02_cuckoo_karakuri.webp', thumb: 'assets/img/optimized/taskbar-smart-clock/screen_02_cuckoo_karakuri_thumb.webp', caption: '③ 鳩時計・からくり時計（通常表示 vs アニメーション演出時）' },
+      { src: 'assets/img/optimized/taskbar-smart-clock/screen_03_tactical_vram.webp', thumb: 'assets/img/optimized/taskbar-smart-clock/screen_03_tactical_vram_thumb.webp', caption: '④ タクティカル計器・GPU VRAM リアルタイムモニター・世界時計' },
+      { src: 'assets/img/optimized/taskbar-smart-clock/screen_04_simple_date_retro.webp', thumb: 'assets/img/optimized/taskbar-smart-clock/screen_04_simple_date_retro_thumb.webp', caption: '⑤ シンプル・年月日・和暦（令和）・アナログ・7セグ液晶' },
+      { src: 'assets/img/optimized/taskbar-smart-clock/screen_05_taskbar_fit.webp', thumb: 'assets/img/optimized/taskbar-smart-clock/screen_05_taskbar_fit_thumb.webp', caption: '⑥ 縦・横タスクバー・ライトテーマ自動適応＆ホバーツールチップ' },
+      { src: 'assets/img/optimized/taskbar-smart-clock/screen_07_settings_gallery.webp', thumb: 'assets/img/optimized/taskbar-smart-clock/screen_07_settings_gallery_thumb.webp', caption: '⑦ ライブ設定ギャラリー＆ Studio LampKeep 公式起動スプラッシュ' }
+    ],
+    links: [
+      { text: 'Microsoft Store で入手 (7日間無料試用)', url: 'https://apps.microsoft.com/detail/9P5S5MQSX4DQ', isExternal: true },
+      { text: 'Taskbar Smart Clock 特設公式サイト', url: 'taskbar-smart-clock/index.html', isExternal: false },
+      { text: '公式24秒ショート動画を視聴 (YouTube)', url: 'https://www.youtube.com/shorts/ycLk16GjI_o', isExternal: true, isSecondary: true },
+      { text: 'Taskbar Smart Clock 再生リスト (YouTube)', url: 'https://www.youtube.com/playlist?list=PLR0M4sX2K2U8', isExternal: true, isSecondary: true },
+      { text: 'プライバシーポリシー・利用規約', url: 'taskbar-smart-clock-privacy.html', isExternal: false, isSecondary: true }
+    ]
+  },
+
   lampvoice: {
     title: 'LampVoice｜100%ローカルAI音声入力',
     subtitle: 'LampVoice v2.5.0 (2026/12/31まで無制限 → 2027年〜体験版 週50回 / LampVoice Pro 買い切り ¥1,980 · Windows 11/10)',

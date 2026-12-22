@@ -1,0 +1,1258 @@
+<!DOCTYPE html>
+<html lang="ja" data-lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Taskbar Smart Clock｜Windows 11/10 タスクバー時計オーバーレイ（全28種・GPU VRAM監視・鳩＆からくり時計）| Studio LampKeep (蒼灯機関)</title>
+    <meta name="description" content="Windows 11 / 10 のタスクバー標準時計に全28種（7カテゴリ）のスマートウォッチ風フェイスを重ねて表示できる軽量常駐アプリ『Taskbar Smart Clock』。和暦・日めくりカレンダー・リアルタイム GPU VRAM / CPU / RAM 監視・小鳩が飛び出す鳩時計・観音扉と歯車のからくり時計を搭載。Microsoft Store で 7 日間無料試用・買い切り ¥120。">
+    <meta name="keywords" content="Taskbar Smart Clock, タスクバー 時計, Windows 11 時計, デスクトップ 時計, スマートウォッチ, 和暦 時計, VRAM モニター, GPU 監視, 鳩時計, からくり時計, Microsoft Store, Studio LampKeep, 蒼灯機関">
+    <link rel="canonical" href="https://studiolampkeep.github.io/LampKeeper2026.github.io/taskbar-smart-clock/">
+    <link rel="icon" type="image/png" href="../assets/img/taskbar-smart-clock/icon.png">
+    <link rel="apple-touch-icon" href="../assets/img/taskbar-smart-clock/icon.png">
+    <meta name="theme-color" content="#04070e">
+
+    <!-- Open Graph / Twitter Card -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Studio LampKeep (蒼灯機関)">
+    <meta property="og:url" content="https://studiolampkeep.github.io/LampKeeper2026.github.io/taskbar-smart-clock/">
+    <meta property="og:title" content="Taskbar Smart Clock｜全28種ウォッチフェイス・GPU VRAM監視・鳩＆からくり時計 (Windows 11/10)">
+    <meta property="og:description" content="Windows 11/10 タスクバー標準時計にそのまま重ねて表示。全28種フェイス、管理者権限不要のGPU VRAM監視、小鳩が飛び出す鳩時計、からくり舞台時計を搭載。Microsoft Store で7日間無料試用・買い切り ¥120。">
+    <meta property="og:image" content="https://studiolampkeep.github.io/LampKeeper2026.github.io/assets/img/taskbar-smart-clock/feature_graphic.png">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="og:locale:alternate" content="en_US">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Taskbar Smart Clock｜Windows 11/10 タスクバー時計をスマートウォッチ化">
+    <meta name="twitter:description" content="全28種ウォッチフェイス・GPU VRAMリアルタイム監視・鳩時計＆からくり時計。Microsoft Store で7日間無料試用・買い切り ¥120。">
+    <meta name="twitter:image" content="https://studiolampkeep.github.io/LampKeeper2026.github.io/assets/img/taskbar-smart-clock/feature_graphic.png">
+
+    <!-- Structured Data (SoftwareApplication + VideoObject JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "Taskbar Smart Clock",
+          "alternateName": ["タスクバースマートクロック", "Taskbar Smart Clock for Windows 11/10"],
+          "description": "Lightweight Windows 11/10 desktop utility that overlays 28 customizable smartwatch-style faces across 7 categories onto the native taskbar clock, including Japanese Era (Wareki), tear-off calendar, live GPU VRAM/CPU/RAM telemetry without admin elevation, dual-timezone world clock, animated cuckoo clocks, and mechanical karakuri clocks. Includes a 7-day full-feature free trial and one-time purchase on Microsoft Store.",
+          "operatingSystem": "Windows 11, Windows 10 (64-bit)",
+          "applicationCategory": "UtilitiesApplication",
+          "softwareVersion": "1.0.1",
+          "inLanguage": ["ja", "en"],
+          "url": "https://studiolampkeep.github.io/LampKeeper2026.github.io/taskbar-smart-clock/",
+          "downloadUrl": "https://apps.microsoft.com/detail/9P5S5MQSX4DQ",
+          "installUrl": "https://apps.microsoft.com/detail/9P5S5MQSX4DQ",
+          "image": "https://studiolampkeep.github.io/LampKeeper2026.github.io/assets/img/taskbar-smart-clock/feature_graphic.png",
+          "screenshot": [
+            "https://studiolampkeep.github.io/LampKeeper2026.github.io/assets/img/optimized/taskbar-smart-clock/screen_01_all28.webp",
+            "https://studiolampkeep.github.io/LampKeeper2026.github.io/assets/img/optimized/taskbar-smart-clock/screen_02_cuckoo_karakuri.webp",
+            "https://studiolampkeep.github.io/LampKeeper2026.github.io/assets/img/optimized/taskbar-smart-clock/screen_03_tactical_vram.webp",
+            "https://studiolampkeep.github.io/LampKeeper2026.github.io/assets/img/optimized/taskbar-smart-clock/screen_06_real_taskbar.webp",
+            "https://studiolampkeep.github.io/LampKeeper2026.github.io/assets/img/optimized/taskbar-smart-clock/screen_07_settings_gallery.webp"
+          ],
+          "author": {
+            "@type": "Organization",
+            "name": "Studio LampKeep (蒼灯機関)",
+            "url": "https://studiolampkeep.github.io/LampKeeper2026.github.io/",
+            "email": "hosokawamamoru.mh@gmail.com",
+            "sameAs": [
+              "https://www.youtube.com/@StudioLampkeep",
+              "https://www.youtube.com/channel/UC94IVnhW44LmIG2r6elk6pg",
+              "https://github.com/StudioLampkeep"
+            ]
+          },
+          "offers": {
+            "@type": "Offer",
+            "name": "Taskbar Smart Clock (7-Day Free Trial + One-Time Purchase — Microsoft Store 9P5S5MQSX4DQ)",
+            "price": "120",
+            "priceCurrency": "JPY",
+            "availability": "https://schema.org/InStock",
+            "description": "7-day full-feature free trial, followed by a single one-time purchase (¥120 / $0.99, no subscription) on Microsoft Store."
+          }
+        },
+        {
+          "@type": "VideoObject",
+          "name": "【Windows 11/10】タスクバー時計をスマートウォッチ化！全28種・GPU VRAM監視・鳩＆からくり時計『Taskbar Smart Clock』#Shorts",
+          "description": "Windows 11/10 のタスクバー標準時計に全28種のスマートウォッチ風フェイス・GPU VRAMリアルタイム監視・小鳩が飛び出す鳩時計・観音扉と歯車が動くからくり時計を重ねて表示できる『Taskbar Smart Clock』の公式24秒ショート動画。",
+          "thumbnailUrl": [
+            "https://studiolampkeep.github.io/LampKeeper2026.github.io/assets/img/optimized/taskbar-smart-clock/short_thumb.webp",
+            "https://i.ytimg.com/vi/ycLk16GjI_o/hqdefault.jpg"
+          ],
+          "uploadDate": "2026-12-22T20:20:00+09:00",
+          "duration": "PT24S",
+          "inLanguage": "ja",
+          "contentUrl": "https://www.youtube.com/shorts/ycLk16GjI_o",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/ycLk16GjI_o",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Studio LampKeep (蒼灯機関)",
+            "url": "https://studiolampkeep.github.io/LampKeeper2026.github.io/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://studiolampkeep.github.io/LampKeeper2026.github.io/assets/img/brand/logo.png"
+            }
+          }
+        }
+      ]
+    }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Space+Grotesk:wght@600;700&display=swap" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Space+Grotesk:wght@600;700&display=swap"></noscript>
+
+    <style>
+        /* Studio LampKeep Official Design System — Taskbar Smart Clock Obsidian & Mystic Cyan */
+        :root {
+            --bg-abyss: #04070e;
+            --bg-deep: #070d18;
+            --surface: rgba(12, 19, 34, 0.90);
+            --surface-solid: #0c1424;
+            --surface-elevated: #111c32;
+            --border-subtle: rgba(255, 255, 255, 0.10);
+            --border-cyan: rgba(34, 230, 255, 0.36);
+            --text-pure: #f8fafc;
+            --text-silver: #cbd5e1;
+            --text-muted: #94a3b8;
+            --cyan: #22e6ff;
+            --sky: #38bdf8;
+            --cyan-deep: #0284c7;
+            --violet: #a855f7;
+            --emerald: #34d399;
+            --gold: #e5c158;
+            --rose: #fb7185;
+            --font-display: 'Cinzel', 'Hiragino Mincho ProN', 'Yu Mincho', serif;
+            --font-spec: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            --font-base: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', 'Yu Gothic UI', 'Meiryo', sans-serif;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; color-scheme: dark; overflow-x: clip; }
+        body {
+            font-family: var(--font-base);
+            background: var(--bg-abyss);
+            background-image:
+                radial-gradient(ellipse 65% 42% at 15% 8%, rgba(34, 230, 255, 0.14), transparent 58%),
+                radial-gradient(ellipse 52% 40% at 86% 24%, rgba(168, 85, 247, 0.12), transparent 56%),
+                radial-gradient(ellipse 50% 42% at 50% 88%, rgba(229, 193, 88, 0.08), transparent 60%);
+            color: var(--text-pure);
+            line-height: 1.75;
+            min-height: 100vh;
+            overflow-x: clip;
+            -webkit-font-smoothing: antialiased;
+        }
+        a { color: inherit; text-decoration: none; }
+        img { max-width: 100%; height: auto; display: block; }
+        button { font-family: inherit; cursor: pointer; border: none; background: none; }
+        section[id] { scroll-margin-top: 84px; }
+
+        .wrap { max-width: 1140px; margin: 0 auto; padding: 0 20px 76px; }
+
+        /* Sticky Header */
+        .topbar-wrap {
+            position: sticky; top: 0; z-index: 100;
+            background: rgba(4, 7, 14, 0.88);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            margin-bottom: 28px;
+        }
+        .topbar {
+            max-width: 1140px; margin: 0 auto; padding: 13px 20px;
+            display: flex; justify-content: space-between; align-items: center; gap: 14px; flex-wrap: wrap;
+        }
+        .brand-back {
+            display: inline-flex; align-items: center; gap: 8px;
+            color: var(--gold); font-weight: 800; font-size: 0.92rem; letter-spacing: 0.03em; white-space: nowrap;
+        }
+        .brand-back:hover { color: #ffffff; }
+        .nav-links { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; font-size: 0.88rem; }
+        .nav-links a { color: var(--text-silver); font-weight: 600; transition: color 0.2s ease; }
+        .nav-links a:hover { color: var(--cyan); }
+        .topbar-actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+        .lang-toggle {
+            display: inline-flex; align-items: center; padding: 3px; border-radius: 999px;
+            background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(34, 230, 255, 0.34);
+        }
+        .lang-opt {
+            padding: 4px 11px; border-radius: 999px; font-size: 0.78rem; font-weight: 700;
+            color: var(--text-muted); transition: background-color 0.2s ease, color 0.2s ease;
+        }
+        .lang-opt.is-active { background: var(--cyan); color: #04070e; }
+        .btn-top-dl {
+            padding: 7px 15px; border-radius: 999px;
+            background: linear-gradient(135deg, var(--cyan), var(--cyan-deep));
+            color: #04070e; font-weight: 800; font-size: 0.82rem; white-space: nowrap;
+            box-shadow: 0 4px 16px rgba(34, 230, 255, 0.32); transition: transform 0.2s ease;
+        }
+        .btn-top-dl:hover { transform: translateY(-1px); }
+
+        /* Hero Panel */
+        .hero {
+            background: var(--surface); border: 1px solid var(--border-cyan); border-radius: 24px;
+            padding: 38px 34px; box-shadow: 0 24px 62px rgba(0, 0, 0, 0.76), 0 0 38px rgba(34, 230, 255, 0.08);
+            position: relative; overflow: hidden;
+        }
+        .hero::before {
+            content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px;
+            background: linear-gradient(90deg, var(--cyan), var(--sky), var(--violet), var(--gold));
+        }
+        .pill-row { display: flex; flex-wrap: wrap; gap: 9px; margin-bottom: 18px; }
+        .pill {
+            display: inline-flex; align-items: center; gap: 6px; padding: 5px 13px; border-radius: 999px;
+            font-size: 0.78rem; font-weight: 700;
+            background: rgba(34, 230, 255, 0.12); border: 1px solid rgba(34, 230, 255, 0.44); color: #7eeeff;
+        }
+        .pill.free { background: rgba(16, 185, 129, 0.18); border-color: rgba(52, 211, 153, 0.56); color: #6ee7b7; }
+        .pill.violet { background: rgba(168, 85, 247, 0.18); border-color: rgba(192, 132, 252, 0.48); color: #e9d5ff; }
+        .pill.gold { background: rgba(229, 193, 88, 0.14); border-color: rgba(229, 193, 88, 0.45); color: var(--gold); }
+
+        .hero-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 32px; align-items: start; }
+        .hero-header { display: flex; align-items: center; gap: 18px; margin-bottom: 16px; }
+        .hero-icon {
+            width: 74px; height: 74px; border-radius: 18px;
+            border: 2px solid rgba(34, 230, 255, 0.52);
+            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.65), 0 0 24px rgba(34, 230, 255, 0.25); flex-shrink: 0;
+        }
+        .hero-title { font-size: clamp(1.65rem, 3.2vw, 2.35rem); line-height: 1.24; font-weight: 800; color: #ffffff; }
+        .hero-title-sub { display: block; font-size: 0.52em; font-weight: 700; color: var(--cyan); margin-top: 4px; }
+        .hero-lead { color: var(--text-silver); font-size: 0.98rem; line-height: 1.8; margin-bottom: 22px; }
+        .cta-row { display: flex; flex-wrap: wrap; gap: 11px; margin-bottom: 18px; }
+        .btn {
+            display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+            padding: 12px 22px; border-radius: 12px; font-weight: 700; font-size: 0.93rem;
+            transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+        }
+        .btn:hover { transform: translateY(-2px); }
+        .btn-primary {
+            background: linear-gradient(135deg, var(--cyan) 0%, var(--sky) 60%, var(--cyan-deep) 100%);
+            color: #04070e; box-shadow: 0 8px 24px rgba(34, 230, 255, 0.34);
+        }
+        .btn-primary:hover { box-shadow: 0 12px 30px rgba(34, 230, 255, 0.5); }
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(34, 230, 255, 0.38); color: var(--text-pure);
+        }
+        .btn-secondary:hover { background: rgba(34, 230, 255, 0.14); border-color: var(--cyan); }
+        .btn-yt { background: rgba(239, 68, 68, 0.15); border: 1px solid rgba(248, 113, 113, 0.5); color: #fecaca; }
+        .btn-yt:hover { background: rgba(239, 68, 68, 0.28); color: #ffffff; }
+        .hero-meta-note { font-size: 0.82rem; color: var(--text-muted); display: flex; flex-wrap: wrap; gap: 8px 16px; }
+        .hero-meta-note a { color: #7eeeff; text-decoration: underline; }
+
+        /* Interactive Face Showcase Card */
+        .showcase-card {
+            background: rgba(7, 13, 25, 0.96); border: 1px solid rgba(34, 230, 255, 0.30);
+            border-radius: 18px; overflow: hidden; box-shadow: 0 18px 44px rgba(0, 0, 0, 0.65);
+        }
+        .showcase-top {
+            padding: 11px 16px; background: rgba(255, 255, 255, 0.03);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            display: flex; align-items: center; justify-content: space-between; gap: 10px;
+            font-family: var(--font-spec); font-size: 0.76rem; font-weight: 700; color: var(--text-muted);
+        }
+        .demo-dots { display: flex; gap: 6px; }
+        .demo-dots span { width: 9px; height: 9px; border-radius: 50%; background: rgba(255, 255, 255, 0.22); }
+        .demo-dots span:nth-child(1) { background: #fb7185; }
+        .demo-dots span:nth-child(2) { background: #fbbf24; }
+        .demo-dots span:nth-child(3) { background: #34d399; }
+        .showcase-tabs {
+            display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; padding: 10px 12px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+        }
+        .showcase-tab {
+            padding: 8px 10px; border-radius: 9px; font-size: 0.78rem; font-weight: 700;
+            color: var(--text-silver); background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.08); transition: all 0.2s ease; text-align: center;
+        }
+        .showcase-tab.is-active {
+            background: rgba(34, 230, 255, 0.16); border-color: var(--cyan); color: #ffffff;
+        }
+        .showcase-img-wrap { position: relative; aspect-ratio: 16 / 9; background: #070e1a; overflow: hidden; }
+        .showcase-img-wrap img { width: 100%; height: 100%; object-fit: cover; transition: opacity 0.25s ease; }
+        .showcase-caption {
+            padding: 13px 16px; font-size: 0.85rem; color: var(--text-silver);
+            border-top: 1px solid rgba(255, 255, 255, 0.07);
+            display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+        }
+        .showcase-badge {
+            font-size: 0.74rem; font-weight: 800; color: #6ee7b7;
+            background: rgba(16, 185, 129, 0.14); border: 1px solid rgba(52, 211, 153, 0.44);
+            padding: 3px 10px; border-radius: 999px;
+        }
+
+        /* Store Verification / Distribution Card */
+        .verify-card {
+            margin-top: 24px;
+            background: linear-gradient(150deg, rgba(8, 17, 32, 0.94), rgba(14, 24, 44, 0.92));
+            border: 1px solid rgba(56, 189, 248, 0.42); border-radius: 16px; padding: 18px 20px;
+            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(34, 230, 255, 0.14);
+        }
+        .verify-head { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+        .verify-title { font-size: 0.96rem; font-weight: 800; color: #e0f7ff; display: inline-flex; align-items: center; gap: 8px; }
+        .verify-badge {
+            font-size: 0.72rem; font-weight: 800; letter-spacing: 0.05em; color: #6ee7b7;
+            background: rgba(16, 185, 129, 0.14); border: 1px solid rgba(52, 211, 153, 0.45);
+            padding: 3px 10px; border-radius: 999px;
+        }
+        .verify-steps { font-size: 0.86rem; color: var(--text-silver); line-height: 1.7; margin-bottom: 12px; }
+        .verify-grid-codes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+        .verify-code-meta { font-size: 0.76rem; font-weight: 700; color: #7eeeff; margin-bottom: 5px; }
+        .verify-code-row {
+            display: flex; align-items: center; gap: 10px; background: rgba(4, 8, 16, 0.88);
+            border: 1px solid rgba(34, 230, 255, 0.28); border-radius: 10px; padding: 9px 12px;
+        }
+        .verify-code-val {
+            flex: 1; min-width: 0; font-family: 'Cascadia Mono', 'Consolas', monospace;
+            font-size: 0.79rem; color: #e2e8f0; overflow-wrap: anywhere; user-select: all;
+        }
+        .btn-copy-mini {
+            flex-shrink: 0; background: rgba(34, 230, 255, 0.14); border: 1px solid rgba(34, 230, 255, 0.46);
+            color: #e0f7ff; font-size: 0.76rem; font-weight: 700; padding: 6px 12px; border-radius: 8px; transition: all 0.18s ease;
+        }
+        .btn-copy-mini:hover { background: rgba(34, 230, 255, 0.28); color: #ffffff; }
+        .btn-copy-mini.copied { background: rgba(16, 185, 129, 0.28); border-color: rgba(52, 211, 153, 0.72); color: #6ee7b7; }
+        .verify-store-note {
+            margin-top: 12px; padding: 10px 13px; border-radius: 10px;
+            background: rgba(229, 193, 88, 0.10); border: 1px solid rgba(229, 193, 88, 0.36);
+            font-size: 0.83rem; color: #fef08a; line-height: 1.65;
+        }
+
+        /* Section Panels */
+        .panel-box {
+            margin-top: 30px; background: var(--surface); border: 1px solid var(--border-subtle);
+            border-radius: 22px; padding: 34px 32px; box-shadow: 0 18px 46px rgba(0, 0, 0, 0.62);
+        }
+        .section-kicker {
+            font-family: var(--font-spec); font-size: 0.76rem; font-weight: 700;
+            letter-spacing: 0.12em; text-transform: uppercase; color: var(--cyan); margin-bottom: 6px;
+        }
+        .section-heading { font-size: clamp(1.35rem, 2.5vw, 1.8rem); font-weight: 800; color: #ffffff; margin-bottom: 10px; }
+        .section-lead { color: var(--text-silver); font-size: 0.94rem; margin-bottom: 24px; max-width: 820px; }
+
+        /* Trust Strip */
+        .trust-strip {
+            margin-top: 24px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px;
+        }
+        .trust-item {
+            background: rgba(10, 17, 32, 0.88); border: 1px solid rgba(34, 230, 255, 0.22);
+            border-radius: 16px; padding: 18px 16px; text-align: center;
+        }
+        .trust-num { font-family: var(--font-spec); font-size: 1.55rem; font-weight: 800; color: var(--cyan); line-height: 1.2; }
+        .trust-num.gold { color: var(--gold); }
+        .trust-num.emerald { color: var(--emerald); }
+        .trust-num.violet { color: #c4b5fd; }
+        .trust-label { font-size: 0.82rem; color: var(--text-silver); margin-top: 4px; font-weight: 600; }
+
+        /* YouTube Video Showcase */
+        .pv-layout { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 26px; align-items: center; }
+        .video-frame-wrap {
+            position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: 16px; overflow: hidden;
+            border: 1px solid rgba(34, 230, 255, 0.36); background: #050a14;
+            box-shadow: 0 18px 42px rgba(0, 0, 0, 0.72);
+        }
+        .video-frame-wrap iframe { width: 100%; height: 100%; border: 0; display: block; }
+        .yt-facade {
+            position: relative; width: 100%; height: 100%; display: block; padding: 0; overflow: hidden;
+        }
+        .yt-facade img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.35s ease; }
+        .yt-facade:hover img { transform: scale(1.03); }
+        .yt-facade-overlay {
+            position: absolute; inset: 0; background: linear-gradient(180deg, rgba(4, 7, 14, 0.14), rgba(4, 7, 14, 0.56));
+            display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px;
+        }
+        .yt-play-btn {
+            width: 68px; height: 68px; border-radius: 50%;
+            background: rgba(239, 68, 68, 0.92); color: #ffffff;
+            display: grid; place-items: center; box-shadow: 0 12px 30px rgba(239, 68, 68, 0.45);
+            transition: transform 0.2s ease, background-color 0.2s ease;
+        }
+        .yt-facade:hover .yt-play-btn { transform: scale(1.08); background: #ef4444; }
+        .yt-play-hint {
+            padding: 5px 14px; border-radius: 999px; background: rgba(4, 7, 14, 0.82);
+            border: 1px solid rgba(255, 255, 255, 0.18); font-size: 0.8rem; font-weight: 700; color: #f8fafc;
+        }
+        .pv-info h3 { font-size: 1.2rem; color: #ffffff; margin-bottom: 10px; line-height: 1.45; }
+        .pv-info p { color: var(--text-silver); font-size: 0.91rem; margin-bottom: 16px; }
+        .pv-points { list-style: none; display: flex; flex-direction: column; gap: 8px; margin-bottom: 18px; }
+        .pv-points li { font-size: 0.87rem; color: #e2e8f0; display: flex; gap: 8px; }
+        .pv-points span { color: var(--cyan); font-weight: 800; }
+
+        /* 7 Categories Grid */
+        .cat-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+        .cat-card {
+            background: rgba(8, 15, 28, 0.92); border: 1px solid rgba(255, 255, 255, 0.09);
+            border-radius: 16px; padding: 20px; transition: border-color 0.2s ease, transform 0.2s ease;
+        }
+        .cat-card:hover { border-color: rgba(34, 230, 255, 0.42); transform: translateY(-2px); }
+        .cat-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 8px; }
+        .cat-title { font-size: 1.02rem; font-weight: 800; color: #ffffff; }
+        .cat-count {
+            font-family: var(--font-spec); font-size: 0.74rem; font-weight: 800;
+            padding: 2px 9px; border-radius: 999px;
+            background: rgba(34, 230, 255, 0.14); color: #7eeeff; border: 1px solid rgba(34, 230, 255, 0.36);
+        }
+        .cat-desc { font-size: 0.86rem; color: var(--text-silver); line-height: 1.65; }
+
+        /* Features Grid */
+        .features-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+        .feature-card {
+            background: rgba(9, 16, 30, 0.90); border: 1px solid rgba(255, 255, 255, 0.09);
+            border-radius: 18px; padding: 22px 20px;
+        }
+        .feature-icon {
+            width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center;
+            font-size: 1.25rem; background: rgba(34, 230, 255, 0.12);
+            border: 1px solid rgba(34, 230, 255, 0.32); margin-bottom: 12px;
+        }
+        .feature-card h3 { font-size: 1.02rem; font-weight: 800; color: #ffffff; margin-bottom: 8px; }
+        .feature-card p { font-size: 0.87rem; color: var(--text-silver); line-height: 1.68; }
+
+        /* Gallery Grid */
+        .gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+        .gallery-item {
+            background: rgba(8, 14, 26, 0.92); border: 1px solid rgba(255, 255, 255, 0.10);
+            border-radius: 14px; overflow: hidden; cursor: zoom-in;
+            transition: transform 0.2s ease, border-color 0.2s ease;
+        }
+        .gallery-item:hover { transform: translateY(-3px); border-color: var(--cyan); }
+        .gallery-item img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+        .gallery-item figcaption { padding: 10px 12px; font-size: 0.81rem; color: var(--text-silver); font-weight: 600; }
+
+        /* Specs Grid */
+        .specs-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+        .spec-box {
+            background: rgba(8, 14, 26, 0.88); border: 1px solid rgba(255, 255, 255, 0.09);
+            border-radius: 14px; padding: 16px 18px;
+        }
+        .spec-label { font-size: 0.76rem; font-weight: 700; color: var(--cyan); margin-bottom: 4px; }
+        .spec-value { font-size: 0.9rem; color: #f8fafc; font-weight: 600; line-height: 1.55; }
+
+        /* FAQ Accordion */
+        .faq-list { display: flex; flex-direction: column; gap: 12px; }
+        .faq-item {
+            background: rgba(8, 14, 26, 0.90); border: 1px solid rgba(255, 255, 255, 0.10);
+            border-radius: 14px; overflow: hidden;
+        }
+        .faq-q {
+            width: 100%; text-align: left; padding: 16px 20px; color: #ffffff;
+            font-size: 0.95rem; font-weight: 700; display: flex; align-items: center; justify-content: space-between; gap: 12px;
+        }
+        .faq-q::after { content: '+'; font-size: 1.25rem; color: var(--cyan); font-weight: 800; flex-shrink: 0; }
+        .faq-item.is-open .faq-q::after { content: '−'; }
+        .faq-a { display: none; padding: 0 20px 18px; font-size: 0.89rem; color: var(--text-silver); line-height: 1.75; }
+        .faq-item.is-open .faq-a { display: block; }
+
+        /* Bottom CTA */
+        .dl-banner {
+            margin-top: 30px; text-align: center;
+            background: linear-gradient(145deg, rgba(10, 22, 40, 0.96), rgba(14, 20, 42, 0.94));
+            border: 1px solid rgba(34, 230, 255, 0.44); border-radius: 22px; padding: 36px 26px;
+            box-shadow: 0 20px 54px rgba(0, 0, 0, 0.7);
+        }
+        .dl-banner h2 { font-size: clamp(1.35rem, 2.6vw, 1.85rem); color: #ffffff; margin-bottom: 8px; }
+        .dl-banner p { color: var(--text-silver); font-size: 0.94rem; margin-bottom: 22px; }
+        .dl-banner .cta-row { justify-content: center; margin-bottom: 0; }
+
+        /* Lightbox */
+        .lightbox {
+            display: none; position: fixed; inset: 0; background: rgba(2, 6, 14, 0.92);
+            backdrop-filter: blur(8px); align-items: center; justify-content: center;
+            flex-direction: column; gap: 14px; padding: 24px; z-index: 999;
+        }
+        .lightbox.open { display: flex; }
+        .lightbox img {
+            max-width: min(1280px, 95vw); max-height: 82vh; width: auto; height: auto;
+            border-radius: 14px; border: 1px solid rgba(34, 230, 255, 0.48); box-shadow: 0 24px 64px rgba(0, 0, 0, 0.88);
+        }
+        .lightbox-caption { color: #f8fafc; font-size: 0.95rem; font-weight: 600; text-align: center; }
+        .lightbox-close {
+            position: absolute; top: 18px; right: 22px; background: rgba(255, 255, 255, 0.12);
+            border: 1px solid rgba(255, 255, 255, 0.25); color: #ffffff;
+            border-radius: 999px; padding: 8px 16px; font-size: 0.88rem; font-weight: 700;
+        }
+        .lightbox-close:hover { background: rgba(34, 230, 255, 0.28); }
+
+        footer {
+            margin-top: 48px; padding-top: 24px; border-top: 1px solid rgba(255, 255, 255, 0.10);
+            text-align: center; color: var(--text-muted); font-size: 0.86rem;
+        }
+        footer a { color: #7eeeff; margin: 0 10px; }
+        footer a:hover { text-decoration: underline; }
+
+        @media (max-width: 960px) {
+            .hero-grid, .pv-layout, .verify-grid-codes { grid-template-columns: 1fr; }
+            .cat-grid, .features-grid, .gallery-grid, .specs-grid { grid-template-columns: repeat(2, 1fr); }
+            .trust-strip { grid-template-columns: repeat(2, 1fr); }
+        }
+        @media (max-width: 640px) {
+            .hero { padding: 26px 18px; }
+            .panel-box { padding: 24px 18px; }
+            .cat-grid, .features-grid, .gallery-grid, .specs-grid { grid-template-columns: 1fr; }
+            .nav-links { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="topbar-wrap">
+    <nav class="topbar" aria-label="Taskbar Smart Clock Navigation">
+        <a href="../index.html" class="brand-back" data-i18n="nav.back">&larr; Studio LampKeep（蒼灯機関）公式ポータル</a>
+        <div class="nav-links">
+            <a href="#pv" data-i18n="nav.pv">紹介動画</a>
+            <a href="#faces" data-i18n="nav.faces">全28種</a>
+            <a href="#features" data-i18n="nav.features">機能</a>
+            <a href="#gallery" data-i18n="nav.gallery">画面ギャラリー</a>
+            <a href="#requirements" data-i18n="nav.req">動作環境</a>
+            <a href="#faq" data-i18n="nav.faq">FAQ</a>
+            <a href="../taskbar-smart-clock-privacy.html" data-i18n="nav.privacy">プライバシー</a>
+        </div>
+        <div class="topbar-actions">
+            <button type="button" class="lang-toggle" id="langToggle" aria-label="Switch Language">
+                <span class="lang-opt is-active" data-lang-opt="ja">日本語</span>
+                <span class="lang-opt" data-lang-opt="en">EN</span>
+            </button>
+            <a class="btn-top-dl" href="https://apps.microsoft.com/detail/9P5S5MQSX4DQ" target="_blank" rel="noopener noreferrer" data-i18n="nav.download">Microsoft Store で入手</a>
+        </div>
+    </nav>
+</div>
+
+<div class="wrap">
+    <!-- Hero -->
+    <section class="hero">
+        <div class="pill-row">
+            <span class="pill free" data-i18n="pill.live">● Microsoft Store 公式公開中 (v1.0.1)</span>
+            <span class="pill" data-i18n="pill.os">Windows 11 / 10 (64-bit)</span>
+            <span class="pill gold" data-i18n="pill.trial">7日間無料試用 ・ 買い切り ¥120 ($0.99)</span>
+            <span class="pill violet" data-i18n="pill.vram">管理者権限不要・GPU VRAM監視・鳩＆からくり時計</span>
+        </div>
+
+        <div class="hero-grid">
+            <div>
+                <div class="hero-header">
+                    <img src="../assets/img/taskbar-smart-clock/icon.png" alt="Taskbar Smart Clock Icon" class="hero-icon" width="74" height="74">
+                    <h1 class="hero-title">
+                        Taskbar Smart Clock
+                        <span class="hero-title-sub" data-i18n="hero.subtitle">タスクバーの標準時計を、全28種のスマートウォッチ風フェイスへ</span>
+                    </h1>
+                </div>
+
+                <p class="hero-lead" data-i18n="hero.lead">
+                    Windows 11 / 10 のタスクバー標準時計にそのまま重ねて表示できる軽量常駐デスクトップアプリです。シンプルな時刻・秒表示や西暦／和暦（令和）・日めくりカレンダーから、円形ゲージ付きタクティカル計器、管理者権限不要のリアルタイム GPU VRAM / CPU / RAM モニター、小鳩が飛び出す「鳩時計」、観音扉と歯車が動く「からくり時計・24時間天体儀」まで、全28種（7カテゴリ）をワンクリックで切り替えられます。
+                </p>
+
+                <div class="cta-row">
+                    <a class="btn btn-primary" href="https://apps.microsoft.com/detail/9P5S5MQSX4DQ" target="_blank" rel="noopener noreferrer" data-i18n="hero.ctaStore">Microsoft Store で入手 (7日間無料試用) ↗</a>
+                    <a class="btn btn-yt" href="#pv" data-i18n="hero.ctaPv">▶ 公式ショート動画 (24秒)</a>
+                    <a class="btn btn-secondary" href="#gallery" data-i18n="hero.ctaGallery">全28種ギャラリーを見る</a>
+                </div>
+
+                <div class="hero-meta-note">
+                    <span data-i18n="hero.meta1">Microsoft Store 公式 MSIX（Store ID: 9P5S5MQSX4DQ / 広告・トラッキングゼロ）</span>
+                    <a href="ms-windows-store://pdp/?ProductId=9P5S5MQSX4DQ" data-i18n="hero.ctaDeep">Store アプリで直接開く ↗</a>
+                    <a href="../taskbar-smart-clock-privacy.html" data-i18n="hero.meta2">プライバシーポリシー＆利用規約</a>
+                </div>
+            </div>
+
+            <!-- Interactive Showcase Switcher -->
+            <div class="showcase-card" aria-label="Taskbar Smart Clock Interactive Preview">
+                <div class="showcase-top">
+                    <div class="demo-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                    <span>TASKBAR SMART CLOCK · 28 WATCH FACES</span>
+                </div>
+                <div class="showcase-tabs" role="tablist">
+                    <button type="button" class="showcase-tab is-active" role="tab" aria-selected="true" data-sc="all28" data-i18n="sc.t1">全28種一覧</button>
+                    <button type="button" class="showcase-tab" role="tab" aria-selected="false" data-sc="vram" data-i18n="sc.t2">タクティカル＆VRAM</button>
+                    <button type="button" class="showcase-tab" role="tab" aria-selected="false" data-sc="cuckoo" data-i18n="sc.t3">鳩時計＆からくり</button>
+                    <button type="button" class="showcase-tab" role="tab" aria-selected="false" data-sc="real" data-i18n="sc.t4">実機タスクバー装着</button>
+                </div>
+                <div class="showcase-img-wrap">
+                    <img id="showcaseImg" src="../assets/img/optimized/taskbar-smart-clock/screen_01_all28.webp" alt="Taskbar Smart Clock Preview" width="1440" height="810" fetchpriority="high">
+                </div>
+                <div class="showcase-caption">
+                    <span id="showcaseCap" data-i18n="sc.c1">全28種（7カテゴリ）をライブサムネイルからワンクリック切替</span>
+                    <span class="showcase-badge" data-i18n="sc.badge">7日間無料試用</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Microsoft Store Official Distribution Card -->
+        <div class="verify-card">
+            <div class="verify-head">
+                <div class="verify-title" data-i18n="verify.title">🛡 Microsoft Store 公式配信（7日間無料試用 → 買い切り ¥120 / $0.99）</div>
+                <span class="verify-badge" data-i18n="verify.badge">公式署名済み MSIX</span>
+            </div>
+            <p class="verify-steps" data-i18n="verify.steps">
+                Taskbar Smart Clock は Microsoft Store にて公式 MSIX パッケージ（Store ID: 9P5S5MQSX4DQ）として配信されています。最初の一週間（7日間）は全28種のフェイス・GPU VRAM 監視・鳩＆からくり時計演出を含むすべての機能を無料でお試しいただけ、継続利用時もサブスクリプション不要の一回購入（買い切り ¥120 / $0.99）で安心です。
+            </p>
+            <div class="verify-grid-codes">
+                <div>
+                    <div class="verify-code-meta" data-i18n="verify.urlLabel">Microsoft Store 公式ページ URL（Store ID: 9P5S5MQSX4DQ）</div>
+                    <div class="verify-code-row">
+                        <code class="verify-code-val" id="storeWebUrl">https://apps.microsoft.com/detail/9P5S5MQSX4DQ</code>
+                        <button type="button" class="btn-copy-mini" data-copy-el="storeWebUrl" data-i18n="verify.copyBtn">コピー</button>
+                    </div>
+                </div>
+                <div>
+                    <div class="verify-code-meta" data-i18n="verify.deepLabel">Microsoft Store アプリ直接起動リンク（Protocol Link）</div>
+                    <div class="verify-code-row">
+                        <code class="verify-code-val" id="storeDeepUrl">ms-windows-store://pdp/?ProductId=9P5S5MQSX4DQ</code>
+                        <button type="button" class="btn-copy-mini" data-copy-el="storeDeepUrl" data-i18n="verify.copyBtn">コピー</button>
+                    </div>
+                </div>
+            </div>
+            <div class="verify-store-note" data-i18n="verify.note">
+                ✨ v1.0.1 アップデート：起動時に Studio LampKeep 公式ロゴスプラッシュを表示（クリックで即スキップ・設定で OFF 可）、設定画面にリアルタイム拡大プレビュー＆ライブサムネイルギャラリーを搭載。
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Strip -->
+    <div class="trust-strip">
+        <div class="trust-item">
+            <div class="trust-num">28</div>
+            <div class="trust-label" data-i18n="stat.faces">ウォッチフェイス（7カテゴリ）</div>
+        </div>
+        <div class="trust-item">
+            <div class="trust-num violet">VRAM</div>
+            <div class="trust-label" data-i18n="stat.vram">管理者権限不要でリアルタイム監視</div>
+        </div>
+        <div class="trust-item">
+            <div class="trust-num emerald">7 Days</div>
+            <div class="trust-label" data-i18n="stat.trial">全機能無料試用（買い切り ¥120）</div>
+        </div>
+        <div class="trust-item">
+            <div class="trust-num gold">0 Bytes</div>
+            <div class="trust-label" data-i18n="stat.privacy">外部送信・広告・トラッキングなし</div>
+        </div>
+    </div>
+
+    <!-- Official YouTube Short Showcase -->
+    <section id="pv" class="panel-box">
+        <div class="section-kicker">OFFICIAL YOUTUBE SHORT</div>
+        <h2 class="section-heading" data-i18n="pv.heading">24秒でわかる『Taskbar Smart Clock』公式ショート動画</h2>
+        <p class="section-lead" data-i18n="pv.lead">
+            実際の Windows 11 縦タスクバー装着映像から、全28種ウォッチフェイス、GPU VRAM リアルタイム計器、小鳩が飛び出す鳩時計＆観音扉が開くからくり時計のライブアニメーションまで 24 秒に凝縮しました。
+        </p>
+
+        <div class="pv-layout">
+            <div class="video-frame-wrap">
+                <button class="yt-facade" type="button" data-yt-id="ycLk16GjI_o" data-yt-title="【Windows 11/10】タスクバー時計をスマートウォッチ化！全28種・GPU VRAM監視・鳩＆からくり時計『Taskbar Smart Clock』#Shorts" aria-label="Taskbar Smart Clock 公式ショート動画を再生">
+                    <img src="../assets/img/optimized/taskbar-smart-clock/short_thumb.webp" alt="Taskbar Smart Clock 公式ショート動画 サムネイル" width="960" height="540" loading="lazy" decoding="async">
+                    <div class="yt-facade-overlay">
+                        <span class="yt-play-btn" aria-hidden="true">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><polygon points="8 5 19 12 8 19 8 5"></polygon></svg>
+                        </span>
+                        <span class="yt-play-hint" data-i18n="pv.playHint">クリックして再生（24秒・オリジナル時報SE収録）</span>
+                    </div>
+                </button>
+            </div>
+            <div class="pv-info">
+                <h3 data-i18n="pv.cardTitle">動く鳩時計＆からくり時計・VRAM計器を実機レンダリングで紹介</h3>
+                <p data-i18n="pv.cardDesc">
+                    プライバシー強化モード（<code>youtube-nocookie.com</code>）で安全に再生できます。YouTube アプリや大画面でご覧いただく場合は下記リンクからどうぞ。
+                </p>
+                <ul class="pv-points">
+                    <li><span>✦</span><div data-i18n="pv.p1">Windows 11 左縦タスクバー実機装着＆ダーク／ライト自動ブレンド</div></li>
+                    <li><span>✦</span><div data-i18n="pv.p2">GPU VRAM / CPU / RAM リアルタイムバー＋詳細ホバーツールチップ</div></li>
+                    <li><span>✦</span><div data-i18n="pv.p3">小鳩が飛び出す木小屋・観音扉＆太陽ギヤ回転・24時間天体儀</div></li>
+                </ul>
+                <div class="cta-row">
+                    <a class="btn btn-yt" href="https://www.youtube.com/shorts/ycLk16GjI_o" target="_blank" rel="noopener noreferrer" data-i18n="pv.watchShort">▶ YouTube Shorts で視聴 ↗</a>
+                    <a class="btn btn-secondary" href="https://www.youtube.com/playlist?list=PLR0M4sX2K2U8" target="_blank" rel="noopener noreferrer" data-i18n="pv.playlist">再生リストを見る ↗</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7 Categories / 28 Watch Faces -->
+    <section id="faces" class="panel-box">
+        <div class="section-kicker">7 CATEGORIES · 28 WATCH FACES</div>
+        <h2 class="section-heading" data-i18n="faces.heading">気分と用途で選べる全28種のウォッチフェイス</h2>
+        <p class="section-lead" data-i18n="faces.lead">
+            設定画面のライブサムネイルギャラリーから、現在の時刻とシステム数値をリアルタイム表示したプレビューを見ながらワンクリックで切り替えられます。
+        </p>
+
+        <div class="cat-grid">
+            <div class="cat-card">
+                <div class="cat-head"><span class="cat-title" data-i18n="c1.t">1. シンプル</span><span class="cat-count">4 Faces</span></div>
+                <p class="cat-desc" data-i18n="c1.d">時刻のみ（極太ミニマル）、時刻＋秒（大デジタル）、12時間 AM/PM、極細秒スイープライン。視認性最優先のミニマル構成。</p>
+            </div>
+            <div class="cat-card">
+                <div class="cat-head"><span class="cat-title" data-i18n="c2.t">2. 年月日・暦・和暦</span><span class="cat-count">6 Faces</span></div>
+                <p class="cat-desc" data-i18n="c2.d">西暦年月日、秒＋年月日、和暦（令和）、ISO 週番号バッジ、日めくりカレンダーブロック、年月日メイン表示。</p>
+            </div>
+            <div class="cat-card">
+                <div class="cat-head"><span class="cat-title" data-i18n="c3.t">3. タクティカル計器</span><span class="cat-count">6 Faces</span></div>
+                <p class="cat-desc" data-i18n="c3.d">24目盛り秒リング＋内側 CPU/VRAM アーク、4分割スポーツゲージ、八角ベゼルモノクロ、Vivid AMOLED、クロノグラフ、暗視グリーン＋UTC。</p>
+            </div>
+            <div class="cat-card">
+                <div class="cat-head"><span class="cat-title" data-i18n="c4.t">4. 鳩時計・からくり時計</span><span class="cat-count">4 Faces</span></div>
+                <p class="cat-desc" data-i18n="c4.d">アルプス木小屋から小鳩が飛び出す鳩時計、振り子アナログ鳩時計、観音開き引き戸と太陽ギヤのからくり舞台、24時間回転天体儀。</p>
+            </div>
+            <div class="cat-card">
+                <div class="cat-head"><span class="cat-title" data-i18n="c5.t">5. 計測・世界時計</span><span class="cat-count">2 Faces</span></div>
+                <p class="cat-desc" data-i18n="c5.d">CPU / RAM / GPU VRAM を一目で監視できる 3 段テレメトリバーと、UTC・東京・NY・ロンドン等 11 タイムゾーン対応のデュアルタイム世界時計。</p>
+            </div>
+            <div class="cat-card">
+                <div class="cat-head"><span class="cat-title" data-i18n="c6.t">6. アナログ・レトロ＆ユニーク</span><span class="cat-count">6 Faces</span></div>
+                <p class="cat-desc" data-i18n="c6.d">クラシックアナログ＋デジタル、純アナログ中央文字盤、日付縦積み、レトロ 7 セグ液晶、1日・1年進捗バー、エンジニア向け Unix 時刻。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Features -->
+    <section id="features" class="panel-box">
+        <div class="section-kicker">CORE CAPABILITIES</div>
+        <h2 class="section-heading" data-i18n="feat.heading">毎日使いたくなる 6 つのこだわり設計</h2>
+        <p class="section-lead" data-i18n="feat.lead">
+            見た目の楽しさだけでなく、Windows の標準操作を邪魔しない実用性・軽快さ・プライバシー保護を徹底追求しました。
+        </p>
+
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon" aria-hidden="true">📊</div>
+                <h3 data-i18n="f1.t">管理者権限不要の GPU VRAM 監視</h3>
+                <p data-i18n="f1.d">Windows 標準の PDH カウンターと 64-bit レジストリから専用 VRAM 使用率（%）と使用量（GB）を直接取得。生成 AI や 3D ゲーム中でも外部ツール不要で NVIDIA / AMD / Intel GPU を監視できます。</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon" aria-hidden="true">🕊️</div>
+                <h3 data-i18n="f2.t">鳩時計＆からくり時計＋任意サウンド</h3>
+                <p data-i18n="f2.d">毎正時・毎時30分・毎分デモ・手動テストで小鳩の出現や観音扉・歯車ギミックが稼働。オリジナルの合成木管ポッポー音＆からくりチャイムは既定 OFF で、静音利用も安心です。</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon" aria-hidden="true">🎨</div>
+                <h3 data-i18n="f3.t">タスクバー背景色に自動ブレンド</h3>
+                <p data-i18n="f3.d">タスクバー周辺の色を自動サンプリングし、ダーク／ライト／アクセントカラーのどの配色にも自然に溶け込みます。下・上・左縦・右縦タスクバー、マルチモニター、PerMonitorV2 高 DPI に完全対応。</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon" aria-hidden="true">🔔</div>
+                <h3 data-i18n="f4.t">標準の通知センター＆クリック透過</h3>
+                <p data-i18n="f4.d">時計を左クリックするだけで Windows 標準の通知センター＆カレンダーを起動。設定で「クリック透過」や「設定画面を開く」にも変更でき、右クリックから素早くフェイス切替が可能です。</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon" aria-hidden="true">🖥️</div>
+                <h3 data-i18n="f5.t">フルスクリーン自動非表示＆詳細ツールチップ</h3>
+                <p data-i18n="f5.d">フルスクリーンゲームや全画面動画再生時、タスクバー自動非表示時は自動的に隠れて邪魔をしません。マウスホバー時には日付・週番号・CPU/RAM/VRAM・通信速度を一覧表示します。</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon" aria-hidden="true">🛡️</div>
+                <h3 data-i18n="f6.t">100% ローカル・広告ゼロ・軽量常駐</h3>
+                <p data-i18n="f6.d">アカウント登録・広告・外部データ送信は一切なし。設定はローカル JSON のみに保存され、UAC 管理者権限も不要。Microsoft Store 公式 MSIX で自動アップデートに対応します。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Screenshot Gallery -->
+    <section id="gallery" class="panel-box">
+        <div class="section-kicker">SCREENSHOT GALLERY</div>
+        <h2 class="section-heading" data-i18n="gal.heading">スクリーンショット＆実機装着ギャラリー</h2>
+        <p class="section-lead" data-i18n="gal.lead">各画像をクリックすると高解像度で拡大表示できます。</p>
+
+        <div class="gallery-grid">
+            <figure class="gallery-item" data-full="../assets/img/optimized/taskbar-smart-clock/screen_01_all28.webp" data-caption="① 全28種（7カテゴリ）ウォッチフェイス一覧">
+                <img src="../assets/img/optimized/taskbar-smart-clock/screen_01_all28_thumb.webp" alt="全28種ウォッチフェイス一覧" loading="lazy" decoding="async" width="320" height="180">
+                <figcaption data-i18n="g1">① 全28種（7カテゴリ）ウォッチフェイス一覧</figcaption>
+            </figure>
+            <figure class="gallery-item" data-full="../assets/img/optimized/taskbar-smart-clock/screen_06_real_taskbar.webp" data-caption="② Windows 11 左縦タスクバー実機装着例（日めくりカレンダー）">
+                <img src="../assets/img/optimized/taskbar-smart-clock/screen_06_real_taskbar_thumb.webp" alt="Windows 11 左縦タスクバー実機装着例" loading="lazy" decoding="async" width="320" height="180">
+                <figcaption data-i18n="g2">② Windows 11 左縦タスクバー実機装着例</figcaption>
+            </figure>
+            <figure class="gallery-item" data-full="../assets/img/optimized/taskbar-smart-clock/screen_02_cuckoo_karakuri.webp" data-caption="③ 鳩時計・からくり時計（通常表示 vs アニメーション演出時）">
+                <img src="../assets/img/optimized/taskbar-smart-clock/screen_02_cuckoo_karakuri_thumb.webp" alt="鳩時計・からくり時計の演出比較" loading="lazy" decoding="async" width="320" height="180">
+                <figcaption data-i18n="g3">③ 鳩時計・からくり時計の演出比較</figcaption>
+            </figure>
+            <figure class="gallery-item" data-full="../assets/img/optimized/taskbar-smart-clock/screen_03_tactical_vram.webp" data-caption="④ タクティカル計器・GPU VRAM モニター・世界時計">
+                <img src="../assets/img/optimized/taskbar-smart-clock/screen_03_tactical_vram_thumb.webp" alt="タクティカル計器とGPU VRAMモニター" loading="lazy" decoding="async" width="320" height="180">
+                <figcaption data-i18n="g4">④ タクティカル計器・GPU VRAM モニター</figcaption>
+            </figure>
+            <figure class="gallery-item" data-full="../assets/img/optimized/taskbar-smart-clock/screen_04_simple_date_retro.webp" data-caption="⑤ シンプル・年月日・和暦（令和）・アナログ・7セグ液晶">
+                <img src="../assets/img/optimized/taskbar-smart-clock/screen_04_simple_date_retro_thumb.webp" alt="シンプル・和暦・アナログ・レトロ液晶" loading="lazy" decoding="async" width="320" height="180">
+                <figcaption data-i18n="g5">⑤ シンプル・和暦（令和）・アナログ・レトロ液晶</figcaption>
+            </figure>
+            <figure class="gallery-item" data-full="../assets/img/optimized/taskbar-smart-clock/screen_05_taskbar_fit.webp" data-caption="⑥ 縦・横タスクバー・ライトテーマ自動適応＆ホバーツールチップ">
+                <img src="../assets/img/optimized/taskbar-smart-clock/screen_05_taskbar_fit_thumb.webp" alt="縦・横タスクバーとライトテーマ適応" loading="lazy" decoding="async" width="320" height="180">
+                <figcaption data-i18n="g6">⑥ 縦・横・ライトテーマ自動適応＆ツールチップ</figcaption>
+            </figure>
+            <figure class="gallery-item" data-full="../assets/img/optimized/taskbar-smart-clock/screen_07_settings_gallery.webp" data-caption="⑦ ライブサムネイル設定ギャラリー＆ Studio LampKeep 公式スプラッシュ">
+                <img src="../assets/img/optimized/taskbar-smart-clock/screen_07_settings_gallery_thumb.webp" alt="設定ギャラリーと公式ロゴスプラッシュ" loading="lazy" decoding="async" width="320" height="180">
+                <figcaption data-i18n="g7">⑦ ライブ設定ギャラリー＆公式ロゴスプラッシュ</figcaption>
+            </figure>
+        </div>
+    </section>
+
+    <!-- Requirements & Specs -->
+    <section id="requirements" class="panel-box">
+        <div class="section-kicker">SYSTEM REQUIREMENTS &amp; PRICING</div>
+        <h2 class="section-heading" data-i18n="req.heading">動作環境・配布仕様</h2>
+        <div class="specs-grid">
+            <div class="spec-box">
+                <div class="spec-label" data-i18n="r1.l">対応 OS</div>
+                <div class="spec-value" data-i18n="r1.v">Windows 11 / Windows 10（64-bit / バージョン 19041 以降）</div>
+            </div>
+            <div class="spec-box">
+                <div class="spec-label" data-i18n="r2.l">料金・無料試用</div>
+                <div class="spec-value" data-i18n="r2.v">7 日間 全機能無料試用 → 一回購入（買い切り ¥120 / $0.99・サブスクなし）</div>
+            </div>
+            <div class="spec-box">
+                <div class="spec-label" data-i18n="r3.l">配布ストア・製品 ID</div>
+                <div class="spec-value">Microsoft Store MSIX（Store ID: <code>9P5S5MQSX4DQ</code>）</div>
+            </div>
+            <div class="spec-box">
+                <div class="spec-label" data-i18n="r4.l">対応タスクバー配置</div>
+                <div class="spec-value" data-i18n="r4.v">下・上・左縦・右縦タスクバー／マルチモニター／PerMonitorV2 高 DPI</div>
+            </div>
+            <div class="spec-box">
+                <div class="spec-label" data-i18n="r5.l">GPU VRAM 監視対応</div>
+                <div class="spec-value" data-i18n="r5.v">NVIDIA / AMD / Intel（Windows 標準 PDH 取得・管理者権限不要）</div>
+            </div>
+            <div class="spec-box">
+                <div class="spec-label" data-i18n="r6.l">プライバシー・権限</div>
+                <div class="spec-value" data-i18n="r6.v">UAC 不要・広告なし・外部送信なし・100% ローカル完結</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="panel-box">
+        <div class="section-kicker">FREQUENTLY ASKED QUESTIONS</div>
+        <h2 class="section-heading" data-i18n="faq.heading">よくある質問</h2>
+        <div class="faq-list">
+            <div class="faq-item is-open">
+                <button type="button" class="faq-q" aria-expanded="true" data-i18n="faq.q1">7日間の無料試用期間中に自動で課金されることはありますか？</button>
+                <div class="faq-a" data-i18n="faq.a1">いいえ、自動課金は一切ありません。Microsoft Store の標準 7 日間無料試用として提供されているため、試用終了後に継続をご希望の場合のみ、ご自身の操作で買い切り購入（¥120 / $0.99）へ進んでいただけます。</div>
+            </div>
+            <div class="faq-item">
+                <button type="button" class="faq-q" aria-expanded="false" data-i18n="faq.q2">時計を重ねると Windows の通知センターやカレンダーが開けなくなりませんか？</button>
+                <div class="faq-a" data-i18n="faq.a2">ご安心ください。標準設定では時計を左クリックすると Windows 標準の通知センター＆カレンダーが開きます。また、設定から「クリック透過」や「左クリックで設定を開く」に切り替えることも可能です。</div>
+            </div>
+            <div class="faq-item">
+                <button type="button" class="faq-q" aria-expanded="false" data-i18n="faq.q3">鳩時計やからくり時計の時報音は仕事中に鳴りませんか？</button>
+                <div class="faq-a" data-i18n="faq.a3">初期設定では時報サウンドは OFF になっており、視覚アニメーションのみ静かに動作します。サウンドを楽しみたい場合のみ、設定画面から ON にして音量や鳴動タイミング（毎正時・毎時30分・毎分デモ）を調整できます。</div>
+            </div>
+            <div class="faq-item">
+                <button type="button" class="faq-q" aria-expanded="false" data-i18n="faq.q4">ゲームや動画を全画面（フルスクリーン）で見ている時はどうなりますか？</button>
+                <div class="faq-a" data-i18n="faq.a4">フルスクリーンアプリや全画面動画を検出すると時計オーバーレイは自動的に非表示になり、ゲームや鑑賞の邪魔をしません。タスクバー自動非表示モードにも連動します。</div>
+            </div>
+            <div class="faq-item">
+                <button type="button" class="faq-q" aria-expanded="false" data-i18n="faq.q5">縦置きタスクバーや 4K / 150% スケーリング環境でも使えますか？</button>
+                <div class="faq-a" data-i18n="faq.a5">はい。下・上・左縦・右縦のすべてのタスクバー配置と PerMonitorV2 高 DPI 環境に対応しています。さらに設定画面から幅・高さ・X/Y オフセットを 1px 単位で微調整できます。</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bottom Download Banner -->
+    <div class="dl-banner">
+        <h2 data-i18n="dl.title">まずは 7 日間、すべての機能を無料で体験</h2>
+        <p data-i18n="dl.sub">Windows 11 / 10 (64-bit) · 全28種ウォッチフェイス · 買い切り ¥120 ($0.99) · 広告ゼロ</p>
+        <div class="cta-row">
+            <a class="btn btn-primary" href="https://apps.microsoft.com/detail/9P5S5MQSX4DQ" target="_blank" rel="noopener noreferrer" data-i18n="dl.ctaStore">Microsoft Store で試す ↗</a>
+            <a class="btn btn-secondary" href="ms-windows-store://pdp/?ProductId=9P5S5MQSX4DQ" data-i18n="dl.ctaDeep">Store アプリで直接開く ↗</a>
+            <a class="btn btn-yt" href="https://www.youtube.com/shorts/ycLk16GjI_o" target="_blank" rel="noopener noreferrer" data-i18n="dl.ctaYt">▶ 公式ショート動画を見る ↗</a>
+        </div>
+    </div>
+
+    <footer>
+        <div style="margin-bottom: 10px;">
+            <a href="../index.html" data-i18n="foot.portal">Studio LampKeep ポータル</a>
+            <a href="../taskbar-smart-clock-privacy.html" data-i18n="foot.privacy">プライバシーポリシー・利用規約</a>
+            <a href="https://apps.microsoft.com/detail/9P5S5MQSX4DQ" target="_blank" rel="noopener noreferrer">Microsoft Store</a>
+            <a href="https://www.youtube.com/@StudioLampkeep" target="_blank" rel="noopener noreferrer" data-i18n="foot.yt">公式 YouTube (@StudioLampkeep)</a>
+            <a href="mailto:hosokawamamoru.mh@gmail.com" data-i18n="foot.support">お問い合わせ</a>
+        </div>
+        <p>&copy; 2026 Studio LampKeep (蒼灯機関). All Rights Reserved.</p>
+    </footer>
+</div>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot Preview">
+    <button type="button" class="lightbox-close" id="lightboxClose">✕ 閉じる</button>
+    <img id="lightboxImg" src="" alt="">
+    <div class="lightbox-caption" id="lightboxCaption"></div>
+</div>
+
+<script>
+(function () {
+    const SHOWCASE = {
+        all28: {
+            img: "../assets/img/optimized/taskbar-smart-clock/screen_01_all28.webp",
+            ja: "全28種（7カテゴリ）をライブサムネイルからワンクリック切替",
+            en: "Switch across 28 watch faces (7 categories) via a live-thumbnail gallery"
+        },
+        vram: {
+            img: "../assets/img/optimized/taskbar-smart-clock/screen_03_tactical_vram.webp",
+            ja: "管理者権限不要で GPU VRAM / CPU / RAM をリアルタイム監視",
+            en: "Live GPU VRAM, CPU & RAM gauges with no admin elevation or external tools"
+        },
+        cuckoo: {
+            img: "../assets/img/optimized/taskbar-smart-clock/screen_02_cuckoo_karakuri.webp",
+            ja: "小鳩が飛び出す鳩時計＆観音扉と歯車が動くからくり時計",
+            en: "Animated cuckoo bird pop-out & mechanical karakuri sliding-door gear stage"
+        },
+        real: {
+            img: "../assets/img/optimized/taskbar-smart-clock/screen_06_real_taskbar.webp",
+            ja: "実際の Windows 11 縦タスクバー装着例（背景色に自動ブレンド）",
+            en: "Real Windows 11 vertical taskbar capture with automatic color blending"
+        }
+    };
+
+    const I18N = {
+        ja: {
+            "nav.back": "← Studio LampKeep（蒼灯機関）公式ポータル",
+            "nav.pv": "紹介動画",
+            "nav.faces": "全28種",
+            "nav.features": "機能",
+            "nav.gallery": "画面ギャラリー",
+            "nav.req": "動作環境",
+            "nav.faq": "FAQ",
+            "nav.privacy": "プライバシー",
+            "nav.download": "Microsoft Store で入手",
+            "pill.live": "● Microsoft Store 公式公開中 (v1.0.1)",
+            "pill.os": "Windows 11 / 10 (64-bit)",
+            "pill.trial": "7日間無料試用 ・ 買い切り ¥120 ($0.99)",
+            "pill.vram": "管理者権限不要・GPU VRAM監視・鳩＆からくり時計",
+            "hero.subtitle": "タスクバーの標準時計を、全28種のスマートウォッチ風フェイスへ",
+            "hero.lead": "Windows 11 / 10 のタスクバー標準時計にそのまま重ねて表示できる軽量常駐デスクトップアプリです。シンプルな時刻・秒表示や西暦／和暦（令和）・日めくりカレンダーから、円形ゲージ付きタクティカル計器、管理者権限不要のリアルタイム GPU VRAM / CPU / RAM モニター、小鳩が飛び出す「鳩時計」、観音扉と歯車が動く「からくり時計・24時間天体儀」まで、全28種（7カテゴリ）をワンクリックで切り替えられます。",
+            "hero.ctaStore": "Microsoft Store で入手 (7日間無料試用) ↗",
+            "hero.ctaPv": "▶ 公式ショート動画 (24秒)",
+            "hero.ctaGallery": "全28種ギャラリーを見る",
+            "hero.meta1": "Microsoft Store 公式 MSIX（Store ID: 9P5S5MQSX4DQ / 広告・トラッキングゼロ）",
+            "hero.ctaDeep": "Store アプリで直接開く ↗",
+            "hero.meta2": "プライバシーポリシー＆利用規約",
+            "sc.t1": "全28種一覧",
+            "sc.t2": "タクティカル＆VRAM",
+            "sc.t3": "鳩時計＆からくり",
+            "sc.t4": "実機タスクバー装着",
+            "sc.badge": "7日間無料試用",
+            "verify.title": "🛡 Microsoft Store 公式配信（7日間無料試用 → 買い切り ¥120 / $0.99）",
+            "verify.badge": "公式署名済み MSIX",
+            "verify.steps": "Taskbar Smart Clock は Microsoft Store にて公式 MSIX パッケージ（Store ID: 9P5S5MQSX4DQ）として配信されています。最初の一週間（7日間）は全28種のフェイス・GPU VRAM 監視・鳩＆からくり時計演出を含むすべての機能を無料でお試しいただけ、継続利用時もサブスクリプション不要の一回購入（買い切り ¥120 / $0.99）で安心です。",
+            "verify.urlLabel": "Microsoft Store 公式ページ URL（Store ID: 9P5S5MQSX4DQ）",
+            "verify.deepLabel": "Microsoft Store アプリ直接起動リンク（Protocol Link）",
+            "verify.copyBtn": "コピー",
+            "verify.copiedBtn": "コピー完了 ✓",
+            "verify.note": "✨ v1.0.1 アップデート：起動時に Studio LampKeep 公式ロゴスプラッシュを表示（クリックで即スキップ・設定で OFF 可）、設定画面にリアルタイム拡大プレビュー＆ライブサムネイルギャラリーを搭載。",
+            "stat.faces": "ウォッチフェイス（7カテゴリ）",
+            "stat.vram": "管理者権限不要でリアルタイム監視",
+            "stat.trial": "全機能無料試用（買い切り ¥120）",
+            "stat.privacy": "外部送信・広告・トラッキングなし",
+            "pv.heading": "24秒でわかる『Taskbar Smart Clock』公式ショート動画",
+            "pv.lead": "実際の Windows 11 縦タスクバー装着映像から、全28種ウォッチフェイス、GPU VRAM リアルタイム計器、小鳩が飛び出す鳩時計＆観音扉が開くからくり時計のライブアニメーションまで 24 秒に凝縮しました。",
+            "pv.playHint": "クリックして再生（24秒・オリジナル時報SE収録）",
+            "pv.cardTitle": "動く鳩時計＆からくり時計・VRAM計器を実機レンダリングで紹介",
+            "pv.cardDesc": "プライバシー強化モード（youtube-nocookie.com）で安全に再生できます。YouTube アプリや大画面でご覧いただく場合は下記リンクからどうぞ。",
+            "pv.p1": "Windows 11 左縦タスクバー実機装着＆ダーク／ライト自動ブレンド",
+            "pv.p2": "GPU VRAM / CPU / RAM リアルタイムバー＋詳細ホバーツールチップ",
+            "pv.p3": "小鳩が飛び出す木小屋・観音扉＆太陽ギヤ回転・24時間天体儀",
+            "pv.watchShort": "▶ YouTube Shorts で視聴 ↗",
+            "pv.playlist": "再生リストを見る ↗",
+            "faces.heading": "気分と用途で選べる全28種のウォッチフェイス",
+            "faces.lead": "設定画面のライブサムネイルギャラリーから、現在の時刻とシステム数値をリアルタイム表示したプレビューを見ながらワンクリックで切り替えられます。",
+            "c1.t": "1. シンプル",
+            "c1.d": "時刻のみ（極太ミニマル）、時刻＋秒（大デジタル）、12時間 AM/PM、極細秒スイープライン。視認性最優先のミニマル構成。",
+            "c2.t": "2. 年月日・暦・和暦",
+            "c2.d": "西暦年月日、秒＋年月日、和暦（令和）、ISO 週番号バッジ、日めくりカレンダーブロック、年月日メイン表示。",
+            "c3.t": "3. タクティカル計器",
+            "c3.d": "24目盛り秒リング＋内側 CPU/VRAM アーク、4分割スポーツゲージ、八角ベゼルモノクロ、Vivid AMOLED、クロノグラフ、暗視グリーン＋UTC。",
+            "c4.t": "4. 鳩時計・からくり時計",
+            "c4.d": "アルプス木小屋から小鳩が飛び出す鳩時計、振り子アナログ鳩時計、観音開き引き戸と太陽ギヤのからくり舞台、24時間回転天体儀。",
+            "c5.t": "5. 計測・世界時計",
+            "c5.d": "CPU / RAM / GPU VRAM を一目で監視できる 3 段テレメトリバーと、UTC・東京・NY・ロンドン等 11 タイムゾーン対応のデュアルタイム世界時計。",
+            "c6.t": "6. アナログ・レトロ＆ユニーク",
+            "c6.d": "クラシックアナログ＋デジタル、純アナログ中央文字盤、日付縦積み、レトロ 7 セグ液晶、1日・1年進捗バー、エンジニア向け Unix 時刻。",
+            "feat.heading": "毎日使いたくなる 6 つのこだわり設計",
+            "feat.lead": "見た目の楽しさだけでなく、Windows の標準操作を邪魔しない実用性・軽快さ・プライバシー保護を徹底追求しました。",
+            "f1.t": "管理者権限不要の GPU VRAM 監視",
+            "f1.d": "Windows 標準の PDH カウンターと 64-bit レジストリから専用 VRAM 使用率（%）と使用量（GB）を直接取得。生成 AI や 3D ゲーム中でも外部ツール不要で NVIDIA / AMD / Intel GPU を監視できます。",
+            "f2.t": "鳩時計＆からくり時計＋任意サウンド",
+            "f2.d": "毎正時・毎時30分・毎分デモ・手動テストで小鳩の出現や観音扉・歯車ギミックが稼働。オリジナルの合成木管ポッポー音＆からくりチャイムは既定 OFF で、静音利用も安心です。",
+            "f3.t": "タスクバー背景色に自動ブレンド",
+            "f3.d": "タスクバー周辺の色を自動サンプリングし、ダーク／ライト／アクセントカラーのどの配色にも自然に溶け込みます。下・上・左縦・右縦タスクバー、マルチモニター、PerMonitorV2 高 DPI に完全対応。",
+            "f4.t": "標準の通知センター＆クリック透過",
+            "f4.d": "時計を左クリックするだけで Windows 標準の通知センター＆カレンダーを起動。設定で「クリック透過」や「設定画面を開く」にも変更でき、右クリックから素早くフェイス切替が可能です。",
+            "f5.t": "フルスクリーン自動非表示＆詳細ツールチップ",
+            "f5.d": "フルスクリーンゲームや全画面動画再生時、タスクバー自動非表示時は自動的に隠れて邪魔をしません。マウスホバー時には日付・週番号・CPU/RAM/VRAM・通信速度を一覧表示します。",
+            "f6.t": "100% ローカル・広告ゼロ・軽量常駐",
+            "f6.d": "アカウント登録・広告・外部データ送信は一切なし。設定はローカル JSON のみに保存され、UAC 管理者権限も不要。Microsoft Store 公式 MSIX で自動アップデートに対応します。",
+            "gal.heading": "スクリーンショット＆実機装着ギャラリー",
+            "gal.lead": "各画像をクリックすると高解像度で拡大表示できます。",
+            "g1": "① 全28種（7カテゴリ）ウォッチフェイス一覧",
+            "g2": "② Windows 11 左縦タスクバー実機装着例",
+            "g3": "③ 鳩時計・からくり時計の演出比較",
+            "g4": "④ タクティカル計器・GPU VRAM モニター",
+            "g5": "⑤ シンプル・和暦（令和）・アナログ・レトロ液晶",
+            "g6": "⑥ 縦・横・ライトテーマ自動適応＆ツールチップ",
+            "g7": "⑦ ライブ設定ギャラリー＆公式ロゴスプラッシュ",
+            "req.heading": "動作環境・配布仕様",
+            "r1.l": "対応 OS",
+            "r1.v": "Windows 11 / Windows 10（64-bit / バージョン 19041 以降）",
+            "r2.l": "料金・無料試用",
+            "r2.v": "7 日間 全機能無料試用 → 一回購入（買い切り ¥120 / $0.99・サブスクなし）",
+            "r3.l": "配布ストア・製品 ID",
+            "r4.l": "対応タスクバー配置",
+            "r4.v": "下・上・左縦・右縦タスクバー／マルチモニター／PerMonitorV2 高 DPI",
+            "r5.l": "GPU VRAM 監視対応",
+            "r5.v": "NVIDIA / AMD / Intel（Windows 標準 PDH 取得・管理者権限不要）",
+            "r6.l": "プライバシー・権限",
+            "r6.v": "UAC 不要・広告なし・外部送信なし・100% ローカル完結",
+            "faq.heading": "よくある質問",
+            "faq.q1": "7日間の無料試用期間中に自動で課金されることはありますか？",
+            "faq.a1": "いいえ、自動課金は一切ありません。Microsoft Store の標準 7 日間無料試用として提供されているため、試用終了後に継続をご希望の場合のみ、ご自身の操作で買い切り購入（¥120 / $0.99）へ進んでいただけます。",
+            "faq.q2": "時計を重ねると Windows の通知センターやカレンダーが開けなくなりませんか？",
+            "faq.a2": "ご安心ください。標準設定では時計を左クリックすると Windows 標準の通知センター＆カレンダーが開きます。また、設定から「クリック透過」や「左クリックで設定を開く」に切り替えることも可能です。",
+            "faq.q3": "鳩時計やからくり時計の時報音は仕事中に鳴りませんか？",
+            "faq.a3": "初期設定では時報サウンドは OFF になっており、視覚アニメーションのみ静かに動作します。サウンドを楽しみたい場合のみ、設定画面から ON にして音量や鳴動タイミング（毎正時・毎時30分・毎分デモ）を調整できます。",
+            "faq.q4": "ゲームや動画を全画面（フルスクリーン）で見ている時はどうなりますか？",
+            "faq.a4": "フルスクリーンアプリや全画面動画を検出すると時計オーバーレイは自動的に非表示になり、ゲームや鑑賞の邪魔をしません。タスクバー自動非表示モードにも連動します。",
+            "faq.q5": "縦置きタスクバーや 4K / 150% スケーリング環境でも使えますか？",
+            "faq.a5": "はい。下・上・左縦・右縦のすべてのタスクバー配置と PerMonitorV2 高 DPI 環境に対応しています。さらに設定画面から幅・高さ・X/Y オフセットを 1px 単位で微調整できます。",
+            "dl.title": "まずは 7 日間、すべての機能を無料で体験",
+            "dl.sub": "Windows 11 / 10 (64-bit) · 全28種ウォッチフェイス · 買い切り ¥120 ($0.99) · 広告ゼロ",
+            "dl.ctaStore": "Microsoft Store で試す ↗",
+            "dl.ctaDeep": "Store アプリで直接開く ↗",
+            "dl.ctaYt": "▶ 公式ショート動画を見る ↗",
+            "foot.portal": "Studio LampKeep ポータル",
+            "foot.privacy": "プライバシーポリシー・利用規約",
+            "foot.yt": "公式 YouTube (@StudioLampkeep)",
+            "foot.support": "お問い合わせ"
+        },
+        en: {
+            "nav.back": "← Studio LampKeep Official Portal",
+            "nav.pv": "Short Video",
+            "nav.faces": "28 Faces",
+            "nav.features": "Features",
+            "nav.gallery": "Gallery",
+            "nav.req": "Specs",
+            "nav.faq": "FAQ",
+            "nav.privacy": "Privacy",
+            "nav.download": "Get on Microsoft Store",
+            "pill.live": "● Live on Microsoft Store (v1.0.1)",
+            "pill.os": "Windows 11 / 10 (64-bit)",
+            "pill.trial": "7-Day Free Trial · One-Time $0.99 (¥120)",
+            "pill.vram": "No Admin Rights · Live GPU VRAM · Cuckoo & Karakuri",
+            "hero.subtitle": "Turn Your Windows Taskbar Clock into 28 Smartwatch-Style Faces",
+            "hero.lead": "Taskbar Smart Clock is a lightweight Windows 11/10 desktop utility that seamlessly overlays 28 customizable watch faces (7 categories) onto the native taskbar clock—from ultra-clean minimal time, full date, Japanese Era (Wareki), and tear-off calendars to tactical radial gauges, live GPU VRAM / CPU / RAM telemetry with no admin rights, animated cuckoo clocks, and mechanical karakuri stage clocks.",
+            "hero.ctaStore": "Get on Microsoft Store (7-Day Free Trial) ↗",
+            "hero.ctaPv": "▶ Official 24s Short Video",
+            "hero.ctaGallery": "Browse All 28 Faces",
+            "hero.meta1": "Official Microsoft Store MSIX (Store ID: 9P5S5MQSX4DQ · Zero Ads & Zero Tracking)",
+            "hero.ctaDeep": "Open in Microsoft Store App ↗",
+            "hero.meta2": "Privacy Policy & Terms",
+            "sc.t1": "All 28 Faces",
+            "sc.t2": "Tactical & VRAM",
+            "sc.t3": "Cuckoo & Karakuri",
+            "sc.t4": "Real Taskbar Fit",
+            "sc.badge": "7-Day Free Trial",
+            "verify.title": "🛡 Official Microsoft Store Release (7-Day Free Trial → One-Time $0.99 / ¥120)",
+            "verify.badge": "Signed MSIX Package",
+            "verify.steps": "Taskbar Smart Clock is officially signed and distributed as an MSIX package via Microsoft Store (Store ID: 9P5S5MQSX4DQ). Try all 28 watch faces, live GPU VRAM monitoring, and cuckoo/karakuri animations free for 7 days, with a simple one-time purchase ($0.99 / ¥120, no subscription) to keep full access.",
+            "verify.urlLabel": "Official Microsoft Store URL (Store ID: 9P5S5MQSX4DQ)",
+            "verify.deepLabel": "Direct Microsoft Store Protocol Link",
+            "verify.copyBtn": "Copy",
+            "verify.copiedBtn": "Copied ✓",
+            "verify.note": "✨ v1.0.1 Update: Added the official Studio LampKeep startup splash screen (click to skip / toggleable in Settings) alongside an interactive live-thumbnail gallery and 1x / 2.4x live preview.",
+            "stat.faces": "Watch Faces (7 Categories)",
+            "stat.vram": "Live GPU Monitoring · No UAC",
+            "stat.trial": "Full Free Trial ($0.99 One-Time)",
+            "stat.privacy": "Zero Telemetry, Zero Ads",
+            "pv.heading": "Watch the 24-Second Official Short Trailer",
+            "pv.lead": "See Taskbar Smart Clock in action—from a real Windows 11 vertical taskbar overlay and 28-face live switching to animated GPU VRAM gauges, popping cuckoo birds, and spinning mechanical karakuri gears.",
+            "pv.playHint": "Click to Play (24s with Original Chime SE)",
+            "pv.cardTitle": "Real WPF Watch-Face Animations, Live VRAM & Chime Effects",
+            "pv.cardDesc": "Plays securely via privacy-enhanced mode (youtube-nocookie.com). Use the links below to open directly on YouTube Shorts or view the full playlist.",
+            "pv.p1": "Real Windows 11 left-vertical taskbar fit & adaptive dark/light color blending",
+            "pv.p2": "Live GPU VRAM / CPU / RAM bars & rich hover tooltip (NVIDIA / AMD / Intel)",
+            "pv.p3": "Animated alpine cuckoo chalet, sliding-door karakuri gear stage & 24h astrolabe",
+            "pv.watchShort": "▶ Watch on YouTube Shorts ↗",
+            "pv.playlist": "Open Playlist ↗",
+            "faces.heading": "28 Watch Faces Across 7 Distinct Categories",
+            "faces.lead": "Browse live-ticking thumbnails inside Settings and switch faces with a single click—no restart needed.",
+            "c1.t": "1. Simple & Minimal",
+            "c1.d": "Bold minimal time, large time + seconds, 12-hour AM/PM, and sleek second-sweep line for distraction-free clarity.",
+            "c2.t": "2. Date, Calendar & Wareki",
+            "c2.d": "Full date, date + seconds, Japanese Era (Reiwa / Wareki), ISO week badge, tear-off calendar block, and date-dominant layouts.",
+            "c3.t": "3. Tactical Gauges",
+            "c3.d": "24-tick seconds ring with inner CPU/VRAM arc, 4-arc sport meter, rugged octagonal bezel, Vivid AMOLED, twin chrono sub-dials, and night-vision UTC.",
+            "c4.t": "4. Cuckoo & Karakuri",
+            "c4.d": "Alpine chalet cuckoo house with popping bird, pendulum analog cuckoo, sliding-door mechanical karakuri stage with spinning sun gear, and 24-hour astrolabe.",
+            "c5.t": "5. Telemetry & World Clock",
+            "c5.d": "3-bar CPU / RAM / GPU VRAM dashboard and dual-timezone world clock supporting UTC plus 10 major cities (Tokyo, New York, London, Paris, Berlin, etc.).",
+            "c6.t": "6. Analog, Retro & Unique",
+            "c6.d": "Classic analog + digital, pure center dial, vertical stacked date, retro 7-segment LCD, day/year progress bars, and Unix epoch counter.",
+            "feat.heading": "Six Thoughtful Desktop Engineering Highlights",
+            "feat.lead": "Designed to be playful yet unobtrusive—respecting your workflow, screen space, and privacy.",
+            "f1.t": "Live GPU VRAM Telemetry Without Admin Rights",
+            "f1.d": "Reads dedicated GPU VRAM (% and GB) directly via Windows PDH counters and 64-bit registry metadata—works across NVIDIA, AMD, and Intel GPUs with zero external tools.",
+            "f2.t": "Animated Cuckoo & Karakuri Shows + Optional Chime",
+            "f2.d": "Trigger hourly, half-hourly, every-minute demo, or on-demand animations. Synthesized woodwind cuckoo calls and celesta chimes are off by default for quiet offices.",
+            "f3.t": "Adaptive Taskbar Color Blending",
+            "f3.d": "Samples taskbar pixels locally to match dark, light, and accented themes across bottom, top, left, and right taskbars, multi-monitor setups, and PerMonitorV2 high-DPI.",
+            "f4.t": "Native Notification Center & Click-Through",
+            "f4.d": "Left-click opens the standard Windows Notification Center & Calendar (or switch to click-through / Settings in preferences). Right-click for instant face switching.",
+            "f5.t": "Fullscreen Auto-Hide & Rich Hover Tooltip",
+            "f5.d": "Automatically hides during fullscreen games, videos, or taskbar auto-hide. Hover anytime to inspect full date, ISO week, CPU/RAM/VRAM, and network speeds.",
+            "f6.t": "100% Local, Zero Ads, Zero Tracking",
+            "f6.d": "No accounts, no ads, no analytics, no UAC elevation. Settings stay in a local JSON file, with clean automatic updates via Microsoft Store.",
+            "gal.heading": "Screenshot & Real Taskbar Gallery",
+            "gal.lead": "Click any image to view full resolution.",
+            "g1": "① All 28 Watch Faces (7 Categories)",
+            "g2": "② Real Windows 11 Left-Vertical Taskbar Fit",
+            "g3": "③ Animated Cuckoo & Karakuri Clocks",
+            "g4": "④ Tactical Gauges & Live GPU VRAM Monitor",
+            "g5": "⑤ Simple, Japanese Era, Analog & 7-Segment LCD",
+            "g6": "⑥ Horizontal / Vertical, Light Theme & Tooltip",
+            "g7": "⑦ Interactive Settings Gallery & Studio Splash",
+            "req.heading": "System Requirements & Pricing",
+            "r1.l": "Operating System",
+            "r1.v": "Windows 11 / Windows 10 (64-bit, build 19041 or later)",
+            "r2.l": "Pricing & Free Trial",
+            "r2.v": "7-Day Full-Feature Free Trial → One-Time Purchase ($0.99 / ¥120, no subscription)",
+            "r3.l": "Distribution & Store ID",
+            "r4.l": "Taskbar & Display Support",
+            "r4.v": "Bottom, Top, Left & Right Taskbars / Multi-Monitor / PerMonitorV2 High-DPI",
+            "r5.l": "GPU VRAM Monitoring",
+            "r5.v": "NVIDIA / AMD / Intel (Native Windows PDH — No Admin Rights Required)",
+            "r6.l": "Privacy & Security",
+            "r6.v": "No UAC Elevation · Zero Ads · Zero Telemetry · 100% Local",
+            "faq.heading": "Frequently Asked Questions",
+            "faq.q1": "Will I be charged automatically when the 7-day free trial ends?",
+            "faq.a1": "No. It uses the standard non-renewing Microsoft Store 7-day trial. You are never billed automatically—you only pay ($0.99 / ¥120 one-time) if you choose to unlock continued use.",
+            "faq.q2": "Can I still open the Windows Notification Center and Calendar?",
+            "faq.a2": "Yes. By default, left-clicking the clock opens the native Windows Notification Center & Calendar. You can also switch left-click behavior to Click-Through or Open Settings.",
+            "faq.q3": "Will the cuckoo or karakuri chime play loudly during work?",
+            "faq.a3": "Chime audio is OFF by default so only the visual animation plays silently. You can enable synthesized woodwind/chime audio anytime in Settings and choose hourly, half-hourly, or demo schedules.",
+            "faq.q4": "Does it stay out of the way during fullscreen games and videos?",
+            "faq.a4": "Yes. Taskbar Smart Clock automatically detects fullscreen applications and taskbar auto-hide states and hides cleanly until you return to the desktop.",
+            "faq.q5": "Does it work on vertical taskbars and 4K / 150% DPI displays?",
+            "faq.a5": "Yes. It natively supports bottom, top, left, and right taskbars as well as PerMonitorV2 high-DPI scaling, plus 1px fine-tuning for width, height, and X/Y offsets.",
+            "dl.title": "Try All 28 Watch Faces Free for 7 Days",
+            "dl.sub": "Windows 11 / 10 (64-bit) · One-Time $0.99 (¥120) · Zero Ads & Zero Tracking",
+            "dl.ctaStore": "Try Free on Microsoft Store ↗",
+            "dl.ctaDeep": "Open in Microsoft Store App ↗",
+            "dl.ctaYt": "▶ Watch Official Short on YouTube ↗",
+            "foot.portal": "Studio LampKeep Portal",
+            "foot.privacy": "Privacy Policy & Terms",
+            "foot.yt": "Official YouTube (@StudioLampkeep)",
+            "foot.support": "Support Email"
+        }
+    };
+
+    let currentLang = "ja";
+    let currentSc = "all28";
+
+    function updateShowcase() {
+        const item = SHOWCASE[currentSc];
+        document.getElementById("showcaseImg").src = item.img;
+        document.getElementById("showcaseCap").textContent = item[currentLang];
+    }
+
+    function applyLang(lang) {
+        currentLang = lang === "en" ? "en" : "ja";
+        document.documentElement.lang = currentLang;
+        document.documentElement.dataset.lang = currentLang;
+        const dict = I18N[currentLang];
+        document.querySelectorAll("[data-i18n]").forEach(el => {
+            const k = el.getAttribute("data-i18n");
+            if (dict[k] !== undefined) el.textContent = dict[k];
+        });
+        document.querySelectorAll("[data-lang-opt]").forEach(opt => {
+            opt.classList.toggle("is-active", opt.dataset.langOpt === currentLang);
+        });
+        updateShowcase();
+        try { localStorage.setItem("tsc_site_lang", currentLang); } catch (_) {}
+    }
+
+    document.getElementById("langToggle").addEventListener("click", () => {
+        applyLang(currentLang === "ja" ? "en" : "ja");
+    });
+
+    document.querySelectorAll("[data-sc]").forEach(btn => {
+        btn.addEventListener("click", () => {
+            currentSc = btn.dataset.sc;
+            document.querySelectorAll("[data-sc]").forEach(b => {
+                const on = b.dataset.sc === currentSc;
+                b.classList.toggle("is-active", on);
+                b.setAttribute("aria-selected", String(on));
+            });
+            updateShowcase();
+        });
+    });
+
+    // Lite YouTube Facade
+    document.querySelectorAll(".yt-facade").forEach(ytFacade => {
+        ytFacade.addEventListener("click", () => {
+            const id = ytFacade.getAttribute("data-yt-id");
+            const title = ytFacade.getAttribute("data-yt-title") || "Taskbar Smart Clock Official Video";
+            if (!id) return;
+            const iframe = document.createElement("iframe");
+            iframe.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0`;
+            iframe.title = title;
+            iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+            iframe.referrerPolicy = "strict-origin-when-cross-origin";
+            iframe.allowFullscreen = true;
+            ytFacade.replaceWith(iframe);
+        }, { once: true });
+    });
+
+    // Copy buttons
+    document.querySelectorAll("[data-copy-el]").forEach(btn => {
+        btn.addEventListener("click", async () => {
+            const target = document.getElementById(btn.getAttribute("data-copy-el"));
+            if (!target) return;
+            const val = (target.textContent || "").trim();
+            try {
+                if (navigator.clipboard && navigator.clipboard.writeText) {
+                    await navigator.clipboard.writeText(val);
+                }
+                const dict = I18N[currentLang] || I18N.ja;
+                btn.textContent = dict["verify.copiedBtn"] || "Copied ✓";
+                btn.classList.add("copied");
+                setTimeout(() => {
+                    btn.textContent = (I18N[currentLang] || I18N.ja)["verify.copyBtn"] || "Copy";
+                    btn.classList.remove("copied");
+                }, 1800);
+            } catch (_) {}
+        });
+    });
+
+    // FAQ Accordion
+    document.querySelectorAll(".faq-q").forEach(btn => {
+        btn.addEventListener("click", () => {
+            const item = btn.closest(".faq-item");
+            const open = item.classList.toggle("is-open");
+            btn.setAttribute("aria-expanded", String(open));
+        });
+    });
+
+    // Lightbox
+    const box = document.getElementById("lightbox");
+    const img = document.getElementById("lightboxImg");
+    const cap = document.getElementById("lightboxCaption");
+    const closeBtn = document.getElementById("lightboxClose");
+    function closeBox() {
+        box.classList.remove("open");
+        img.removeAttribute("src");
+    }
+    document.querySelectorAll(".gallery-item").forEach(item => {
+        item.addEventListener("click", () => {
+            img.src = item.dataset.full;
+            img.alt = item.dataset.caption || "";
+            cap.textContent = item.dataset.caption || "";
+            box.classList.add("open");
+        });
+    });
+    closeBtn.addEventListener("click", closeBox);
+    box.addEventListener("click", e => { if (e.target === box) closeBox(); });
+    document.addEventListener("keydown", e => { if (e.key === "Escape") closeBox(); });
+
+    try {
+        const saved = localStorage.getItem("tsc_site_lang");
+        if (saved === "en" || saved === "ja") applyLang(saved);
+        else updateShowcase();
+    } catch (_) {
+        updateShowcase();
+    }
+})();
+</script>
+</body>
+</html>
