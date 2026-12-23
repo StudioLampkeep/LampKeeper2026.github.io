@@ -43,7 +43,7 @@ Studio LampKeep（蒼灯機関）の公式ポータルサイトです。GitHub P
    - **ジャンル**: 五重塔・日本画パララックス × 立体3D PBR × 神渦浄化 和風横スクロールアクション (Android)
    - **特徴**: 渦皇子「蓮」＆渦巫女「桜花」切替＋新システム「神渦浄化＆立体結晶不浄核」、新搭載「仏教世界学問帳（全24辞典＆15問クイズ）」、4タブ「遊び方ガイド（強化・低下・操作・HUD図鑑）」、立体3D PBR表現（五重塔・3D苔/蔦・橋脚・立体回転寛永通宝・ボーダーレスHUD）、全16種高精細3Dボスブロマイド、本編21幕＋修行堂40幕の全61ステージ、水中酸素アクション＆破壊壁、3段階の祠＆和風ショップ、12言語対応＆Bluetooth 2人同時協力プレイ（買い切り完全版 ¥450 で広告削除＋2P無制限）。
    - **個別特設ページ**: [https://studiolampkeep.github.io/LampKeeper2026.github.io/bussekai/](https://studiolampkeep.github.io/LampKeeper2026.github.io/bussekai/)
-   - **公式動画 (YouTube)**: [公式ロングPV v2.5](https://www.youtube.com/watch?v=jlowTYE9a8c) / [34秒ショートPV v2.5](https://www.youtube.com/shorts/IuhKrWktuJM) / [再生リスト](https://www.youtube.com/playlist?list=PLXRntyIF5fWk)
+   - **公式動画 (YouTube)**: [実機ロングPV v2.5](https://www.youtube.com/watch?v=a8AoBHYia5E) / [34秒実機ショートPV v2.5](https://www.youtube.com/shorts/MT8HlBqMRiA) / [再生リスト](https://www.youtube.com/playlist?list=PLXRntyIF5fWk)
    - **ポリシー**: [bussekai-privacy.html](bussekai-privacy.html)
 
 2. **Prince of Chaos ― 混沌迷宮と呪いの公子 ―** — `製作中`

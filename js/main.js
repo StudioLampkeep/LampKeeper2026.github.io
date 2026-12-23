@@ -213,8 +213,8 @@ v2.5.0 ではトレイ常駐中のショートカット無反応バグを根治�
     links: [
       { text: '公式特設サイト (v2.5.4) を見る', url: 'bussekai/index.html', isExternal: false },
       { text: 'Google Play ストア掲載ページ', url: 'https://play.google.com/store/apps/details?id=com.lampkeep.bussekai', isExternal: true, isSecondary: true },
-      { text: '公式ロングPV v2.5 を観る (YouTube)', url: 'https://www.youtube.com/watch?v=jlowTYE9a8c', isExternal: true, isSecondary: true },
-      { text: '公式ショートPV v2.5 を観る (#Shorts)', url: 'https://www.youtube.com/shorts/IuhKrWktuJM', isExternal: true, isSecondary: true },
+      { text: '実機ロングPV v2.5 を観る (YouTube)', url: 'https://www.youtube.com/watch?v=a8AoBHYia5E', isExternal: true, isSecondary: true },
+      { text: '実機ショートPV v2.5 を観る (#Shorts)', url: 'https://www.youtube.com/shorts/MT8HlBqMRiA', isExternal: true, isSecondary: true },
       { text: '仏世界周遊記 再生リスト', url: 'https://www.youtube.com/playlist?list=PLXRntyIF5fWk', isExternal: true, isSecondary: true },
       { text: 'プライバシーポリシー', url: 'bussekai-privacy.html', isExternal: false, isSecondary: true }
     ]
