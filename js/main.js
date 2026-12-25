@@ -177,45 +177,45 @@ v2.5.0 ではトレイ常駐中のショートカット無反応バグを根治�
 
   bussekai: {
     title: '仏世界周遊記 (Bussekai Shuyuki)',
-    subtitle: '― 和風3D/2.5D PBR仏教ファンタジーアクション（Google Play クローズドテスト v2.5.4 配信中・12言語） ―',
+    subtitle: '― 和風3D/2.5D PBR仏教ファンタジーアクション（Google Play クローズドテスト v2.5.8 配信中・12言語） ―',
     category: '五重塔・日本画パララックス × 立体3D PBR × 神渦浄化アクション',
     specs: [
-      { label: '最新バージョン / 状態', value: '✦ v2.5.4（Google Play クローズドテスト配信中 / 12言語OS自動判別 / 近日正式公開予定）' },
-      { label: '主人公・新システム', value: '渦皇子・蓮（神渦貫通・浄化型）＆ 渦巫女・桜花（神渦追尾・弾浄化型）— 立体「不浄核」破壊＆リアルタイム神渦浄化・初期2段ジャンプ・4属性・3D揺れ物理' },
-      { label: '学問帳・遊び方ガイド', value: '仏教世界学問帳（全24項目辞典＆星蛍が貰える15問四択クイズ「仏道問答」・各幕ひとくち講座）＋ポーズ画面の4タブ「遊び方ガイド（強化・低下・操作・HUD図鑑）」' },
-      { label: '3D PBR・戦闘・水中', value: '五重塔遠景・風化石材＆3D苔/蔦・橋脚・立体回転寛永通宝・ボーダーレスHUD・難易度別ボス攻撃パターン・水中酸素ゲージ＆警告チャイム' },
-      { label: 'エンドコンテンツ・収集', value: '全61幕（本編21幕＋修行堂専用40幕：全国47県・273札所・千日回峰1000日・大仏10工程）＋壁紙8枚＋全16種高精細3Dボスブロマイド' },
-      { label: '協力プレイ・料金', value: 'Bluetooth 2人同時協力（5分無料）／買い切り完全版 ¥450（広告完全削除＋2P協力無制限）・オフライン＆ゲームパッド対応' }
+      { label: '最新バージョン / 状態', value: '✦ v2.5.8（Google Play クローズドテスト配信中 / 12言語OS自動判別・90/120Hz滑らか補間対応）' },
+      { label: '主人公・神渦浄化', value: '渦皇子・蓮（神渦貫通・浄化型）＆ 渦巫女・桜花（神渦追尾・弾浄化型）— 立体「不浄核」破壊＆リアルタイム神渦浄化・初期2段ジャンプ・4属性・3D揺れ物理' },
+      { label: '学問帳・遊び方ガイド', value: '仏教世界学問帳（5分類24項目辞典＆星蛍が貰える15問四択クイズ「仏道問答」・パッド操作対応）＋ポーズ画面4タブ「遊び方ガイド（強化・低下・操作・HUD図鑑）」' },
+      { label: '3D PBR・見得演出・水中', value: '世界地図3D旅人モデル・筆文字名乗りの和風決戦見得カットイン・五重塔＆3D苔石壁・穢れ武器瘴気発光・立体回転寛永通宝・水中酸素ゲージ＆4種画面フィルター' },
+      { label: '全61幕・修行堂・収集', value: '全61幕（本編21幕＋修行堂専用40幕：全国47都道府県・273札所・千日回峰1000日・大仏10工程）＋壁紙8枚＋全16種ホログラム高精細3Dボスブロマイド' },
+      { label: '協力プレイ・安心設計', value: '完全オフライン1人＆ローカルBluetooth 2P協力（5分無料／買い切り完全版 ¥450 で全広告削除＋2P無制限）・誤爆防止タッチ＆ゲームパッド対応・セーブ二重保護' }
     ],
     description: `高精細な五重塔・日本画パララックス背景とリアルタイム3D PBR演出が融合した完全オリジナル和風仏教アクション。
-最新 v2.5.4 では、道中の立体結晶「不浄核」を砕き敵の不浄弾を吸収して世界の浄化度をリアルタイムに高める「神渦浄化」システム、全24辞典＆15問の四択クイズ「仏道問答」を収録した「仏教世界学問帳」、ポーズメニューの4タブ「遊び方ガイド（強化・低下・操作・HUD図鑑）」＆シンプル丸ボタン、全16種の高精細3Dボスブロマイド、難易度別ボス攻撃パターンや水中酸素ゲージまで大幅に進化しています。`,
+最新 v2.5.8 では、世界地図のリアルタイム3D旅人モデルや操作不要で始まる筆文字名乗りの和風決戦見得カットインに加え、道中の立体結晶「不浄核」破壊と敵弾吸収で世界を清浄な光へ変える「神渦浄化」、全24辞典＆15問クイズ収録「仏教世界学問帳（ゲームパッド操作対応）」、全16種ホログラム3Dボスブロマイド、90/120Hzゼロアロケーション高速描画、マルチタッチ誤爆防止、イヤホン抜去時自動ポーズ＆セーブ二重保護まで徹底進化しています。`,
     features: [
-      '【v2.5.4 最新】ポーズ画面の4タブ「遊び方ガイド（強化・低下・操作・HUD図鑑）」＆シンプル丸ボタン、不浄核耐久強化、第2・第3幕ボス挙動＆奈落スクロール最適化',
-      '【神渦浄化＆立体3D PBR刷新】立体不浄核の破壊＆敵弾吸収によるリアルタイム浄化演出、五重塔遠景・3D苔/蔦・橋脚・立体回転寛永通宝・見やすいボーダーレスHUD',
-      '【新搭載「仏教世界学問帳」】5カテゴリ全24項目の仏教用語辞典と、初正解で星蛍を獲得できる15問の四択クイズ「仏道問答」、各幕の「仏教ひとくち講座」を収録',
-      '【全61幕・難易度別ボス＆水中戦】本編21幕＋修行堂40幕、初級/中級/上級で変化するボス攻撃、全16種高精細3Dボスブロマイド、水中酸素ゲージ＆4属性ギミック、3段階の祠＆和風ショップ',
-      '【安心設計・12言語＆2P協力】防御2倍「初級」＆自動難易度昇格/緩和、落下時「光輪」無敵復帰、12言語OS自動判別、Bluetooth 2人同時協力（5分無料／¥450完全版で広告削除＆2P無制限）'
+      '【v2.5.8 最新】世界地図3D旅人モデル＆操作不要の和風決戦見得カットイン、3D半透明合成＆穢れ武器瘴気発光、90/120Hzゼロアロケーション高速描画',
+      '【快適操作＆安心保護】マルチタッチ誤爆防止、ゲームパッド重複入力防止＆「仏道問答」4択パッド操作、21:9超ワイド画面、イヤホン抜去自動ポーズ＆二重セーブ保護',
+      '【神渦浄化＆仏教世界学問帳】立体不浄核の破壊＆敵弾吸収によるリアルタイム世界浄化、5カテゴリ全24項目の仏教用語辞典＋星蛍を獲得できる15問四択クイズ＆4タブ図鑑',
+      '【全61幕・4大修行堂＆全16種3Dブロマイド】本編21幕＋修行堂40幕（47都道府県・273札所・千日回峰・大仏10工程）＋特製壁紙8枚＋ホログラム箔押し3Dボスブロマイド',
+      '【防御2倍「初級」・12言語＆2P協力】腕前自動難易度昇格/緩和＆落下「光輪」復帰、12言語対応、完全オフライン1人＆Bluetooth 2人協力（5分無料／¥450完全版で全広告削除＆2P無制限）'
     ],
     gallery: [
-      { src: 'assets/img/bussekai/feature_ja.webp', thumb: 'assets/img/bussekai/feature_ja_thumb.webp', caption: '公式キービジュアル：仏世界周遊記 (v2.5.4)' },
-      { src: 'assets/img/bussekai/v25_pbr_stage1.webp', thumb: 'assets/img/bussekai/v25_pbr_stage1_thumb.webp', caption: '【v2.5.4 実機】立体3D PBR刷新：五重塔・3D苔石壁・朱塗り橋脚・ボーダーレス浄化HUD＆シンプル丸ボタン' },
-      { src: 'assets/img/bussekai/v25_impurity_core.webp', thumb: 'assets/img/bussekai/v25_impurity_core_thumb.webp', caption: '【v2.5.4 実機】立体結晶「不浄核」・急襲「業火の火車鬼」＆水中アクション（酸素ゲージ・3D蛟・河童・宝箱）' },
-      { src: 'assets/img/bussekai/v25_study_glossary.webp', thumb: 'assets/img/bussekai/v25_study_glossary_thumb.webp', caption: '【v2.5.4 実機】新搭載「仏教世界学問帳」：5カテゴリ全24項目の仏教用語辞典（梵語由来＆本作リンク付き）' },
-      { src: 'assets/img/bussekai/v25_study_quiz.webp', thumb: 'assets/img/bussekai/v25_study_quiz_thumb.webp', caption: '【v2.5.4 実機】四択クイズ「仏道問答」（全15問）：初正解ごとに星蛍+1を獲得！' },
-      { src: 'assets/img/bussekai/v25_guide_hud.webp', thumb: 'assets/img/bussekai/v25_guide_hud_thumb.webp', caption: '【v2.5.4 実機】4タブ「遊び方ガイド（強化・低下・操作・HUD図鑑）」：すべてのアイコンと仕様を一目で確認' },
-      { src: 'assets/img/bussekai/v25_boss_bromides.webp', thumb: 'assets/img/bussekai/v25_boss_bromides_thumb.webp', caption: '【v2.5 新収録】全16種 高精細3Dボスブロマイド：被ダメ1♥以内で銀箔・無傷撃破で金箔解放！' },
-      { src: 'assets/img/bussekai/v25_title.webp', thumb: 'assets/img/bussekai/v25_title_thumb.webp', caption: '【v2.5.4 実機】タイトル画面：渦皇子・蓮＆渦巫女・桜花切替、2P同時プレイ、学問帳＆難易度設定' },
-      { src: 'assets/img/bussekai/v24_shop_miko.webp', thumb: 'assets/img/bussekai/v24_shop_miko_thumb.webp', caption: '【実機】山庵ショップ：左1/3アニメ調 巫女「桜花」誇示演出＆拡大アイコン・おみくじ' },
-      { src: 'assets/img/bussekai/v24_hud_boss_bubble.webp', thumb: 'assets/img/bussekai/v24_hud_boss_bubble_thumb.webp', caption: '【実機】和風漫画調のボス吹き出し台詞＆5ハート(1/4刻み)決戦' },
-      { src: 'assets/img/bussekai/screen_03.webp', thumb: 'assets/img/bussekai/screen_03_thumb.webp', caption: '本編21幕 和風絵巻ワールドマップ（表10界・裏10界・最終第11幕「高天原」）' },
-      { src: 'assets/img/bussekai/screen_05.webp', thumb: 'assets/img/bussekai/screen_05_thumb.webp', caption: '極みエンドコンテンツ「修行堂」：専用40幕・273札所・千日回峰・全国47県・大仏建立10工程' }
+      { src: 'assets/img/bussekai/feature_ja.webp', thumb: 'assets/img/bussekai/feature_ja_thumb.webp', caption: '公式キービジュアル：仏世界周遊記 (v2.5.8)' },
+      { src: 'assets/img/bussekai/v25_pbr_stage1.webp', thumb: 'assets/img/bussekai/v25_pbr_stage1_thumb.webp', caption: '【実機】立体3D PBR世界：五重塔・3D苔石壁・朱塗り橋脚・ボーダーレス神渦浄化HUD＆誤爆防止シンプル丸ボタン' },
+      { src: 'assets/img/bussekai/v25_impurity_core.webp', thumb: 'assets/img/bussekai/v25_impurity_core_thumb.webp', caption: '【実機】立体結晶「不浄核」・穢れ瘴気を纏う「業火の火車鬼」＆水中アクション（酸素ゲージ・3D蛟・河童）' },
+      { src: 'assets/img/bussekai/v25_study_glossary.webp', thumb: 'assets/img/bussekai/v25_study_glossary_thumb.webp', caption: '【実機】「仏教世界学問帳」：5カテゴリ全24項目の仏教用語辞典（梵語由来＆本作リンク付き）' },
+      { src: 'assets/img/bussekai/v25_study_quiz.webp', thumb: 'assets/img/bussekai/v25_study_quiz_thumb.webp', caption: '【実機】四択クイズ「仏道問答」（全15問・タッチ＆ゲームパッド対応）：初正解ごとに星蛍+1を獲得！' },
+      { src: 'assets/img/bussekai/v25_guide_hud.webp', thumb: 'assets/img/bussekai/v25_guide_hud_thumb.webp', caption: '【実機】4タブ「遊び方ガイド（強化・低下・操作・HUD図鑑）」：すべてのアイコンと仕様を一目で確認' },
+      { src: 'assets/img/bussekai/v25_boss_bromides.webp', thumb: 'assets/img/bussekai/v25_boss_bromides_thumb.webp', caption: '全16種 ホログラム高精細3Dボスブロマイド：被ダメ1♥以内で銀箔・無傷撃破で金箔解放！' },
+      { src: 'assets/img/bussekai/v25_title.webp', thumb: 'assets/img/bussekai/v25_title_thumb.webp', caption: '【実機】タイトル画面：渦皇子・蓮＆渦巫女・桜花切替、2P同時プレイ、学問帳＆防御2倍「初級」選択' },
+      { src: 'assets/img/bussekai/v24_shop_miko.webp', thumb: 'assets/img/bussekai/v24_shop_miko_thumb.webp', caption: '【実機】山庵ショップ（12言語対応）：左1/3アニメ調 巫女「桜花」誇示演出＆拡大アイコン・おみくじ' },
+      { src: 'assets/img/bussekai/v24_hud_boss_bubble.webp', thumb: 'assets/img/bussekai/v24_hud_boss_bubble_thumb.webp', caption: '【実機】シームレス和風決戦見得から突入する5ハート(1/4刻み)ボス決戦' },
+      { src: 'assets/img/bussekai/screen_03.webp', thumb: 'assets/img/bussekai/screen_03_thumb.webp', caption: '本編21幕 和風絵巻ワールドマップ（v2.5.8 リアルタイム3D旅人モデル対応）' },
+      { src: 'assets/img/bussekai/screen_05.webp', thumb: 'assets/img/bussekai/screen_05_thumb.webp', caption: '極みエンドコンテンツ「修行堂」：専用40幕・47都道府県・273札所・千日回峰・大仏建立10工程' }
     ],
     links: [
-      { text: '公式特設サイト (v2.5.4) を見る', url: 'bussekai/index.html', isExternal: false },
-      { text: 'Google Play ストア掲載ページ', url: 'https://play.google.com/store/apps/details?id=com.lampkeep.bussekai', isExternal: true, isSecondary: true },
-      { text: '実機ロングPV v2.5 を観る (YouTube)', url: 'https://www.youtube.com/watch?v=a8AoBHYia5E', isExternal: true, isSecondary: true },
-      { text: '実機ショートPV v2.5 を観る (#Shorts)', url: 'https://www.youtube.com/shorts/MT8HlBqMRiA', isExternal: true, isSecondary: true },
-      { text: '仏世界周遊記 再生リスト', url: 'https://www.youtube.com/playlist?list=PLXRntyIF5fWk', isExternal: true, isSecondary: true },
+      { text: '公式特設サイト (v2.5.8) を見る', url: 'bussekai/index.html', isExternal: false },
+      { text: 'Google Play ストア掲載ページ', url: 'https://play.google.com/store/apps/details?id=com.lampkeep.bussekai', isExternal: true },
+      { text: '実機ロングPVを観る (YouTube)', url: 'https://www.youtube.com/watch?v=a8AoBHYia5E', isExternal: true, isSecondary: true },
+      { text: '実機ショートPVを観る (#Shorts)', url: 'https://www.youtube.com/shorts/MT8HlBqMRiA', isExternal: true, isSecondary: true },
+      { text: '仏世界周遊記 公式再生リスト', url: 'https://www.youtube.com/playlist?list=PLXRntyIF5fWk', isExternal: true, isSecondary: true },
       { text: 'プライバシーポリシー', url: 'bussekai-privacy.html', isExternal: false, isSecondary: true }
     ]
   },

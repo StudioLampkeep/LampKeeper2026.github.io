@@ -39,11 +39,12 @@ Studio LampKeep（蒼灯機関）の公式ポータルサイトです。GitHub P
 
 ## 🚧 製作中・先行テスト中プロジェクト (In Development & Closed Testing)
 
-1. **仏世界周遊記 (Bussekai Shuyuki)** — `v2.5.4` (Google Play クローズドテスト配信中)
+1. **仏世界周遊記 (Bussekai Shuyuki)** — `v2.5.8` (Google Play クローズドテスト配信中)
    - **ジャンル**: 五重塔・日本画パララックス × 立体3D PBR × 神渦浄化 和風横スクロールアクション (Android)
-   - **特徴**: 渦皇子「蓮」＆渦巫女「桜花」切替＋新システム「神渦浄化＆立体結晶不浄核」、新搭載「仏教世界学問帳（全24辞典＆15問クイズ）」、4タブ「遊び方ガイド（強化・低下・操作・HUD図鑑）」、立体3D PBR表現（五重塔・3D苔/蔦・橋脚・立体回転寛永通宝・ボーダーレスHUD）、全16種高精細3Dボスブロマイド、本編21幕＋修行堂40幕の全61ステージ、水中酸素アクション＆破壊壁、3段階の祠＆和風ショップ、12言語対応＆Bluetooth 2人同時協力プレイ（買い切り完全版 ¥450 で広告削除＋2P無制限）。
+   - **特徴**: 渦皇子「蓮」＆渦巫女「桜花」切替＋リアルタイム「神渦浄化＆立体結晶不浄核」、世界地図3D旅人モデル＆操作不要の和風決戦見得カットイン、「仏教世界学問帳（全24辞典＆15問クイズ・パッド操作対応）」、4タブ「遊び方ガイド」、立体3D PBR表現（五重塔・3D苔/蔦・穢れ武器瘴気・立体回転寛永通宝・90/120Hz滑らか補間）、全16種ホログラム高精細3Dボスブロマイド、本編21幕＋修行堂40幕の全61ステージ＆壁紙8枚、防御2倍「初級」、12言語対応、完全オフライン1人＆ローカルBluetooth 2人協力プレイ（買い切り完全版 ¥450 で全広告削除＋2P無制限）。
+   - **Google Play**: [https://play.google.com/store/apps/details?id=com.lampkeep.bussekai](https://play.google.com/store/apps/details?id=com.lampkeep.bussekai)
    - **個別特設ページ**: [https://studiolampkeep.github.io/LampKeeper2026.github.io/bussekai/](https://studiolampkeep.github.io/LampKeeper2026.github.io/bussekai/)
-   - **公式動画 (YouTube)**: [実機ロングPV v2.5](https://www.youtube.com/watch?v=a8AoBHYia5E) / [34秒実機ショートPV v2.5](https://www.youtube.com/shorts/MT8HlBqMRiA) / [再生リスト](https://www.youtube.com/playlist?list=PLXRntyIF5fWk)
+   - **公式動画 (YouTube)**: [実機ロングPV](https://www.youtube.com/watch?v=a8AoBHYia5E) / [34秒実機ショートPV](https://www.youtube.com/shorts/MT8HlBqMRiA) / [再生リスト](https://www.youtube.com/playlist?list=PLXRntyIF5fWk)
    - **ポリシー**: [bussekai-privacy.html](bussekai-privacy.html)
 
 2. **Prince of Chaos ― 混沌迷宮と呪いの公子 ―** — `製作中`
@@ -67,7 +68,8 @@ Studio LampKeep（蒼灯機関）の公式ポータルサイトです。GitHub P
 │   └── index.html              # LampVoice v2.5.0 紹介ページ（Microsoft Store 公開中・日英切替・エディション比較・公式PV/ショート・ギャラリー）
 ├── lampvoice-privacy.html      # LampVoice プライバシーポリシー＆アーリーアクセス利用規約（日英併記）
 ├── bussekai/                   # 仏世界周遊記 特設公式サイト
-│   └── index.html              # 仏世界周遊記 v2.5.4 紹介ページ（日英切替・更新履歴・学問帳＆3Dブロマイド・公式PV v2.5・ギャラリー）
+│   ├── index.html              # 仏世界周遊記 v2.5.8 紹介ページ（日英切替・更新履歴・神渦＆学問帳・3Dブロマイド・公式PV・ギャラリー）
+│   └── privacy-policy.html     # 仏世界周遊記 プライバシーポリシー（日英併記・サブパス用ミラー）
 ├── bussekai-privacy.html       # 仏世界周遊記 プライバシーポリシー（日英併記）
 ├── lampdrop/                   # LampDrop 特設公式サイト一式
 │   ├── index.html              # LampDrop 特設サイトトップ

@@ -2,23 +2,33 @@
 <html lang="ja">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>プライバシーポリシー / Privacy Policy — 仏世界周遊記 (Bussekai Shuyuki) | Studio Lampkeep</title>
-  <meta name="description" content="Studio Lampkeep Android Game 仏世界周遊記 (Bussekai Shuyuki, com.lampkeep.bussekai) Official Privacy Policy (Japanese &amp; English)." />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>プライバシーポリシー / Privacy Policy — 仏世界周遊記 (Bussekai Shuyuki) | Studio LampKeep</title>
+  <meta name="description" content="Studio LampKeep（蒼灯機関）Android向け和風3D/2.5Dアクション『仏世界周遊記（Bussekai Shuyuki, com.lampkeep.bussekai）』公式プライバシーポリシー（日本語 / English）。端末内セーブ保存、Google AdMob・UMP同意管理、Google Play Billing 完全版解放（remove_ads）、ローカルBluetooth 2人協力権限（位置情報非利用）について明記しています。" />
+  <link rel="canonical" href="https://studiolampkeep.github.io/LampKeeper2026.github.io/bussekai-privacy.html" />
+  <link rel="icon" type="image/png" href="assets/img/bussekai/icon.png" />
+  <meta name="theme-color" content="#0c0e1d" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Studio LampKeep (蒼灯機関)" />
+  <meta property="og:title" content="プライバシーポリシー / Privacy Policy — 仏世界周遊記 (Bussekai Shuyuki)" />
+  <meta property="og:description" content="『仏世界周遊記 (com.lampkeep.bussekai)』公式プライバシーポリシー（日本語 / English）。" />
+  <meta property="og:url" content="https://studiolampkeep.github.io/LampKeeper2026.github.io/bussekai-privacy.html" />
+  <meta property="og:image" content="https://studiolampkeep.github.io/LampKeeper2026.github.io/assets/img/bussekai/feature_ja.png" />
   <style>
     :root {
       --bg: #0c0e1d;
       --surface: #14172e;
       --surface-soft: #1b203f;
-      --border: rgba(216, 194, 139, 0.34);
+      --border: rgba(216, 194, 139, 0.36);
       --gold: #e6d4a3;
-      --lavender: #c9c6f0;
+      --gold-bright: #fff0c4;
+      --lavender: #cfcCF4;
+      --cyan: #8ce4ff;
       --text: #f3f0e8;
       --muted: #b7b3c9;
-      --accent: #7f8ce0;
     }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; color-scheme: dark; overflow-x: clip; }
     body {
       margin: 0;
       font-family: "Hiragino Mincho ProN", "Yu Mincho", "BIZ UDMincho", "Noto Serif JP", Georgia, serif;
@@ -28,11 +38,16 @@
         var(--bg);
       color: var(--text);
       line-height: 1.78;
+      overflow-x: clip;
+    }
+    a:focus-visible {
+      outline: 2px solid var(--gold-bright);
+      outline-offset: 3px;
     }
     .wrap {
-      max-width: 860px;
+      max-width: 880px;
       margin: 0 auto;
-      padding: 28px 18px 64px;
+      padding: 28px max(18px, env(safe-area-inset-right)) 64px max(18px, env(safe-area-inset-left));
     }
     header {
       background: linear-gradient(180deg, rgba(22, 25, 52, 0.96), rgba(16, 18, 38, 0.94));
@@ -52,8 +67,8 @@
     }
     h1 {
       margin: 0;
-      font-size: clamp(24px, 4.4vw, 34px);
-      color: var(--gold);
+      font-size: clamp(23px, 4.4vw, 33px);
+      color: var(--gold-bright);
       letter-spacing: 0.06em;
     }
     .subtitle {
@@ -90,30 +105,31 @@
       font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
       font-size: 13px;
       font-weight: 600;
-      color: var(--gold);
-      background: rgba(59, 53, 104, 0.55);
+      color: var(--gold-bright);
+      background: rgba(59, 53, 104, 0.62);
       border: 1px solid var(--border);
-      padding: 7px 16px;
+      padding: 7px 15px;
       border-radius: 10px;
       transition: background 0.2s ease, transform 0.15s ease;
     }
     nav.lang-nav a:hover {
-      background: rgba(88, 80, 148, 0.72);
+      background: rgba(88, 80, 148, 0.80);
       transform: translateY(-1px);
     }
     section.card {
       margin-top: 22px;
-      background: rgba(20, 23, 46, 0.92);
+      background: rgba(20, 23, 46, 0.93);
       border: 1px solid var(--border);
       border-radius: 14px;
       padding: 24px 24px;
-      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.3);
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.32);
+      overflow-wrap: anywhere;
     }
     h2 {
       margin: 0 0 12px;
       padding-bottom: 8px;
       border-bottom: 1px solid var(--border);
-      color: var(--gold);
+      color: var(--gold-bright);
       font-size: 21px;
     }
     h3 {
@@ -129,12 +145,22 @@
       padding-left: 20px;
       margin: 6px 0 12px;
     }
+    li { margin-bottom: 6px; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+      color: var(--cyan);
+      background: rgba(140, 228, 255, 0.09);
+      padding: 1px 6px;
+      border-radius: 5px;
+    }
     a {
       color: var(--gold);
       text-underline-offset: 3px;
     }
+    a:hover { color: var(--gold-bright); }
     .notice-box {
-      background: rgba(27, 32, 63, 0.85);
+      background: rgba(27, 32, 63, 0.88);
       border-left: 3px solid var(--gold);
       padding: 12px 15px;
       border-radius: 8px;
@@ -164,172 +190,223 @@
 <body>
   <div class="wrap">
     <header>
-      <div class="studio-tag">Studio Lampkeep</div>
+      <div class="studio-tag">Studio LampKeep (蒼灯機関)</div>
       <h1>仏世界周遊記 — Privacy Policy</h1>
       <div class="subtitle">Bussekai Shuyuki &middot; Official Privacy Policy (日本語 / English)</div>
       <div class="meta-pills">
         <span class="pill">App ID: com.lampkeep.bussekai</span>
-        <span class="pill">Publisher: Studio Lampkeep</span>
+        <span class="pill">Version: v2.5.8</span>
+        <span class="pill">Publisher: Studio LampKeep</span>
         <span class="pill">Target Age: 13+</span>
-        <span class="pill">Updated: 2026-12-06</span>
+        <span class="pill">Updated: 2026-12-25</span>
       </div>
-      <nav class="lang-nav" aria-label="Language Navigation">
-        <a href="#ja">日本語ポリシーを読む</a>
-        <a href="#en">Read English Policy</a>
-        <a href="https://lampkeeper2026.github.io/" target="_blank" rel="noopener">Studio Lampkeep Portal</a>
-        <a href="https://www.youtube.com/@StudioLampkeep" target="_blank" rel="noopener">Official YouTube</a>
+      <nav class="lang-nav" aria-label="Language &amp; Site Navigation">
+        <a href="#ja">日本語ポリシー</a>
+        <a href="#en">English Policy</a>
+        <a href="bussekai/index.html">仏世界周遊記 特設サイト</a>
+        <a href="index.html">Studio LampKeep ポータル</a>
+        <a href="https://play.google.com/store/apps/details?id=com.lampkeep.bussekai" target="_blank" rel="noopener noreferrer">Google Play ↗</a>
+        <a href="https://www.youtube.com/@StudioLampkeep" target="_blank" rel="noopener noreferrer">Official YouTube ↗</a>
       </nav>
     </header>
 
-    <!-- ===================== JAPANESE SECTION ===================== -->
-    <section id="ja" class="card" lang="ja">
-      <h2>プライバシーポリシー（日本語）</h2>
-      <p>
-        Studio Lampkeep（以下「当スタジオ」）は、Android向けゲームアプリ<strong>『仏世界周遊記（Bussekai Shuyuki）』</strong>
-        （パッケージ名：<code>com.lampkeep.bussekai</code>、以下「本アプリ」）における利用者情報の取り扱いについて、
-        以下のとおりプライバシーポリシーを定めます。
-      </p>
+    <main>
+      <!-- ===================== JAPANESE SECTION ===================== -->
+      <section id="ja" class="card" lang="ja">
+        <h2>プライバシーポリシー（日本語）</h2>
+        <p>
+          Studio LampKeep（蒼灯機関、以下「当スタジオ」）は、Android向けゲームアプリ<strong>『仏世界周遊記（Bussekai Shuyuki）』</strong>
+          （パッケージ名：<code>com.lampkeep.bussekai</code>、以下「本アプリ」）における利用者情報の取り扱いおよび端末権限の利用目的について、
+          以下のとおりプライバシーポリシーを定めます。
+        </p>
 
-      <h3>1. 当スタジオが直接収集する情報について</h3>
-      <p>
-        当スタジオは、本アプリにおいてアカウント登録機能や独自サーバーへの個人データ送信機能を持たず、
-        氏名・住所・電話番号・メールアドレス等の個人情報を直接収集いたしません。
-      </p>
+        <h3>1. 当スタジオが直接収集する情報について</h3>
+        <p>
+          本アプリの1人プレイはオフラインで完結しており、アカウント登録機能や当スタジオ独自サーバーへの個人データ送信機能を持たず、
+          氏名・住所・電話番号・メールアドレス・正確な位置情報等の個人情報を当スタジオが直接収集・保存することはありません。
+        </p>
 
-      <h3>2. 端末内に保存されるセーブデータと削除方法</h3>
-      <p>
-        ゲーム進行状況（最高得点・到達エンディング図鑑・各種音量／画面フィルター設定・広告非表示の購入状態キャッシュ）は、
-        Android端末内のローカル領域（<code>SharedPreferences</code>）にのみ保存されます。
-        Android端末の設定画面から本アプリの「ストレージを消去」を実行するか、本アプリをアンインストールすることで、
-        端末内の全セーブデータを削除できます。
-      </p>
+        <h3>2. 端末内に保存されるセーブデータと削除方法</h3>
+        <p>
+          ゲームの進行状況（ステージ解放・修行堂および学問帳の進捗・3Dボスブロマイドや到達エンディング図鑑・言語／音量／描画／タッチ／ゲームパッド設定・完全版解放の購入状態キャッシュ、ならびに破損復旧用の端末内二重バックアップ）は、
+          Android端末内のアプリ専用ローカル領域（<code>SharedPreferences</code>）にのみ保存されます。
+          Android端末の設定画面から本アプリの「ストレージを消去」を実行するか、本アプリをアンインストールすることで、端末内の全セーブデータをいつでも完全に削除できます。
+        </p>
 
-      <h3>3. 第三者SDKおよび広告・課金サービスによる情報の取り扱い</h3>
-      <p>
-        本アプリは無料プレイの提供、地域のプライバシー規制への準拠、およびアプリ内課金処理のため、
-        Google LLC が提供する以下の公式SDKを利用しています。これらのサービスは暗号化通信（HTTPS/TLS）を通じて
-        広告ID、端末情報、アプリ利用状況、クラッシュ診断情報、購入トークン等を処理する場合があります。
-      </p>
-      <ul>
-        <li>
-          <strong>Google AdMob（Google Mobile Ads SDK）</strong>：任意視聴のリワード広告（コンティニュー／幕クリア特典）および
-          セッション区切りのインタースティシャル広告配信のため。
-        </li>
-        <li>
-          <strong>Google UMP（User Messaging Platform SDK）</strong>：欧州経済領域（EEA）・英国・米国各州等のプライバシー法規制に基づき、
-          広告パーソナライズに関する同意の取得・管理を行うため。
-        </li>
-        <li>
-          <strong>Google Play Billing Library</strong>：買い切り型のアプリ内課金アイテム
-          「広告非表示の奉納（<code>remove_ads</code>）」の購入処理および再インストール時の購入復元を行うため。
-        </li>
-      </ul>
-      <p>
-        Googleによるデータの取り扱い詳細は、
-        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google プライバシー ポリシー</a>
-        および
-        <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google のサービスを使用するサイトやアプリから収集した情報の Google による使用</a>
-        をご参照ください。
-      </p>
+        <h3>3. 端末権限（Bluetooth 2人協力プレイ・壁紙設定等）の利用目的</h3>
+        <p>
+          本アプリは、ゲーム機能を提供するために必要な最小限のAndroid権限のみを使用します。
+        </p>
+        <ul>
+          <li>
+            <strong>近距離Bluetooth通信権限（ローカル2人同時協力プレイ専用）</strong>：近くの端末同士で直接通信する「Bluetooth 2人同時協力プレイ」を利用する際のみ、
+            Android 12（API 31）以降では <code>BLUETOOTH_CONNECT</code>・<code>BLUETOOTH_SCAN</code>（<code>android:usesPermissionFlags="neverForLocation"</code> 指定により、<strong>物理的な位置情報の推定・取得には一切使用しません</strong>）・<code>BLUETOOTH_ADVERTISE</code>、
+            Android 11（API 30）以前では <code>BLUETOOTH</code>・<code>BLUETOOTH_ADMIN</code> を使用します。通信データは対戦・協力中の2台の端末間でのみリアルタイム送受信され、外部サーバーへ送信・記録されることはありません。
+          </li>
+          <li>
+            <strong>壁紙設定権限（<code>SET_WALLPAPER</code>）</strong>：ゲーム内の修行堂で解放した特製スマホ壁紙について、利用者ご自身が「壁紙に設定」ボタンを押した際のみ端末の壁紙反映に使用します。
+          </li>
+          <li>
+            <strong>ネットワークおよび広告ID権限（<code>INTERNET</code> / <code>ACCESS_NETWORK_STATE</code> / <code>AD_ID</code>）</strong>：後述の Google AdMob 広告配信、Google UMP 同意確認、および Google Play Billing 購入・復元処理にのみ使用します。
+          </li>
+        </ul>
 
-      <h3>4. 広告同意の管理・オプトアウトおよび広告非表示について</h3>
-      <div class="notice-box">
-        ・ゲーム内の「ポーズ／設定」メニューにある<strong>『プライバシー設定』</strong>から、対象地域における広告同意設定（UMP）をいつでも確認・変更できます。<br />
-        ・Android端末の「設定 ＞ Google ＞ 広告」から広告IDのリセットまたは削除を行えます。<br />
-        ・買い切り課金<strong>『広告非表示の奉納（remove_ads）』</strong>を購入いただくと、インタースティシャル広告は永久に非表示となります。
-      </div>
+        <h3>4. 第三者SDK（Google AdMob・UMP・Play Billing）による情報の取り扱い</h3>
+        <p>
+          本アプリは基本無料プレイの提供、各地域のプライバシー法規制への準拠、および買い切り課金処理のため、
+          Google LLC が提供する以下の公式SDKを利用しています。これらの通信はすべて暗号化（HTTPS/TLS）され、広告ID、端末・OS情報、IPアドレスに基づくおおよその地域情報、広告・アプリ操作ログ、クラッシュ診断情報、購入トークン等を処理する場合があります。
+        </p>
+        <ul>
+          <li>
+            <strong>Google AdMob（Google Mobile Ads SDK）</strong>：バナー広告、セッション区切りのインタースティシャル広告、および利用者任意視聴のリワード広告（コンティニュー／幕クリア特典）の配信のため。
+          </li>
+          <li>
+            <strong>Google UMP（User Messaging Platform SDK）</strong>：欧州経済領域（EEA）・英国・スイス・米国対象州等のプライバシー法規制に基づき、広告パーソナライズ等に関する同意の取得・変更管理を行うため。
+          </li>
+          <li>
+            <strong>Google Play Billing Library</strong>：1回買い切り型の非消費アイテム<strong>『完全版解放（広告完全削除＋Bluetooth 2人協力）』（商品ID：<code>remove_ads</code>）</strong>の購入決済および機種変更・再インストール時の購入復元を行うため（クレジットカード番号等の決済情報は Google Play が管理し、当スタジオには一切開示されません）。
+          </li>
+        </ul>
+        <p>
+          Google によるデータ処理の詳細は、
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google プライバシー ポリシー</a>
+          および
+          <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Google のサービスを使用するサイトやアプリから収集した情報の Google による使用</a>
+          をご参照ください。
+        </p>
 
-      <h3>5. 対象年齢およびお子様のプライバシー（13歳以上対象）</h3>
-      <p>
-        本アプリは13歳以上の利用者を対象としており、13歳未満の児童を対象としたサービスではありません。
-        当スタジオは13歳未満のお子様から故意に個人情報を収集することはありません。
-      </p>
+        <h3>5. 広告同意の管理・オプトアウトおよび完全版解放（広告完全削除）</h3>
+        <div class="notice-box">
+          ・ゲーム内の「ポーズ／設定」メニューにある<strong>『プライバシー設定』</strong>から、対象地域における広告同意設定（UMP）をいつでも確認・変更できます。<br />
+          ・Android端末の「設定 ＞ Google ＞ 広告」から広告IDのリセットまたは削除を行えます。<br />
+          ・買い切りアイテム<strong>『完全版解放（<code>remove_ads</code>）』</strong>をご購入いただくと、アプリ内のすべての広告（バナー・インタースティシャル・リワード広告視聴）が永久に非表示となり、Bluetooth 2人同時協力プレイも5分制限なしで無制限にご利用いただけます。
+        </div>
 
-      <h3>6. プライバシーポリシーの変更およびお問い合わせ</h3>
-      <p>
-        本ポリシーは法令改正やアプリ仕様の変更に伴い、予告なく改定される場合があります。最新のポリシーは本ページにて公開いたします。
-        本アプリおよびプライバシーに関するお問い合わせは、Google Play ストアの本アプリ掲載ページに記載のデベロッパー連絡先、
-        または <a href="https://lampkeeper2026.github.io/" target="_blank" rel="noopener">Studio Lampkeep 公式ポータル</a> よりご連絡ください。
-      </p>
-    </section>
+        <h3>6. 対象年齢およびお子様のプライバシー（13歳以上対象）</h3>
+        <p>
+          本アプリは13歳以上の一般利用者を対象としており、13歳未満の児童を対象としたアプリではありません。
+          当スタジオは13歳未満のお子様から故意に個人情報を収集することはありません。
+        </p>
 
-    <!-- ===================== ENGLISH SECTION ===================== -->
-    <section id="en" class="card" lang="en">
-      <h2>Privacy Policy (English)</h2>
-      <p>
-        <strong>Studio Lampkeep</strong> ("we", "our", or "us") respects your privacy. This Privacy Policy explains how
-        information is handled in our Android game <strong>Bussekai Shuyuki (仏世界周遊記)</strong>
-        (Package ID: <code>com.lampkeep.bussekai</code>, the "App").
-      </p>
+        <h3>7. プライバシーポリシーの改定およびお問い合わせ</h3>
+        <p>
+          本ポリシーは法令改正やアプリ機能の更新に伴い改定される場合があります。改定後の最新ポリシーは常に本ページにて公開いたします。<br />
+          本アプリおよびプライバシーに関するお問い合わせは、以下の窓口または公式ポータルまでご連絡ください。<br />
+          ・サポート連絡先：<a href="mailto:hosokawamamoru.mh@gmail.com">hosokawamamoru.mh@gmail.com</a><br />
+          ・公式特設サイト：<a href="https://studiolampkeep.github.io/LampKeeper2026.github.io/bussekai/">https://studiolampkeep.github.io/LampKeeper2026.github.io/bussekai/</a><br />
+          ・Studio LampKeep 公式ポータル：<a href="https://studiolampkeep.github.io/LampKeeper2026.github.io/">https://studiolampkeep.github.io/LampKeeper2026.github.io/</a>
+        </p>
+      </section>
 
-      <h3>1. No Direct Personal Data Collection</h3>
-      <p>
-        The App does not require user account registration and does not transmit your personal information to any proprietary
-        developer servers. We do not directly collect your name, email address, phone number, or precise physical address.
-      </p>
+      <!-- ===================== ENGLISH SECTION ===================== -->
+      <section id="en" class="card" lang="en">
+        <h2>Privacy Policy (English)</h2>
+        <p>
+          <strong>Studio LampKeep</strong> ("we", "our", or "us") respects your privacy. This Privacy Policy explains how information and
+          Android device permissions are handled in our Android action game <strong>Bussekai Shuyuki (仏世界周遊記)</strong>
+          (Package ID: <code>com.lampkeep.bussekai</code>, the "App").
+        </p>
 
-      <h3>2. On-Device Local Save Data &amp; Deletion</h3>
-      <p>
-        Gameplay progress (high scores, unlocked ending gallery entries, display/audio/touch settings, and local purchase status cache)
-        is stored strictly on your device using Android <code>SharedPreferences</code>. You can delete all local game data at any
-        time by clearing App storage in Android Settings or uninstalling the App.
-      </p>
+        <h3>1. No Direct Personal Data Collection</h3>
+        <p>
+          Solo gameplay in the App works 100% offline. The App does not require account registration and operates no proprietary
+          backend servers. We do not directly collect, store, or transmit your name, email address, phone number, street address,
+          or precise GPS location.
+        </p>
 
-      <h3>3. Third-Party Services (Google AdMob, UMP &amp; Play Billing)</h3>
-      <p>
-        To support free-to-play access, regional privacy compliance, and optional in-app purchases, the App integrates official
-        Google SDKs. All network traffic by these SDKs is encrypted in transit (HTTPS/TLS) and may process Advertising IDs,
-        device metadata, approximate location, app interaction/crash diagnostics, and purchase tokens:
-      </p>
-      <ul>
-        <li>
-          <strong>Google AdMob (Google Mobile Ads SDK)</strong> — Delivers opt-in Rewarded Ads (optional continue / stage-clear bonus)
-          and infrequent session-boundary Interstitial Ads.
-        </li>
-        <li>
-          <strong>Google User Messaging Platform (UMP SDK)</strong> — Requests and manages user privacy/ad consent in regulated
-          regions (including the EEA, UK, Switzerland, and applicable US states).
-        </li>
-        <li>
-          <strong>Google Play Billing Library</strong> — Processes and restores the optional one-time non-consumable purchase
-          <strong>Remove Ads Offering (<code>remove_ads</code>)</strong>.
-        </li>
-      </ul>
-      <p>
-        For details on how Google handles data, please review the
-        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>
-        and
-        <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites or apps that use our services</a>.
-      </p>
+        <h3>2. On-Device Local Save Data &amp; Deletion</h3>
+        <p>
+          All gameplay progress (stage clears, Endgame &amp; Buddhist Study Codex records, unlocked 3D Boss Bromides and Karma Endings,
+          language/audio/graphics/touch/gamepad preferences, local purchase entitlement cache, and dual-slot local backup data for
+          corruption recovery) is stored strictly on your device in Android <code>SharedPreferences</code>. You can permanently delete
+          all local data at any time by clearing the App's storage in Android Settings or uninstalling the App.
+        </p>
 
-      <h3>4. Your Privacy Controls &amp; Ad-Free Option</h3>
-      <div class="notice-box">
-        &bull; In applicable regions, you may review or update your ad consent choices at any time via
-        <strong>Privacy Options (プライバシー設定)</strong> inside the in-game Pause/Settings menu.<br />
-        &bull; You may also reset or delete your Android Advertising ID in Android System Settings &rarr; Google &rarr; Ads.<br />
-        &bull; Purchasing the optional one-time <code>remove_ads</code> item permanently disables all interstitial ads.
-      </div>
+        <h3>3. Device Permissions &amp; Local Bluetooth 2-Player Co-op</h3>
+        <p>
+          The App requests only the minimum Android permissions needed for user-initiated features:
+        </p>
+        <ul>
+          <li>
+            <strong>Nearby Bluetooth Permissions (Local 2-Player Co-op Only)</strong> — When you open the optional local Bluetooth
+            2-Player Co-op mode, the App uses Android 12+ (API 31+) scoped permissions <code>BLUETOOTH_CONNECT</code>,
+            <code>BLUETOOTH_SCAN</code> (declared with <code>android:usesPermissionFlags="neverForLocation"</code> so Bluetooth
+            scanning is <strong>never</strong> used to derive or collect your physical location), and <code>BLUETOOTH_ADVERTISE</code>
+            (or legacy <code>BLUETOOTH</code> / <code>BLUETOOTH_ADMIN</code> on Android 11 and below). Co-op gameplay packets are
+            exchanged directly peer-to-peer between the two nearby devices and are never sent to external servers.
+          </li>
+          <li>
+            <strong>Set Wallpaper Permission (<code>SET_WALLPAPER</code>)</strong> — Used solely when you explicitly tap to apply an
+            unlocked in-game Endgame smartphone wallpaper to your device home/lock screen.
+          </li>
+          <li>
+            <strong>Network &amp; Advertising ID Permissions (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>AD_ID</code>)</strong> —
+            Used exclusively by the official Google SDKs listed below for ad delivery, privacy consent forms, and Google Play Billing verification.
+          </li>
+        </ul>
 
-      <h3>5. Target Audience &amp; Children's Privacy (Ages 13+)</h3>
-      <p>
-        Bussekai Shuyuki is intended for a general audience aged <strong>13 and older</strong> and is not directed at children under 13.
-        We do not knowingly collect personal information from children under 13.
-      </p>
+        <h3>4. Third-Party Google SDKs (AdMob, UMP &amp; Play Billing)</h3>
+        <p>
+          To provide free-to-play access, comply with regional privacy laws, and process optional in-app purchases, the App integrates
+          official SDKs provided by Google LLC. All network communication by these SDKs is encrypted in transit (HTTPS/TLS) and may
+          process Advertising IDs, device/OS metadata, coarse IP-based location, ad/app interaction events, crash diagnostics, and purchase tokens:
+        </p>
+        <ul>
+          <li>
+            <strong>Google AdMob (Google Mobile Ads SDK)</strong> — Delivers banner ads, capped session-boundary interstitial ads,
+            and opt-in rewarded ads (optional continues and stage-clear bonuses).
+          </li>
+          <li>
+            <strong>Google User Messaging Platform (UMP SDK)</strong> — Presents and manages privacy and ad-personalization consent
+            choices in regulated regions (including the EEA, UK, Switzerland, and applicable US states).
+          </li>
+          <li>
+            <strong>Google Play Billing Library</strong> — Processes and restores the optional one-time non-consumable purchase
+            <strong>Full Unlock: Remove Ads + Bluetooth 2P Co-op (<code>remove_ads</code>)</strong>. Payment credentials are handled
+            exclusively by Google Play and are never shared with Studio LampKeep.
+          </li>
+        </ul>
+        <p>
+          To learn more about how Google handles data, please visit the
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>
+          and
+          <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google uses information from sites or apps that use our services</a>.
+        </p>
 
-      <h3>6. Updates &amp; Contact</h3>
-      <p>
-        We may update this Privacy Policy periodically to reflect legal or product updates. Any revisions will be posted on this page.
-        For privacy inquiries or support, please reach out via the developer contact email listed on the Google Play Store page for
-        Bussekai Shuyuki or visit <a href="https://lampkeeper2026.github.io/" target="_blank" rel="noopener">Studio Lampkeep</a>.
-      </p>
-    </section>
+        <h3>5. Your Privacy Controls &amp; Full Unlock (Ad-Free Option)</h3>
+        <div class="notice-box">
+          &bull; In applicable regions, you can review or update your ad consent preferences at any time via
+          <strong>Privacy Options (プライバシー設定)</strong> in the in-game Pause/Settings menu.<br />
+          &bull; You may reset or delete your Android Advertising ID in Android Settings &rarr; Google &rarr; Ads.<br />
+          &bull; Purchasing the optional one-time <strong>Full Unlock (<code>remove_ads</code>)</strong> permanently removes all ads
+          (banners, interstitials, and rewarded ad prompts) and unlocks unlimited local Bluetooth 2-player co-op beyond the 5-minute free trial.
+        </div>
+
+        <h3>6. Target Audience &amp; Children's Privacy (Ages 13+)</h3>
+        <p>
+          Bussekai Shuyuki is intended for a general audience aged <strong>13 and older</strong> and is not directed at children under 13.
+          We do not knowingly collect personal information from children under 13.
+        </p>
+
+        <h3>7. Policy Updates &amp; Contact</h3>
+        <p>
+          We may update this Privacy Policy from time to time to reflect product or legal changes; the latest version will always be
+          published on this page. For privacy questions or support, please contact us:<br />
+          &bull; Support Email: <a href="mailto:hosokawamamoru.mh@gmail.com">hosokawamamoru.mh@gmail.com</a><br />
+          &bull; Official Game Website: <a href="https://studiolampkeep.github.io/LampKeeper2026.github.io/bussekai/">https://studiolampkeep.github.io/LampKeeper2026.github.io/bussekai/</a><br />
+          &bull; Studio LampKeep Official Portal: <a href="https://studiolampkeep.github.io/LampKeeper2026.github.io/">https://studiolampkeep.github.io/LampKeeper2026.github.io/</a>
+        </p>
+      </section>
+    </main>
 
     <footer>
       <div class="links">
-        <a href="https://lampkeeper2026.github.io/" target="_blank" rel="noopener">Studio Lampkeep Official Portal</a>
-        <a href="https://www.youtube.com/@StudioLampkeep" target="_blank" rel="noopener">Studio Lampkeep YouTube (@StudioLampkeep)</a>
+        <a href="bussekai/index.html">仏世界周遊記 Official Website</a>
+        <a href="index.html">Studio LampKeep Official Portal</a>
+        <a href="https://play.google.com/store/apps/details?id=com.lampkeep.bussekai" target="_blank" rel="noopener noreferrer">Google Play Store ↗</a>
+        <a href="https://www.youtube.com/@StudioLampkeep" target="_blank" rel="noopener noreferrer">YouTube (@StudioLampkeep) ↗</a>
       </div>
-      <div>&copy; 2026 Studio Lampkeep. All rights reserved.</div>
+      <div>&copy; 2026 Studio LampKeep (蒼灯機関). All rights reserved.</div>
     </footer>
   </div>
 </body>
